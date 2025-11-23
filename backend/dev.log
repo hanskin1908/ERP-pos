@@ -1,0 +1,1705 @@
+
+> erp-backend@0.1.0 dev
+> ts-node-dev --respawn --transpile-only src/server.ts
+
+[INFO] 00:33:51 ts-node-dev ver. 2.0.0 (using ts-node ver. 10.9.2, typescript ver. 5.9.3)
+[2025-11-02 00:33:57.136 -0500] [31mERROR[39m (28872): [36mFailed to connect to database[39m
+    error: {
+      "name": "PrismaClientInitializationError",
+      "clientVersion": "5.22.0",
+      "errorCode": "P1001"
+    }
+[2025-11-02 00:33:57.138 -0500] [31mERROR[39m (28872): [36mFailed to start server[39m
+    error: {
+      "name": "PrismaClientInitializationError",
+      "clientVersion": "5.22.0",
+      "errorCode": "P1001"
+    }
+[INFO] 02:15:02 Restarting: C:\Users\hansk\OneDrive\Documentos\ERP\backend\src\config\env.ts has been modified
+[2025-11-02 02:15:04.369 -0500] [32mINFO[39m (41288): [36mDatabase connection established[39m
+Error: listen EADDRINUSE: address already in use :::3000
+    at Server.setupListenHandle [as _listen2] (node:net:1904:16)
+    at listenInCluster (node:net:1961:12)
+    at Server.listen (node:net:2063:7)
+    at Function.listen (C:\Users\hansk\OneDrive\Documentos\ERP\backend\node_modules\express\lib\application.js:635:24)
+    at start (C:\Users\hansk\OneDrive\Documentos\ERP\backend\src\server.ts:12:9)
+[ERROR] 02:15:04 Error: listen EADDRINUSE: address already in use :::3000
+[INFO] 02:16:46 Restarting: C:\Users\hansk\OneDrive\Documentos\ERP\backend\src\modules\pos\pos.schema.ts has been modified
+[2025-11-02 02:16:47.748 -0500] [31mERROR[39m (26700): [36mFailed to connect to database[39m
+    error: {
+      "clientVersion": "5.22.0",
+      "isRetryable": false,
+      "name": "InvalidDatasourceError",
+      "code": "P6001"
+    }
+[2025-11-02 02:16:47.749 -0500] [31mERROR[39m (26700): [36mFailed to start server[39m
+    error: {
+      "clientVersion": "5.22.0",
+      "isRetryable": false,
+      "name": "InvalidDatasourceError",
+      "code": "P6001"
+    }
+[INFO] 02:17:20 Restarting: C:\Users\hansk\OneDrive\Documentos\ERP\backend\src\modules\pos\pos.service.ts has been modified
+[2025-11-02 02:17:21.626 -0500] [31mERROR[39m (47004): [36mFailed to connect to database[39m
+    error: {
+      "clientVersion": "5.22.0",
+      "isRetryable": false,
+      "name": "InvalidDatasourceError",
+      "code": "P6001"
+    }
+[2025-11-02 02:17:21.626 -0500] [31mERROR[39m (47004): [36mFailed to start server[39m
+    error: {
+      "clientVersion": "5.22.0",
+      "isRetryable": false,
+      "name": "InvalidDatasourceError",
+      "code": "P6001"
+    }
+[INFO] 02:17:36 Restarting: C:\Users\hansk\OneDrive\Documentos\ERP\backend\src\modules\pos\pos.service.ts has been modified
+[2025-11-02 02:17:37.741 -0500] [31mERROR[39m (14236): [36mFailed to connect to database[39m
+    error: {
+      "clientVersion": "5.22.0",
+      "isRetryable": false,
+      "name": "InvalidDatasourceError",
+      "code": "P6001"
+    }
+[2025-11-02 02:17:37.741 -0500] [31mERROR[39m (14236): [36mFailed to start server[39m
+    error: {
+      "clientVersion": "5.22.0",
+      "isRetryable": false,
+      "name": "InvalidDatasourceError",
+      "code": "P6001"
+    }
+[INFO] 02:17:49 Restarting: C:\Users\hansk\OneDrive\Documentos\ERP\backend\src\modules\pos\pos.service.ts has been modified
+[2025-11-02 02:17:51.372 -0500] [31mERROR[39m (46384): [36mFailed to connect to database[39m
+    error: {
+      "clientVersion": "5.22.0",
+      "isRetryable": false,
+      "name": "InvalidDatasourceError",
+      "code": "P6001"
+    }
+[2025-11-02 02:17:51.378 -0500] [31mERROR[39m (46384): [36mFailed to start server[39m
+    error: {
+      "clientVersion": "5.22.0",
+      "isRetryable": false,
+      "name": "InvalidDatasourceError",
+      "code": "P6001"
+    }
+[INFO] 02:18:01 Restarting: C:\Users\hansk\OneDrive\Documentos\ERP\backend\src\modules\pos\pos.service.ts has been modified
+[2025-11-02 02:18:03.288 -0500] [31mERROR[39m (35676): [36mFailed to connect to database[39m
+    error: {
+      "clientVersion": "5.22.0",
+      "isRetryable": false,
+      "name": "InvalidDatasourceError",
+      "code": "P6001"
+    }
+[2025-11-02 02:18:03.289 -0500] [31mERROR[39m (35676): [36mFailed to start server[39m
+    error: {
+      "clientVersion": "5.22.0",
+      "isRetryable": false,
+      "name": "InvalidDatasourceError",
+      "code": "P6001"
+    }
+[INFO] 02:18:08 Restarting: C:\Users\hansk\OneDrive\Documentos\ERP\backend\src\modules\pos\pos.service.ts has been modified
+[2025-11-02 02:18:10.537 -0500] [31mERROR[39m (46184): [36mFailed to connect to database[39m
+    error: {
+      "clientVersion": "5.22.0",
+      "isRetryable": false,
+      "name": "InvalidDatasourceError",
+      "code": "P6001"
+    }
+[2025-11-02 02:18:10.538 -0500] [31mERROR[39m (46184): [36mFailed to start server[39m
+    error: {
+      "clientVersion": "5.22.0",
+      "isRetryable": false,
+      "name": "InvalidDatasourceError",
+      "code": "P6001"
+    }
+[INFO] 02:18:17 Restarting: C:\Users\hansk\OneDrive\Documentos\ERP\backend\src\modules\pos\pos.service.ts has been modified
+[2025-11-02 02:18:21.369 -0500] [31mERROR[39m (5284): [36mFailed to connect to database[39m
+    error: {
+      "clientVersion": "5.22.0",
+      "isRetryable": false,
+      "name": "InvalidDatasourceError",
+      "code": "P6001"
+    }
+[2025-11-02 02:18:21.370 -0500] [31mERROR[39m (5284): [36mFailed to start server[39m
+    error: {
+      "clientVersion": "5.22.0",
+      "isRetryable": false,
+      "name": "InvalidDatasourceError",
+      "code": "P6001"
+    }
+[INFO] 02:18:38 Restarting: C:\Users\hansk\OneDrive\Documentos\ERP\backend\src\modules\pos\pos.service.ts has been modified
+[2025-11-02 02:18:39.083 -0500] [31mERROR[39m (41504): [36mFailed to connect to database[39m
+    error: {
+      "clientVersion": "5.22.0",
+      "isRetryable": false,
+      "name": "InvalidDatasourceError",
+      "code": "P6001"
+    }
+[2025-11-02 02:18:39.084 -0500] [31mERROR[39m (41504): [36mFailed to start server[39m
+    error: {
+      "clientVersion": "5.22.0",
+      "isRetryable": false,
+      "name": "InvalidDatasourceError",
+      "code": "P6001"
+    }
+[INFO] 02:19:57 Restarting: C:\Users\hansk\OneDrive\Documentos\ERP\backend\src\modules\pos\pos.service.ts has been modified
+[2025-11-02 02:19:58.092 -0500] [31mERROR[39m (26844): [36mFailed to connect to database[39m
+    error: {
+      "clientVersion": "5.22.0",
+      "isRetryable": false,
+      "name": "InvalidDatasourceError",
+      "code": "P6001"
+    }
+[2025-11-02 02:19:58.093 -0500] [31mERROR[39m (26844): [36mFailed to start server[39m
+    error: {
+      "clientVersion": "5.22.0",
+      "isRetryable": false,
+      "name": "InvalidDatasourceError",
+      "code": "P6001"
+    }
+[INFO] 02:20:05 Restarting: C:\Users\hansk\OneDrive\Documentos\ERP\backend\src\modules\pos\pos.service.ts has been modified
+[2025-11-02 02:20:06.141 -0500] [31mERROR[39m (24532): [36mFailed to connect to database[39m
+    error: {
+      "clientVersion": "5.22.0",
+      "isRetryable": false,
+      "name": "InvalidDatasourceError",
+      "code": "P6001"
+    }
+[2025-11-02 02:20:06.142 -0500] [31mERROR[39m (24532): [36mFailed to start server[39m
+    error: {
+      "clientVersion": "5.22.0",
+      "isRetryable": false,
+      "name": "InvalidDatasourceError",
+      "code": "P6001"
+    }
+[INFO] 02:20:14 Restarting: C:\Users\hansk\OneDrive\Documentos\ERP\backend\src\modules\pos\pos.service.ts has been modified
+[2025-11-02 02:20:15.247 -0500] [31mERROR[39m (11028): [36mFailed to connect to database[39m
+    error: {
+      "clientVersion": "5.22.0",
+      "isRetryable": false,
+      "name": "InvalidDatasourceError",
+      "code": "P6001"
+    }
+[2025-11-02 02:20:15.248 -0500] [31mERROR[39m (11028): [36mFailed to start server[39m
+    error: {
+      "clientVersion": "5.22.0",
+      "isRetryable": false,
+      "name": "InvalidDatasourceError",
+      "code": "P6001"
+    }
+[INFO] 02:20:22 Restarting: C:\Users\hansk\OneDrive\Documentos\ERP\backend\src\modules\pos\pos.service.ts has been modified
+[2025-11-02 02:20:23.293 -0500] [31mERROR[39m (23980): [36mFailed to connect to database[39m
+    error: {
+      "clientVersion": "5.22.0",
+      "isRetryable": false,
+      "name": "InvalidDatasourceError",
+      "code": "P6001"
+    }
+[2025-11-02 02:20:23.293 -0500] [31mERROR[39m (23980): [36mFailed to start server[39m
+    error: {
+      "clientVersion": "5.22.0",
+      "isRetryable": false,
+      "name": "InvalidDatasourceError",
+      "code": "P6001"
+    }
+[INFO] 02:20:31 Restarting: C:\Users\hansk\OneDrive\Documentos\ERP\backend\src\modules\pos\pos.service.ts has been modified
+[2025-11-02 02:20:33.464 -0500] [31mERROR[39m (31416): [36mFailed to connect to database[39m
+    error: {
+      "clientVersion": "5.22.0",
+      "isRetryable": false,
+      "name": "InvalidDatasourceError",
+      "code": "P6001"
+    }
+[2025-11-02 02:20:33.465 -0500] [31mERROR[39m (31416): [36mFailed to start server[39m
+    error: {
+      "clientVersion": "5.22.0",
+      "isRetryable": false,
+      "name": "InvalidDatasourceError",
+      "code": "P6001"
+    }
+[INFO] 02:20:39 Restarting: C:\Users\hansk\OneDrive\Documentos\ERP\backend\src\modules\pos\pos.service.ts has been modified
+[2025-11-02 02:20:41.229 -0500] [31mERROR[39m (44748): [36mFailed to connect to database[39m
+    error: {
+      "clientVersion": "5.22.0",
+      "isRetryable": false,
+      "name": "InvalidDatasourceError",
+      "code": "P6001"
+    }
+[2025-11-02 02:20:41.230 -0500] [31mERROR[39m (44748): [36mFailed to start server[39m
+    error: {
+      "clientVersion": "5.22.0",
+      "isRetryable": false,
+      "name": "InvalidDatasourceError",
+      "code": "P6001"
+    }
+[INFO] 02:20:52 Restarting: C:\Users\hansk\OneDrive\Documentos\ERP\backend\src\modules\pos\pos.service.ts has been modified
+[2025-11-02 02:20:53.199 -0500] [31mERROR[39m (41296): [36mFailed to connect to database[39m
+    error: {
+      "clientVersion": "5.22.0",
+      "isRetryable": false,
+      "name": "InvalidDatasourceError",
+      "code": "P6001"
+    }
+[2025-11-02 02:20:53.200 -0500] [31mERROR[39m (41296): [36mFailed to start server[39m
+    error: {
+      "clientVersion": "5.22.0",
+      "isRetryable": false,
+      "name": "InvalidDatasourceError",
+      "code": "P6001"
+    }
+[INFO] 02:21:01 Restarting: C:\Users\hansk\OneDrive\Documentos\ERP\backend\src\modules\pos\pos.service.ts has been modified
+[2025-11-02 02:21:02.171 -0500] [31mERROR[39m (38640): [36mFailed to connect to database[39m
+    error: {
+      "clientVersion": "5.22.0",
+      "isRetryable": false,
+      "name": "InvalidDatasourceError",
+      "code": "P6001"
+    }
+[2025-11-02 02:21:02.171 -0500] [31mERROR[39m (38640): [36mFailed to start server[39m
+    error: {
+      "clientVersion": "5.22.0",
+      "isRetryable": false,
+      "name": "InvalidDatasourceError",
+      "code": "P6001"
+    }
+[INFO] 02:22:14 Restarting: C:\Users\hansk\OneDrive\Documentos\ERP\backend\src\shared\permissions.ts has been modified
+Error: EBUSY: resource busy or locked, open 'C:\Users\hansk\OneDrive\Documentos\ERP\backend\src\shared\permissions.ts'
+    at Object.readFileSync (node:fs:448:20)
+    at Object.compile (C:\Users\hansk\OneDrive\Documentos\ERP\backend\node_modules\ts-node-dev\lib\compiler.js:223:37)
+    at Object.compileChanged (C:\Users\hansk\OneDrive\Documentos\ERP\backend\node_modules\ts-node-dev\lib\compiler.js:211:26)
+    at FSWatcher.restart (C:\Users\hansk\OneDrive\Documentos\ERP\backend\node_modules\ts-node-dev\lib\index.js:226:18)
+    at FSWatcher.emit (node:events:519:28)
+    at FSWatcher.emit (node:domain:488:12)
+    at FSWatcher.emitWithAll (C:\Users\hansk\OneDrive\Documentos\ERP\backend\node_modules\chokidar\index.js:540:8)
+    at FSWatcher._emit (C:\Users\hansk\OneDrive\Documentos\ERP\backend\node_modules\chokidar\index.js:632:8)
+    at listener (C:\Users\hansk\OneDrive\Documentos\ERP\backend\node_modules\chokidar\lib\nodefs-handler.js:370:20) {
+  errno: -4082,
+  code: 'EBUSY',
+  syscall: 'open',
+  path: 'C:\\Users\\hansk\\OneDrive\\Documentos\\ERP\\backend\\src\\shared\\permissions.ts'
+}
+[2025-11-02 02:22:15.646 -0500] [31mERROR[39m (42212): [36mFailed to connect to database[39m
+    error: {
+      "clientVersion": "5.22.0",
+      "isRetryable": false,
+      "name": "InvalidDatasourceError",
+      "code": "P6001"
+    }
+[2025-11-02 02:22:15.648 -0500] [31mERROR[39m (42212): [36mFailed to start server[39m
+    error: {
+      "clientVersion": "5.22.0",
+      "isRetryable": false,
+      "name": "InvalidDatasourceError",
+      "code": "P6001"
+    }
+[INFO] 02:22:21 Restarting: C:\Users\hansk\OneDrive\Documentos\ERP\backend\src\shared\permissions.ts has been modified
+Error: EBUSY: resource busy or locked, open 'C:\Users\hansk\OneDrive\Documentos\ERP\backend\src\shared\permissions.ts'
+    at Object.readFileSync (node:fs:448:20)
+    at Object.compileChanged (C:\Users\hansk\OneDrive\Documentos\ERP\backend\node_modules\ts-node-dev\lib\compiler.js:210:41)
+    at FSWatcher.restart (C:\Users\hansk\OneDrive\Documentos\ERP\backend\node_modules\ts-node-dev\lib\index.js:226:18)
+    at FSWatcher.emit (node:events:519:28)
+    at FSWatcher.emit (node:domain:488:12)
+    at FSWatcher.emitWithAll (C:\Users\hansk\OneDrive\Documentos\ERP\backend\node_modules\chokidar\index.js:540:8)
+    at FSWatcher._emit (C:\Users\hansk\OneDrive\Documentos\ERP\backend\node_modules\chokidar\index.js:632:8)
+    at listener (C:\Users\hansk\OneDrive\Documentos\ERP\backend\node_modules\chokidar\lib\nodefs-handler.js:370:20) {
+  errno: -4082,
+  code: 'EBUSY',
+  syscall: 'open',
+  path: 'C:\\Users\\hansk\\OneDrive\\Documentos\\ERP\\backend\\src\\shared\\permissions.ts'
+}
+[2025-11-02 02:22:23.072 -0500] [31mERROR[39m (32136): [36mFailed to connect to database[39m
+    error: {
+      "clientVersion": "5.22.0",
+      "isRetryable": false,
+      "name": "InvalidDatasourceError",
+      "code": "P6001"
+    }
+[2025-11-02 02:22:23.074 -0500] [31mERROR[39m (32136): [36mFailed to start server[39m
+    error: {
+      "clientVersion": "5.22.0",
+      "isRetryable": false,
+      "name": "InvalidDatasourceError",
+      "code": "P6001"
+    }
+[INFO] 02:22:36 Restarting: C:\Users\hansk\OneDrive\Documentos\ERP\backend\src\shared\permissions.ts has been modified
+Compilation error in C:\Users\hansk\OneDrive\Documentos\ERP\backend\src\shared\permissions.ts
+[2025-11-02 02:22:37.561 -0500] [31mERROR[39m (46092): [36mFailed to connect to database[39m
+    error: {
+      "clientVersion": "5.22.0",
+      "isRetryable": false,
+      "name": "InvalidDatasourceError",
+      "code": "P6001"
+    }
+[2025-11-02 02:22:37.562 -0500] [31mERROR[39m (46092): [36mFailed to start server[39m
+    error: {
+      "clientVersion": "5.22.0",
+      "isRetryable": false,
+      "name": "InvalidDatasourceError",
+      "code": "P6001"
+    }
+[INFO] 02:22:41 Restarting: C:\Users\hansk\OneDrive\Documentos\ERP\backend\src\shared\permissions.ts has been modified
+[2025-11-02 02:22:42.810 -0500] [31mERROR[39m (35212): [36mFailed to connect to database[39m
+    error: {
+      "clientVersion": "5.22.0",
+      "isRetryable": false,
+      "name": "InvalidDatasourceError",
+      "code": "P6001"
+    }
+[2025-11-02 02:22:42.811 -0500] [31mERROR[39m (35212): [36mFailed to start server[39m
+    error: {
+      "clientVersion": "5.22.0",
+      "isRetryable": false,
+      "name": "InvalidDatasourceError",
+      "code": "P6001"
+    }
+[INFO] 02:23:00 Restarting: C:\Users\hansk\OneDrive\Documentos\ERP\backend\src\shared\permissions.ts has been modified
+[2025-11-02 02:23:01.446 -0500] [31mERROR[39m (28404): [36mFailed to connect to database[39m
+    error: {
+      "clientVersion": "5.22.0",
+      "isRetryable": false,
+      "name": "InvalidDatasourceError",
+      "code": "P6001"
+    }
+[2025-11-02 02:23:01.447 -0500] [31mERROR[39m (28404): [36mFailed to start server[39m
+    error: {
+      "clientVersion": "5.22.0",
+      "isRetryable": false,
+      "name": "InvalidDatasourceError",
+      "code": "P6001"
+    }
+[INFO] 02:23:20 Restarting: C:\Users\hansk\OneDrive\Documentos\ERP\backend\src\shared\permissions.ts has been modified
+Error: EBUSY: resource busy or locked, open 'C:\Users\hansk\OneDrive\Documentos\ERP\backend\src\shared\permissions.ts'
+    at Object.<anonymous> (C:\Users\hansk\OneDrive\Documentos\ERP\backend\src\shared\permissions.ts:1:7)
+    at Module._compile (node:internal/modules/cjs/loader:1469:14)
+    at Module._compile (C:\Users\hansk\OneDrive\Documentos\ERP\backend\node_modules\source-map-support\source-map-support.js:568:25)
+    at Module.m._compile (C:\Users\hansk\AppData\Local\Temp\ts-node-dev-hook-6672272127372192.js:69:33)
+    at Module._extensions..js (node:internal/modules/cjs/loader:1548:10)
+    at require.extensions..jsx.require.extensions..js (C:\Users\hansk\AppData\Local\Temp\ts-node-dev-hook-6672272127372192.js:114:20)
+    at require.extensions.<computed> (C:\Users\hansk\AppData\Local\Temp\ts-node-dev-hook-6672272127372192.js:71:20)
+    at Object.nodeDevHook [as .ts] (C:\Users\hansk\OneDrive\Documentos\ERP\backend\node_modules\ts-node-dev\lib\hook.js:63:13)
+    at Module.load (node:internal/modules/cjs/loader:1288:32)
+    at Function.Module._load (node:internal/modules/cjs/loader:1104:12)
+[ERROR] 02:23:20 Error: EBUSY: resource busy or locked, open 'C:\Users\hansk\OneDrive\Documentos\ERP\backend\src\shared\permissions.ts'
+[INFO] 02:26:23 Restarting: C:\Users\hansk\OneDrive\Documentos\ERP\backend\src\shared\permissions.ts has been modified
+[2025-11-02 02:26:25.649 -0500] [31mERROR[39m (38008): [36mFailed to connect to database[39m
+    error: {
+      "clientVersion": "5.22.0",
+      "isRetryable": false,
+      "name": "InvalidDatasourceError",
+      "code": "P6001"
+    }
+[2025-11-02 02:26:25.650 -0500] [31mERROR[39m (38008): [36mFailed to start server[39m
+    error: {
+      "clientVersion": "5.22.0",
+      "isRetryable": false,
+      "name": "InvalidDatasourceError",
+      "code": "P6001"
+    }
+[INFO] 02:27:00 Restarting: C:\Users\hansk\OneDrive\Documentos\ERP\backend\src\modules\auth\auth.schema.ts has been modified
+[2025-11-02 02:27:02.899 -0500] [31mERROR[39m (35336): [36mFailed to connect to database[39m
+    error: {
+      "clientVersion": "5.22.0",
+      "isRetryable": false,
+      "name": "InvalidDatasourceError",
+      "code": "P6001"
+    }
+[2025-11-02 02:27:02.900 -0500] [31mERROR[39m (35336): [36mFailed to start server[39m
+    error: {
+      "clientVersion": "5.22.0",
+      "isRetryable": false,
+      "name": "InvalidDatasourceError",
+      "code": "P6001"
+    }
+[INFO] 02:27:25 Restarting: C:\Users\hansk\OneDrive\Documentos\ERP\backend\src\modules\auth\auth.service.ts has been modified
+[2025-11-02 02:27:27.351 -0500] [31mERROR[39m (5656): [36mFailed to connect to database[39m
+    error: {
+      "clientVersion": "5.22.0",
+      "isRetryable": false,
+      "name": "InvalidDatasourceError",
+      "code": "P6001"
+    }
+[2025-11-02 02:27:27.352 -0500] [31mERROR[39m (5656): [36mFailed to start server[39m
+    error: {
+      "clientVersion": "5.22.0",
+      "isRetryable": false,
+      "name": "InvalidDatasourceError",
+      "code": "P6001"
+    }
+[INFO] 02:27:37 Restarting: C:\Users\hansk\OneDrive\Documentos\ERP\backend\src\modules\auth\auth.service.ts has been modified
+[2025-11-02 02:27:39.760 -0500] [31mERROR[39m (28876): [36mFailed to connect to database[39m
+    error: {
+      "clientVersion": "5.22.0",
+      "isRetryable": false,
+      "name": "InvalidDatasourceError",
+      "code": "P6001"
+    }
+[2025-11-02 02:27:39.761 -0500] [31mERROR[39m (28876): [36mFailed to start server[39m
+    error: {
+      "clientVersion": "5.22.0",
+      "isRetryable": false,
+      "name": "InvalidDatasourceError",
+      "code": "P6001"
+    }
+[INFO] 02:27:58 Restarting: C:\Users\hansk\OneDrive\Documentos\ERP\backend\src\modules\auth\auth.routes.ts has been modified
+[2025-11-02 02:28:00.427 -0500] [31mERROR[39m (34516): [36mFailed to connect to database[39m
+    error: {
+      "clientVersion": "5.22.0",
+      "isRetryable": false,
+      "name": "InvalidDatasourceError",
+      "code": "P6001"
+    }
+[2025-11-02 02:28:00.428 -0500] [31mERROR[39m (34516): [36mFailed to start server[39m
+    error: {
+      "clientVersion": "5.22.0",
+      "isRetryable": false,
+      "name": "InvalidDatasourceError",
+      "code": "P6001"
+    }
+[INFO] 02:28:29 Restarting: C:\Users\hansk\OneDrive\Documentos\ERP\backend\src\modules\auth\auth.routes.ts has been modified
+[2025-11-02 02:28:31.524 -0500] [31mERROR[39m (26720): [36mFailed to connect to database[39m
+    error: {
+      "clientVersion": "5.22.0",
+      "isRetryable": false,
+      "name": "InvalidDatasourceError",
+      "code": "P6001"
+    }
+[2025-11-02 02:28:31.526 -0500] [31mERROR[39m (26720): [36mFailed to start server[39m
+    error: {
+      "clientVersion": "5.22.0",
+      "isRetryable": false,
+      "name": "InvalidDatasourceError",
+      "code": "P6001"
+    }
+[INFO] 02:28:40 Restarting: C:\Users\hansk\OneDrive\Documentos\ERP\backend\src\modules\auth\auth.routes.ts has been modified
+[2025-11-02 02:28:42.344 -0500] [31mERROR[39m (6056): [36mFailed to connect to database[39m
+    error: {
+      "clientVersion": "5.22.0",
+      "isRetryable": false,
+      "name": "InvalidDatasourceError",
+      "code": "P6001"
+    }
+[2025-11-02 02:28:42.361 -0500] [31mERROR[39m (6056): [36mFailed to start server[39m
+    error: {
+      "clientVersion": "5.22.0",
+      "isRetryable": false,
+      "name": "InvalidDatasourceError",
+      "code": "P6001"
+    }
+[INFO] 02:29:09 Restarting: C:\Users\hansk\OneDrive\Documentos\ERP\backend\src\middleware\auth.ts has been modified
+[2025-11-02 02:29:11.115 -0500] [31mERROR[39m (32672): [36mFailed to connect to database[39m
+    error: {
+      "clientVersion": "5.22.0",
+      "isRetryable": false,
+      "name": "InvalidDatasourceError",
+      "code": "P6001"
+    }
+[2025-11-02 02:29:11.116 -0500] [31mERROR[39m (32672): [36mFailed to start server[39m
+    error: {
+      "clientVersion": "5.22.0",
+      "isRetryable": false,
+      "name": "InvalidDatasourceError",
+      "code": "P6001"
+    }
+[INFO] 02:31:45 Restarting: C:\Users\hansk\OneDrive\Documentos\ERP\backend\src\modules\pos\pos.service.ts has been modified
+[2025-11-02 02:31:47.891 -0500] [31mERROR[39m (30616): [36mFailed to connect to database[39m
+    error: {
+      "clientVersion": "5.22.0",
+      "isRetryable": false,
+      "name": "InvalidDatasourceError",
+      "code": "P6001"
+    }
+[2025-11-02 02:31:47.892 -0500] [31mERROR[39m (30616): [36mFailed to start server[39m
+    error: {
+      "clientVersion": "5.22.0",
+      "isRetryable": false,
+      "name": "InvalidDatasourceError",
+      "code": "P6001"
+    }
+[INFO] 00:52:15 Restarting: C:\Users\hansk\OneDrive\Documentos\ERP\backend\src\modules\pos\pos.service.ts has been modified
+[2025-11-03 00:52:18.028 -0500] [31mERROR[39m (44172): [36mFailed to connect to database[39m
+    error: {
+      "clientVersion": "5.22.0",
+      "isRetryable": false,
+      "name": "InvalidDatasourceError",
+      "code": "P6001"
+    }
+[2025-11-03 00:52:18.029 -0500] [31mERROR[39m (44172): [36mFailed to start server[39m
+    error: {
+      "clientVersion": "5.22.0",
+      "isRetryable": false,
+      "name": "InvalidDatasourceError",
+      "code": "P6001"
+    }
+[INFO] 08:52:56 Restarting: C:\Users\hansk\OneDrive\Documentos\ERP\backend\src\modules\auth\auth.routes.ts has been modified
+[2025-11-03 08:52:59.717 -0500] [31mERROR[39m (46472): [36mFailed to connect to database[39m
+    error: {
+      "clientVersion": "5.22.0",
+      "isRetryable": false,
+      "name": "InvalidDatasourceError",
+      "code": "P6001"
+    }
+[2025-11-03 08:52:59.720 -0500] [31mERROR[39m (46472): [36mFailed to start server[39m
+    error: {
+      "clientVersion": "5.22.0",
+      "isRetryable": false,
+      "name": "InvalidDatasourceError",
+      "code": "P6001"
+    }
+[INFO] 08:53:16 Restarting: C:\Users\hansk\OneDrive\Documentos\ERP\backend\src\modules\auth\auth.service.ts has been modified
+[2025-11-03 08:53:19.954 -0500] [31mERROR[39m (43804): [36mFailed to connect to database[39m
+    error: {
+      "clientVersion": "5.22.0",
+      "isRetryable": false,
+      "name": "InvalidDatasourceError",
+      "code": "P6001"
+    }
+[2025-11-03 08:53:19.956 -0500] [31mERROR[39m (43804): [36mFailed to start server[39m
+    error: {
+      "clientVersion": "5.22.0",
+      "isRetryable": false,
+      "name": "InvalidDatasourceError",
+      "code": "P6001"
+    }
+[INFO] 13:03:43 Restarting: C:\Users\hansk\OneDrive\Documentos\ERP\backend\src\modules\auth\auth.routes.ts has been modified
+[2025-11-03 13:03:44.972 -0500] [31mERROR[39m (38536): [36mFailed to connect to database[39m
+    error: {
+      "clientVersion": "5.22.0",
+      "isRetryable": false,
+      "name": "InvalidDatasourceError",
+      "code": "P6001"
+    }
+[2025-11-03 13:03:44.973 -0500] [31mERROR[39m (38536): [36mFailed to start server[39m
+    error: {
+      "clientVersion": "5.22.0",
+      "isRetryable": false,
+      "name": "InvalidDatasourceError",
+      "code": "P6001"
+    }
+[INFO] 13:39:01 Restarting: C:\Users\hansk\OneDrive\Documentos\ERP\backend\src\config\env.ts has been modified
+Error: listen EACCES: permission denied 0.0.0.0:3001
+    at Server.setupListenHandle [as _listen2] (node:net:1882:21)
+    at listenInCluster (node:net:1961:12)
+    at Server.listen (node:net:2063:7)
+    at Function.listen (C:\Users\hansk\OneDrive\Documentos\ERP\backend\node_modules\express\lib\application.js:635:24)
+    at start (C:\Users\hansk\OneDrive\Documentos\ERP\backend\src\server.ts:12:9)
+[ERROR] 13:39:03 Error: listen EACCES: permission denied 0.0.0.0:3001
+[INFO] 13:39:06 Restarting: C:\Users\hansk\OneDrive\Documentos\ERP\backend\src\server.ts has been modified
+[2025-11-03 13:39:08.361 -0500] [32mINFO[39m (22220): [36mDatabase connection established[39m
+Error: listen EACCES: permission denied 127.0.0.1:3001
+    at Server.setupListenHandle [as _listen2] (node:net:1882:21)
+    at listenInCluster (node:net:1961:12)
+    at doListen (node:net:2135:7)
+    at processTicksAndRejections (node:internal/process/task_queues:83:21)
+[ERROR] 13:39:08 Error: listen EACCES: permission denied 127.0.0.1:3001
+[INFO] 14:43:32 Restarting: C:\Users\hansk\OneDrive\Documentos\ERP\backend\src\modules\pos\pos.service.ts has been modified
+Error: listen EADDRINUSE: address already in use 127.0.0.1:3999
+    at Server.setupListenHandle [as _listen2] (node:net:1904:16)
+    at listenInCluster (node:net:1961:12)
+    at doListen (node:net:2135:7)
+    at processTicksAndRejections (node:internal/process/task_queues:83:21)
+[ERROR] 14:43:34 Error: listen EADDRINUSE: address already in use 127.0.0.1:3999
+[INFO] 14:44:52 Restarting: C:\Users\hansk\OneDrive\Documentos\ERP\backend\src\modules\pos\pos.service.ts has been modified
+Error: listen EADDRINUSE: address already in use 127.0.0.1:3999
+    at Server.setupListenHandle [as _listen2] (node:net:1904:16)
+    at listenInCluster (node:net:1961:12)
+    at doListen (node:net:2135:7)
+    at processTicksAndRejections (node:internal/process/task_queues:83:21)
+[ERROR] 14:44:53 Error: listen EADDRINUSE: address already in use 127.0.0.1:3999
+[INFO] 15:05:50 Restarting: C:\Users\hansk\OneDrive\Documentos\ERP\backend\src\config\env.ts has been modified
+Error: listen EADDRINUSE: address already in use 127.0.0.1:3999
+    at Server.setupListenHandle [as _listen2] (node:net:1904:16)
+    at listenInCluster (node:net:1961:12)
+    at doListen (node:net:2135:7)
+    at processTicksAndRejections (node:internal/process/task_queues:83:21)
+[ERROR] 15:05:51 Error: listen EADDRINUSE: address already in use 127.0.0.1:3999
+[INFO] 15:06:16 Restarting: C:\Users\hansk\OneDrive\Documentos\ERP\backend\src\modules\pos\pos.schema.ts has been modified
+Error: listen EADDRINUSE: address already in use 127.0.0.1:3999
+    at Server.setupListenHandle [as _listen2] (node:net:1904:16)
+    at listenInCluster (node:net:1961:12)
+    at doListen (node:net:2135:7)
+    at processTicksAndRejections (node:internal/process/task_queues:83:21)
+[ERROR] 15:06:17 Error: listen EADDRINUSE: address already in use 127.0.0.1:3999
+[INFO] 15:06:40 Restarting: C:\Users\hansk\OneDrive\Documentos\ERP\backend\src\modules\pos\pos.schema.ts has been modified
+Error: listen EADDRINUSE: address already in use 127.0.0.1:3999
+    at Server.setupListenHandle [as _listen2] (node:net:1904:16)
+    at listenInCluster (node:net:1961:12)
+    at doListen (node:net:2135:7)
+    at processTicksAndRejections (node:internal/process/task_queues:83:21)
+[ERROR] 15:06:40 Error: listen EADDRINUSE: address already in use 127.0.0.1:3999
+[INFO] 15:09:23 Restarting: C:\Users\hansk\OneDrive\Documentos\ERP\backend\src\modules\pos\pos.service.ts has been modified
+Error: listen EADDRINUSE: address already in use 127.0.0.1:3999
+    at Server.setupListenHandle [as _listen2] (node:net:1904:16)
+    at listenInCluster (node:net:1961:12)
+    at doListen (node:net:2135:7)
+    at processTicksAndRejections (node:internal/process/task_queues:83:21)
+[ERROR] 15:09:24 Error: listen EADDRINUSE: address already in use 127.0.0.1:3999
+[INFO] 15:10:05 Restarting: C:\Users\hansk\OneDrive\Documentos\ERP\backend\src\modules\pos\pos.service.ts has been modified
+[2025-11-03 15:10:05.892 -0500] [32mINFO[39m (8140): [36mDatabase connection established[39m
+Error: listen EADDRINUSE: address already in use 127.0.0.1:3999
+    at Server.setupListenHandle [as _listen2] (node:net:1904:16)
+    at listenInCluster (node:net:1961:12)
+    at doListen (node:net:2135:7)
+    at processTicksAndRejections (node:internal/process/task_queues:83:21)
+[ERROR] 15:10:05 Error: listen EADDRINUSE: address already in use 127.0.0.1:3999
+[INFO] 15:10:28 Restarting: C:\Users\hansk\OneDrive\Documentos\ERP\backend\src\modules\pos\pos.service.ts has been modified
+Error: listen EADDRINUSE: address already in use 127.0.0.1:3999
+    at Server.setupListenHandle [as _listen2] (node:net:1904:16)
+    at listenInCluster (node:net:1961:12)
+    at doListen (node:net:2135:7)
+    at processTicksAndRejections (node:internal/process/task_queues:83:21)
+[ERROR] 15:10:29 Error: listen EADDRINUSE: address already in use 127.0.0.1:3999
+[INFO] 15:11:52 Restarting: C:\Users\hansk\OneDrive\Documentos\ERP\backend\src\modules\pos\pos.service.ts has been modified
+Error: listen EADDRINUSE: address already in use 127.0.0.1:3999
+    at Server.setupListenHandle [as _listen2] (node:net:1904:16)
+    at listenInCluster (node:net:1961:12)
+    at doListen (node:net:2135:7)
+    at processTicksAndRejections (node:internal/process/task_queues:83:21)
+[ERROR] 15:11:54 Error: listen EADDRINUSE: address already in use 127.0.0.1:3999
+[INFO] 15:12:29 Restarting: C:\Users\hansk\OneDrive\Documentos\ERP\backend\src\modules\pos\pos.service.ts has been modified
+Error: listen EADDRINUSE: address already in use 127.0.0.1:3999
+    at Server.setupListenHandle [as _listen2] (node:net:1904:16)
+    at listenInCluster (node:net:1961:12)
+    at doListen (node:net:2135:7)
+    at processTicksAndRejections (node:internal/process/task_queues:83:21)
+[ERROR] 15:12:30 Error: listen EADDRINUSE: address already in use 127.0.0.1:3999
+[INFO] 15:17:41 Restarting: C:\Users\hansk\OneDrive\Documentos\ERP\backend\src\modules\pos\pos.service.ts has been modified
+Error: listen EADDRINUSE: address already in use 127.0.0.1:3999
+    at Server.setupListenHandle [as _listen2] (node:net:1904:16)
+    at listenInCluster (node:net:1961:12)
+    at doListen (node:net:2135:7)
+    at processTicksAndRejections (node:internal/process/task_queues:83:21)
+[ERROR] 15:17:45 Error: listen EADDRINUSE: address already in use 127.0.0.1:3999
+[INFO] 15:20:00 Restarting: C:\Users\hansk\OneDrive\Documentos\ERP\backend\src\modules\pos\pos.service.ts has been modified
+Error: listen EADDRINUSE: address already in use 127.0.0.1:3999
+    at Server.setupListenHandle [as _listen2] (node:net:1904:16)
+    at listenInCluster (node:net:1961:12)
+    at doListen (node:net:2135:7)
+    at processTicksAndRejections (node:internal/process/task_queues:83:21)
+[ERROR] 15:20:03 Error: listen EADDRINUSE: address already in use 127.0.0.1:3999
+[INFO] 18:09:34 Restarting: C:\Users\hansk\OneDrive\Documentos\ERP\backend\src\modules\pos\pos.service.ts has been modified
+Error: EBUSY: resource busy or locked, open 'C:\Users\hansk\OneDrive\Documentos\ERP\backend\src\modules\pos\pos.service.ts'
+    at Object.readFileSync (node:fs:448:20)
+    at Object.compileChanged (C:\Users\hansk\OneDrive\Documentos\ERP\backend\node_modules\ts-node-dev\lib\compiler.js:210:41)
+    at FSWatcher.restart (C:\Users\hansk\OneDrive\Documentos\ERP\backend\node_modules\ts-node-dev\lib\index.js:226:18)
+    at FSWatcher.emit (node:events:519:28)
+    at FSWatcher.emit (node:domain:488:12)
+    at FSWatcher.emitWithAll (C:\Users\hansk\OneDrive\Documentos\ERP\backend\node_modules\chokidar\index.js:540:8)
+    at FSWatcher._emit (C:\Users\hansk\OneDrive\Documentos\ERP\backend\node_modules\chokidar\index.js:632:8)
+    at listener (C:\Users\hansk\OneDrive\Documentos\ERP\backend\node_modules\chokidar\lib\nodefs-handler.js:370:20) {
+  errno: -4082,
+  code: 'EBUSY',
+  syscall: 'open',
+  path: 'C:\\Users\\hansk\\OneDrive\\Documentos\\ERP\\backend\\src\\modules\\pos\\pos.service.ts'
+}
+Error: listen EADDRINUSE: address already in use 127.0.0.1:3999
+    at Server.setupListenHandle [as _listen2] (node:net:1904:16)
+    at listenInCluster (node:net:1961:12)
+    at doListen (node:net:2135:7)
+    at processTicksAndRejections (node:internal/process/task_queues:83:21)
+[ERROR] 18:09:36 Error: listen EADDRINUSE: address already in use 127.0.0.1:3999
+[INFO] 18:10:04 Restarting: C:\Users\hansk\OneDrive\Documentos\ERP\backend\src\modules\pos\pos.schema.ts has been modified
+Error: EBUSY: resource busy or locked, open 'C:\Users\hansk\OneDrive\Documentos\ERP\backend\src\modules\pos\pos.schema.ts'
+    at Object.readFileSync (node:fs:448:20)
+    at Object.compileChanged (C:\Users\hansk\OneDrive\Documentos\ERP\backend\node_modules\ts-node-dev\lib\compiler.js:210:41)
+    at FSWatcher.restart (C:\Users\hansk\OneDrive\Documentos\ERP\backend\node_modules\ts-node-dev\lib\index.js:226:18)
+    at FSWatcher.emit (node:events:519:28)
+    at FSWatcher.emit (node:domain:488:12)
+    at FSWatcher.emitWithAll (C:\Users\hansk\OneDrive\Documentos\ERP\backend\node_modules\chokidar\index.js:540:8)
+    at FSWatcher._emit (C:\Users\hansk\OneDrive\Documentos\ERP\backend\node_modules\chokidar\index.js:632:8)
+    at listener (C:\Users\hansk\OneDrive\Documentos\ERP\backend\node_modules\chokidar\lib\nodefs-handler.js:370:20) {
+  errno: -4082,
+  code: 'EBUSY',
+  syscall: 'open',
+  path: 'C:\\Users\\hansk\\OneDrive\\Documentos\\ERP\\backend\\src\\modules\\pos\\pos.schema.ts'
+}
+Error: listen EADDRINUSE: address already in use 127.0.0.1:3999
+    at Server.setupListenHandle [as _listen2] (node:net:1904:16)
+    at listenInCluster (node:net:1961:12)
+    at doListen (node:net:2135:7)
+    at processTicksAndRejections (node:internal/process/task_queues:83:21)
+[ERROR] 18:10:06 Error: listen EADDRINUSE: address already in use 127.0.0.1:3999
+[INFO] 18:14:12 Restarting: C:\Users\hansk\OneDrive\Documentos\ERP\backend\src\modules\pos\pos.service.ts has been modified
+Error: listen EADDRINUSE: address already in use 127.0.0.1:3999
+    at Server.setupListenHandle [as _listen2] (node:net:1904:16)
+    at listenInCluster (node:net:1961:12)
+    at doListen (node:net:2135:7)
+    at processTicksAndRejections (node:internal/process/task_queues:83:21)
+[ERROR] 18:14:13 Error: listen EADDRINUSE: address already in use 127.0.0.1:3999
+[INFO] 18:15:04 Restarting: C:\Users\hansk\OneDrive\Documentos\ERP\backend\src\modules\pos\pos.service.ts has been modified
+Error: listen EADDRINUSE: address already in use 127.0.0.1:3999
+    at Server.setupListenHandle [as _listen2] (node:net:1904:16)
+    at listenInCluster (node:net:1961:12)
+    at doListen (node:net:2135:7)
+    at processTicksAndRejections (node:internal/process/task_queues:83:21)
+[ERROR] 18:15:05 Error: listen EADDRINUSE: address already in use 127.0.0.1:3999
+[INFO] 18:16:15 Restarting: C:\Users\hansk\OneDrive\Documentos\ERP\backend\src\modules\pos\pos.service.ts has been modified
+Error: listen EADDRINUSE: address already in use 127.0.0.1:3999
+    at Server.setupListenHandle [as _listen2] (node:net:1904:16)
+    at listenInCluster (node:net:1961:12)
+    at doListen (node:net:2135:7)
+    at processTicksAndRejections (node:internal/process/task_queues:83:21)
+[ERROR] 18:16:16 Error: listen EADDRINUSE: address already in use 127.0.0.1:3999
+[INFO] 18:16:26 Restarting: C:\Users\hansk\OneDrive\Documentos\ERP\backend\src\modules\pos\pos.service.ts has been modified
+Error: listen EADDRINUSE: address already in use 127.0.0.1:3999
+    at Server.setupListenHandle [as _listen2] (node:net:1904:16)
+    at listenInCluster (node:net:1961:12)
+    at doListen (node:net:2135:7)
+    at processTicksAndRejections (node:internal/process/task_queues:83:21)
+[ERROR] 18:16:27 Error: listen EADDRINUSE: address already in use 127.0.0.1:3999
+[INFO] 18:18:36 Restarting: C:\Users\hansk\OneDrive\Documentos\ERP\backend\src\modules\pos\pos.service.ts has been modified
+Error: EBUSY: resource busy or locked, open 'C:\Users\hansk\OneDrive\Documentos\ERP\backend\src\modules\pos\pos.service.ts'
+    at Object.readFileSync (node:fs:448:20)
+    at Object.compileChanged (C:\Users\hansk\OneDrive\Documentos\ERP\backend\node_modules\ts-node-dev\lib\compiler.js:210:41)
+    at FSWatcher.restart (C:\Users\hansk\OneDrive\Documentos\ERP\backend\node_modules\ts-node-dev\lib\index.js:226:18)
+    at FSWatcher.emit (node:events:519:28)
+    at FSWatcher.emit (node:domain:488:12)
+    at FSWatcher.emitWithAll (C:\Users\hansk\OneDrive\Documentos\ERP\backend\node_modules\chokidar\index.js:540:8)
+    at FSWatcher._emit (C:\Users\hansk\OneDrive\Documentos\ERP\backend\node_modules\chokidar\index.js:632:8)
+    at listener (C:\Users\hansk\OneDrive\Documentos\ERP\backend\node_modules\chokidar\lib\nodefs-handler.js:370:20) {
+  errno: -4082,
+  code: 'EBUSY',
+  syscall: 'open',
+  path: 'C:\\Users\\hansk\\OneDrive\\Documentos\\ERP\\backend\\src\\modules\\pos\\pos.service.ts'
+}
+Compilation error in C:\Users\hansk\OneDrive\Documentos\ERP\backend\src\modules\pos\pos.service.ts
+[ERROR] 18:18:38 ⨯ Unable to compile TypeScript:
+src/modules/pos/pos.service.ts(580,17): error TS1003: Identifier expected.
+src/modules/pos/pos.service.ts(679,20): error TS1005: ',' expected.
+src/modules/pos/pos.service.ts(679,23): error TS1005: ',' expected.
+
+[INFO] 18:19:03 Restarting: C:\Users\hansk\OneDrive\Documentos\ERP\backend\src\modules\pos\pos.service.ts has been modified
+Error: EBUSY: resource busy or locked, open 'C:\Users\hansk\OneDrive\Documentos\ERP\backend\src\modules\pos\pos.service.ts'
+    at Object.readFileSync (node:fs:448:20)
+    at Object.compileChanged (C:\Users\hansk\OneDrive\Documentos\ERP\backend\node_modules\ts-node-dev\lib\compiler.js:210:41)
+    at FSWatcher.restart (C:\Users\hansk\OneDrive\Documentos\ERP\backend\node_modules\ts-node-dev\lib\index.js:226:18)
+    at FSWatcher.emit (node:events:519:28)
+    at FSWatcher.emit (node:domain:488:12)
+    at FSWatcher.emitWithAll (C:\Users\hansk\OneDrive\Documentos\ERP\backend\node_modules\chokidar\index.js:540:8)
+    at FSWatcher._emit (C:\Users\hansk\OneDrive\Documentos\ERP\backend\node_modules\chokidar\index.js:632:8)
+    at listener (C:\Users\hansk\OneDrive\Documentos\ERP\backend\node_modules\chokidar\lib\nodefs-handler.js:370:20) {
+  errno: -4082,
+  code: 'EBUSY',
+  syscall: 'open',
+  path: 'C:\\Users\\hansk\\OneDrive\\Documentos\\ERP\\backend\\src\\modules\\pos\\pos.service.ts'
+}
+Compilation error in C:\Users\hansk\OneDrive\Documentos\ERP\backend\src\modules\pos\pos.service.ts
+[ERROR] 18:19:06 ⨯ Unable to compile TypeScript:
+src/modules/pos/pos.service.ts(679,20): error TS1005: ',' expected.
+src/modules/pos/pos.service.ts(679,23): error TS1005: ',' expected.
+
+[INFO] 18:20:06 Restarting: C:\Users\hansk\OneDrive\Documentos\ERP\backend\src\modules\pos\pos.service.ts has been modified
+Compilation error in C:\Users\hansk\OneDrive\Documentos\ERP\backend\src\modules\pos\pos.service.ts
+[ERROR] 18:20:07 ⨯ Unable to compile TypeScript:
+src/modules/pos/pos.service.ts(679,20): error TS1005: ',' expected.
+src/modules/pos/pos.service.ts(679,23): error TS1005: ',' expected.
+
+[INFO] 18:30:07 Restarting: C:\Users\hansk\OneDrive\Documentos\ERP\backend\src\modules\pos\pos.schema.ts has been modified
+[ERROR] 18:30:08 ⨯ Unable to compile TypeScript:
+src/modules/pos/pos.service.ts(679,20): error TS1005: ',' expected.
+src/modules/pos/pos.service.ts(679,23): error TS1005: ',' expected.
+
+[INFO] 18:30:15 Restarting: C:\Users\hansk\OneDrive\Documentos\ERP\backend\src\modules\pos\pos.schema.ts has been modified
+[ERROR] 18:30:16 ⨯ Unable to compile TypeScript:
+src/modules/pos/pos.service.ts(679,20): error TS1005: ',' expected.
+src/modules/pos/pos.service.ts(679,23): error TS1005: ',' expected.
+
+[INFO] 18:35:36 Restarting: C:\Users\hansk\OneDrive\Documentos\ERP\backend\src\modules\pos\pos.service.ts has been modified
+Error: listen EADDRINUSE: address already in use 127.0.0.1:3999
+    at Server.setupListenHandle [as _listen2] (node:net:1904:16)
+    at listenInCluster (node:net:1961:12)
+    at doListen (node:net:2135:7)
+    at processTicksAndRejections (node:internal/process/task_queues:83:21)
+[ERROR] 18:35:37 Error: listen EADDRINUSE: address already in use 127.0.0.1:3999
+[INFO] 18:35:58 Restarting: C:\Users\hansk\OneDrive\Documentos\ERP\backend\src\modules\pos\pos.service.ts has been modified
+Error: listen EADDRINUSE: address already in use 127.0.0.1:3999
+    at Server.setupListenHandle [as _listen2] (node:net:1904:16)
+    at listenInCluster (node:net:1961:12)
+    at doListen (node:net:2135:7)
+    at processTicksAndRejections (node:internal/process/task_queues:83:21)
+[ERROR] 18:35:59 Error: listen EADDRINUSE: address already in use 127.0.0.1:3999
+[INFO] 18:37:30 Restarting: C:\Users\hansk\OneDrive\Documentos\ERP\backend\src\modules\pos\pos.service.ts has been modified
+Error: EBUSY: resource busy or locked, open 'C:\Users\hansk\OneDrive\Documentos\ERP\backend\src\modules\pos\pos.service.ts'
+    at Object.readFileSync (node:fs:448:20)
+    at Object.compileChanged (C:\Users\hansk\OneDrive\Documentos\ERP\backend\node_modules\ts-node-dev\lib\compiler.js:210:41)
+    at FSWatcher.restart (C:\Users\hansk\OneDrive\Documentos\ERP\backend\node_modules\ts-node-dev\lib\index.js:226:18)
+    at FSWatcher.emit (node:events:519:28)
+    at FSWatcher.emit (node:domain:488:12)
+    at FSWatcher.emitWithAll (C:\Users\hansk\OneDrive\Documentos\ERP\backend\node_modules\chokidar\index.js:540:8)
+    at FSWatcher._emit (C:\Users\hansk\OneDrive\Documentos\ERP\backend\node_modules\chokidar\index.js:632:8)
+    at listener (C:\Users\hansk\OneDrive\Documentos\ERP\backend\node_modules\chokidar\lib\nodefs-handler.js:370:20) {
+  errno: -4082,
+  code: 'EBUSY',
+  syscall: 'open',
+  path: 'C:\\Users\\hansk\\OneDrive\\Documentos\\ERP\\backend\\src\\modules\\pos\\pos.service.ts'
+}
+Error: listen EADDRINUSE: address already in use 127.0.0.1:3999
+    at Server.setupListenHandle [as _listen2] (node:net:1904:16)
+    at listenInCluster (node:net:1961:12)
+    at doListen (node:net:2135:7)
+    at processTicksAndRejections (node:internal/process/task_queues:83:21)
+[ERROR] 18:37:31 Error: listen EADDRINUSE: address already in use 127.0.0.1:3999
+[INFO] 18:37:46 Restarting: C:\Users\hansk\OneDrive\Documentos\ERP\backend\src\modules\pos\pos.routes.ts has been modified
+Error: listen EADDRINUSE: address already in use 127.0.0.1:3999
+    at Server.setupListenHandle [as _listen2] (node:net:1904:16)
+    at listenInCluster (node:net:1961:12)
+    at doListen (node:net:2135:7)
+    at processTicksAndRejections (node:internal/process/task_queues:83:21)
+[ERROR] 18:37:47 Error: listen EADDRINUSE: address already in use 127.0.0.1:3999
+[INFO] 18:38:01 Restarting: C:\Users\hansk\OneDrive\Documentos\ERP\backend\src\modules\pos\pos.routes.ts has been modified
+Error: listen EADDRINUSE: address already in use 127.0.0.1:3999
+    at Server.setupListenHandle [as _listen2] (node:net:1904:16)
+    at listenInCluster (node:net:1961:12)
+    at doListen (node:net:2135:7)
+    at processTicksAndRejections (node:internal/process/task_queues:83:21)
+[ERROR] 18:38:02 Error: listen EADDRINUSE: address already in use 127.0.0.1:3999
+[INFO] 18:49:16 Restarting: C:\Users\hansk\OneDrive\Documentos\ERP\backend\src\modules\pos\pos.service.ts has been modified
+Error: EBUSY: resource busy or locked, open 'C:\Users\hansk\OneDrive\Documentos\ERP\backend\src\modules\pos\pos.service.ts'
+    at Object.readFileSync (node:fs:448:20)
+    at Object.compileChanged (C:\Users\hansk\OneDrive\Documentos\ERP\backend\node_modules\ts-node-dev\lib\compiler.js:210:41)
+    at FSWatcher.restart (C:\Users\hansk\OneDrive\Documentos\ERP\backend\node_modules\ts-node-dev\lib\index.js:226:18)
+    at FSWatcher.emit (node:events:519:28)
+    at FSWatcher.emit (node:domain:488:12)
+    at FSWatcher.emitWithAll (C:\Users\hansk\OneDrive\Documentos\ERP\backend\node_modules\chokidar\index.js:540:8)
+    at FSWatcher._emit (C:\Users\hansk\OneDrive\Documentos\ERP\backend\node_modules\chokidar\index.js:632:8)
+    at listener (C:\Users\hansk\OneDrive\Documentos\ERP\backend\node_modules\chokidar\lib\nodefs-handler.js:370:20) {
+  errno: -4082,
+  code: 'EBUSY',
+  syscall: 'open',
+  path: 'C:\\Users\\hansk\\OneDrive\\Documentos\\ERP\\backend\\src\\modules\\pos\\pos.service.ts'
+}
+Error: listen EADDRINUSE: address already in use 127.0.0.1:3999
+    at Server.setupListenHandle [as _listen2] (node:net:1904:16)
+    at listenInCluster (node:net:1961:12)
+    at doListen (node:net:2135:7)
+    at processTicksAndRejections (node:internal/process/task_queues:83:21)
+[ERROR] 18:49:17 Error: listen EADDRINUSE: address already in use 127.0.0.1:3999
+[INFO] 18:49:28 Restarting: C:\Users\hansk\OneDrive\Documentos\ERP\backend\src\modules\pos\pos.service.ts has been modified
+Error: EBUSY: resource busy or locked, open 'C:\Users\hansk\OneDrive\Documentos\ERP\backend\src\modules\pos\pos.service.ts'
+    at Object.readFileSync (node:fs:448:20)
+    at Object.compileChanged (C:\Users\hansk\OneDrive\Documentos\ERP\backend\node_modules\ts-node-dev\lib\compiler.js:210:41)
+    at FSWatcher.restart (C:\Users\hansk\OneDrive\Documentos\ERP\backend\node_modules\ts-node-dev\lib\index.js:226:18)
+    at FSWatcher.emit (node:events:519:28)
+    at FSWatcher.emit (node:domain:488:12)
+    at FSWatcher.emitWithAll (C:\Users\hansk\OneDrive\Documentos\ERP\backend\node_modules\chokidar\index.js:540:8)
+    at FSWatcher._emit (C:\Users\hansk\OneDrive\Documentos\ERP\backend\node_modules\chokidar\index.js:632:8)
+    at listener (C:\Users\hansk\OneDrive\Documentos\ERP\backend\node_modules\chokidar\lib\nodefs-handler.js:370:20) {
+  errno: -4082,
+  code: 'EBUSY',
+  syscall: 'open',
+  path: 'C:\\Users\\hansk\\OneDrive\\Documentos\\ERP\\backend\\src\\modules\\pos\\pos.service.ts'
+}
+Error: listen EADDRINUSE: address already in use 127.0.0.1:3999
+    at Server.setupListenHandle [as _listen2] (node:net:1904:16)
+    at listenInCluster (node:net:1961:12)
+    at doListen (node:net:2135:7)
+    at processTicksAndRejections (node:internal/process/task_queues:83:21)
+[ERROR] 18:49:29 Error: listen EADDRINUSE: address already in use 127.0.0.1:3999
+[INFO] 18:49:59 Restarting: C:\Users\hansk\OneDrive\Documentos\ERP\backend\src\modules\pos\pos.service.ts has been modified
+Error: listen EADDRINUSE: address already in use 127.0.0.1:3999
+    at Server.setupListenHandle [as _listen2] (node:net:1904:16)
+    at listenInCluster (node:net:1961:12)
+    at doListen (node:net:2135:7)
+    at processTicksAndRejections (node:internal/process/task_queues:83:21)
+[ERROR] 18:50:00 Error: listen EADDRINUSE: address already in use 127.0.0.1:3999
+[INFO] 18:51:21 Restarting: C:\Users\hansk\OneDrive\Documentos\ERP\backend\src\modules\pos\pos.service.ts has been modified
+Error: EBUSY: resource busy or locked, open 'C:\Users\hansk\OneDrive\Documentos\ERP\backend\src\modules\pos\pos.service.ts'
+    at Object.readFileSync (node:fs:448:20)
+    at Object.compileChanged (C:\Users\hansk\OneDrive\Documentos\ERP\backend\node_modules\ts-node-dev\lib\compiler.js:210:41)
+    at FSWatcher.restart (C:\Users\hansk\OneDrive\Documentos\ERP\backend\node_modules\ts-node-dev\lib\index.js:226:18)
+    at FSWatcher.emit (node:events:519:28)
+    at FSWatcher.emit (node:domain:488:12)
+    at FSWatcher.emitWithAll (C:\Users\hansk\OneDrive\Documentos\ERP\backend\node_modules\chokidar\index.js:540:8)
+    at FSWatcher._emit (C:\Users\hansk\OneDrive\Documentos\ERP\backend\node_modules\chokidar\index.js:632:8)
+    at listener (C:\Users\hansk\OneDrive\Documentos\ERP\backend\node_modules\chokidar\lib\nodefs-handler.js:370:20) {
+  errno: -4082,
+  code: 'EBUSY',
+  syscall: 'open',
+  path: 'C:\\Users\\hansk\\OneDrive\\Documentos\\ERP\\backend\\src\\modules\\pos\\pos.service.ts'
+}
+Error: listen EADDRINUSE: address already in use 127.0.0.1:3999
+    at Server.setupListenHandle [as _listen2] (node:net:1904:16)
+    at listenInCluster (node:net:1961:12)
+    at doListen (node:net:2135:7)
+    at processTicksAndRejections (node:internal/process/task_queues:83:21)
+[ERROR] 18:51:22 Error: listen EADDRINUSE: address already in use 127.0.0.1:3999
+[INFO] 18:53:33 Restarting: C:\Users\hansk\OneDrive\Documentos\ERP\backend\src\modules\pos\pos.service.ts has been modified
+Error: listen EADDRINUSE: address already in use 127.0.0.1:3999
+    at Server.setupListenHandle [as _listen2] (node:net:1904:16)
+    at listenInCluster (node:net:1961:12)
+    at doListen (node:net:2135:7)
+    at processTicksAndRejections (node:internal/process/task_queues:83:21)
+[ERROR] 18:53:35 Error: listen EADDRINUSE: address already in use 127.0.0.1:3999
+[INFO] 18:54:38 Restarting: C:\Users\hansk\OneDrive\Documentos\ERP\backend\src\modules\pos\pos.service.ts has been modified
+Error: listen EADDRINUSE: address already in use 127.0.0.1:3999
+    at Server.setupListenHandle [as _listen2] (node:net:1904:16)
+    at listenInCluster (node:net:1961:12)
+    at doListen (node:net:2135:7)
+    at processTicksAndRejections (node:internal/process/task_queues:83:21)
+[ERROR] 18:54:41 Error: listen EADDRINUSE: address already in use 127.0.0.1:3999
+[INFO] 18:54:55 Restarting: C:\Users\hansk\OneDrive\Documentos\ERP\backend\src\modules\pos\pos.service.ts has been modified
+Error: listen EADDRINUSE: address already in use 127.0.0.1:3999
+    at Server.setupListenHandle [as _listen2] (node:net:1904:16)
+    at listenInCluster (node:net:1961:12)
+    at doListen (node:net:2135:7)
+    at processTicksAndRejections (node:internal/process/task_queues:83:21)
+[ERROR] 18:54:58 Error: listen EADDRINUSE: address already in use 127.0.0.1:3999
+[INFO] 18:55:10 Restarting: C:\Users\hansk\OneDrive\Documentos\ERP\backend\src\modules\pos\pos.service.ts has been modified
+Error: listen EADDRINUSE: address already in use 127.0.0.1:3999
+    at Server.setupListenHandle [as _listen2] (node:net:1904:16)
+    at listenInCluster (node:net:1961:12)
+    at doListen (node:net:2135:7)
+    at processTicksAndRejections (node:internal/process/task_queues:83:21)
+[ERROR] 18:55:13 Error: listen EADDRINUSE: address already in use 127.0.0.1:3999
+[INFO] 18:55:28 Restarting: C:\Users\hansk\OneDrive\Documentos\ERP\backend\src\modules\pos\pos.service.ts has been modified
+Error: listen EADDRINUSE: address already in use 127.0.0.1:3999
+    at Server.setupListenHandle [as _listen2] (node:net:1904:16)
+    at listenInCluster (node:net:1961:12)
+    at doListen (node:net:2135:7)
+    at processTicksAndRejections (node:internal/process/task_queues:83:21)
+[ERROR] 18:55:31 Error: listen EADDRINUSE: address already in use 127.0.0.1:3999
+[INFO] 18:56:50 Restarting: C:\Users\hansk\OneDrive\Documentos\ERP\backend\src\modules\pos\pos.service.ts has been modified
+Compilation error in C:\Users\hansk\OneDrive\Documentos\ERP\backend\src\modules\pos\pos.service.ts
+[ERROR] 18:56:52 ⨯ Unable to compile TypeScript:
+src/modules/pos/pos.service.ts(647,17): error TS1003: Identifier expected.
+src/modules/pos/pos.service.ts(745,27): error TS1005: ',' expected.
+src/modules/pos/pos.service.ts(745,30): error TS1005: ',' expected.
+
+[INFO] 18:57:12 Restarting: C:\Users\hansk\OneDrive\Documentos\ERP\backend\src\modules\pos\pos.service.ts has been modified
+Error: EBUSY: resource busy or locked, open 'C:\Users\hansk\OneDrive\Documentos\ERP\backend\src\modules\pos\pos.service.ts'
+    at Object.readFileSync (node:fs:448:20)
+    at Object.compileChanged (C:\Users\hansk\OneDrive\Documentos\ERP\backend\node_modules\ts-node-dev\lib\compiler.js:210:41)
+    at FSWatcher.restart (C:\Users\hansk\OneDrive\Documentos\ERP\backend\node_modules\ts-node-dev\lib\index.js:226:18)
+    at FSWatcher.emit (node:events:519:28)
+    at FSWatcher.emit (node:domain:488:12)
+    at FSWatcher.emitWithAll (C:\Users\hansk\OneDrive\Documentos\ERP\backend\node_modules\chokidar\index.js:540:8)
+    at FSWatcher._emit (C:\Users\hansk\OneDrive\Documentos\ERP\backend\node_modules\chokidar\index.js:632:8)
+    at listener (C:\Users\hansk\OneDrive\Documentos\ERP\backend\node_modules\chokidar\lib\nodefs-handler.js:370:20) {
+  errno: -4082,
+  code: 'EBUSY',
+  syscall: 'open',
+  path: 'C:\\Users\\hansk\\OneDrive\\Documentos\\ERP\\backend\\src\\modules\\pos\\pos.service.ts'
+}
+Error: listen EADDRINUSE: address already in use 127.0.0.1:3999
+    at Server.setupListenHandle [as _listen2] (node:net:1904:16)
+    at listenInCluster (node:net:1961:12)
+    at doListen (node:net:2135:7)
+    at processTicksAndRejections (node:internal/process/task_queues:83:21)
+[ERROR] 18:57:15 Error: listen EADDRINUSE: address already in use 127.0.0.1:3999
+[INFO] 18:57:49 Restarting: C:\Users\hansk\OneDrive\Documentos\ERP\backend\src\modules\pos\pos.service.ts has been modified
+Error: listen EADDRINUSE: address already in use 127.0.0.1:3999
+    at Server.setupListenHandle [as _listen2] (node:net:1904:16)
+    at listenInCluster (node:net:1961:12)
+    at doListen (node:net:2135:7)
+    at processTicksAndRejections (node:internal/process/task_queues:83:21)
+[ERROR] 18:57:52 Error: listen EADDRINUSE: address already in use 127.0.0.1:3999
+[INFO] 18:58:08 Restarting: C:\Users\hansk\OneDrive\Documentos\ERP\backend\src\modules\pos\pos.routes.ts has been modified
+Error: listen EADDRINUSE: address already in use 127.0.0.1:3999
+    at Server.setupListenHandle [as _listen2] (node:net:1904:16)
+    at listenInCluster (node:net:1961:12)
+    at doListen (node:net:2135:7)
+    at processTicksAndRejections (node:internal/process/task_queues:83:21)
+[ERROR] 18:58:11 Error: listen EADDRINUSE: address already in use 127.0.0.1:3999
+[INFO] 18:58:20 Restarting: C:\Users\hansk\OneDrive\Documentos\ERP\backend\src\shared\permissions.ts has been modified
+Error: listen EADDRINUSE: address already in use 127.0.0.1:3999
+    at Server.setupListenHandle [as _listen2] (node:net:1904:16)
+    at listenInCluster (node:net:1961:12)
+    at doListen (node:net:2135:7)
+    at processTicksAndRejections (node:internal/process/task_queues:83:21)
+[ERROR] 18:58:22 Error: listen EADDRINUSE: address already in use 127.0.0.1:3999
+[INFO] 18:58:34 Restarting: C:\Users\hansk\OneDrive\Documentos\ERP\backend\src\modules\pos\pos.service.ts has been modified
+Error: listen EADDRINUSE: address already in use 127.0.0.1:3999
+    at Server.setupListenHandle [as _listen2] (node:net:1904:16)
+    at listenInCluster (node:net:1961:12)
+    at doListen (node:net:2135:7)
+    at processTicksAndRejections (node:internal/process/task_queues:83:21)
+[ERROR] 18:58:36 Error: listen EADDRINUSE: address already in use 127.0.0.1:3999
+[INFO] 19:21:59 Restarting: C:\Users\hansk\OneDrive\Documentos\ERP\backend\src\modules\pos\pos.service.ts has been modified
+Error: listen EADDRINUSE: address already in use 127.0.0.1:3999
+    at Server.setupListenHandle [as _listen2] (node:net:1904:16)
+    at listenInCluster (node:net:1961:12)
+    at doListen (node:net:2135:7)
+    at processTicksAndRejections (node:internal/process/task_queues:83:21)
+[ERROR] 19:22:01 Error: listen EADDRINUSE: address already in use 127.0.0.1:3999
+[INFO] 19:22:06 Restarting: C:\Users\hansk\OneDrive\Documentos\ERP\backend\src\modules\pos\pos.service.ts has been modified
+Error: listen EADDRINUSE: address already in use 127.0.0.1:3999
+    at Server.setupListenHandle [as _listen2] (node:net:1904:16)
+    at listenInCluster (node:net:1961:12)
+    at doListen (node:net:2135:7)
+    at processTicksAndRejections (node:internal/process/task_queues:83:21)
+[ERROR] 19:22:09 Error: listen EADDRINUSE: address already in use 127.0.0.1:3999
+[INFO] 19:22:20 Restarting: C:\Users\hansk\OneDrive\Documentos\ERP\backend\src\modules\pos\pos.service.ts has been modified
+[2025-11-03 19:22:23.941 -0500] [32mINFO[39m (26080): [36mDatabase connection established[39m
+Error: listen EADDRINUSE: address already in use 127.0.0.1:3999
+    at Server.setupListenHandle [as _listen2] (node:net:1904:16)
+    at listenInCluster (node:net:1961:12)
+    at doListen (node:net:2135:7)
+    at processTicksAndRejections (node:internal/process/task_queues:83:21)
+[ERROR] 19:22:24 Error: listen EADDRINUSE: address already in use 127.0.0.1:3999
+[INFO] 19:35:32 Restarting: C:\Users\hansk\OneDrive\Documentos\ERP\backend\src\modules\pos\pos.service.ts has been modified
+[2025-11-03 19:35:34.658 -0500] [31mERROR[39m (32072): [36mFailed to connect to database[39m
+    error: {
+      "clientVersion": "5.22.0",
+      "isRetryable": false,
+      "name": "InvalidDatasourceError",
+      "code": "P6001"
+    }
+[2025-11-03 19:35:34.660 -0500] [31mERROR[39m (32072): [36mFailed to start server[39m
+    error: {
+      "clientVersion": "5.22.0",
+      "isRetryable": false,
+      "name": "InvalidDatasourceError",
+      "code": "P6001"
+    }
+[INFO] 20:28:02 Restarting: C:\Users\hansk\OneDrive\Documentos\ERP\backend\src\modules\pos\pos.service.ts has been modified
+[2025-11-03 20:28:04.259 -0500] [31mERROR[39m (22064): [36mFailed to connect to database[39m
+    error: {
+      "clientVersion": "5.22.0",
+      "isRetryable": false,
+      "name": "InvalidDatasourceError",
+      "code": "P6001"
+    }
+[2025-11-03 20:28:04.261 -0500] [31mERROR[39m (22064): [36mFailed to start server[39m
+    error: {
+      "clientVersion": "5.22.0",
+      "isRetryable": false,
+      "name": "InvalidDatasourceError",
+      "code": "P6001"
+    }
+[INFO] 23:08:51 Restarting: C:\Users\hansk\OneDrive\Documentos\ERP\backend\src\modules\pos\pos.service.ts has been modified
+Error: listen EADDRINUSE: address already in use 127.0.0.1:3999
+    at Server.setupListenHandle [as _listen2] (node:net:1904:16)
+    at listenInCluster (node:net:1961:12)
+    at doListen (node:net:2135:7)
+    at processTicksAndRejections (node:internal/process/task_queues:83:21)
+[ERROR] 23:08:53 Error: listen EADDRINUSE: address already in use 127.0.0.1:3999
+[INFO] 23:09:00 Restarting: C:\Users\hansk\OneDrive\Documentos\ERP\backend\src\modules\pos\pos.routes.ts has been modified
+Error: listen EADDRINUSE: address already in use 127.0.0.1:3999
+    at Server.setupListenHandle [as _listen2] (node:net:1904:16)
+    at listenInCluster (node:net:1961:12)
+    at doListen (node:net:2135:7)
+    at processTicksAndRejections (node:internal/process/task_queues:83:21)
+[ERROR] 23:09:01 Error: listen EADDRINUSE: address already in use 127.0.0.1:3999
+[INFO] 23:15:31 Restarting: C:\Users\hansk\OneDrive\Documentos\ERP\backend\src\modules\pos\pos.routes.ts has been modified
+Error: listen EADDRINUSE: address already in use 127.0.0.1:3999
+    at Server.setupListenHandle [as _listen2] (node:net:1904:16)
+    at listenInCluster (node:net:1961:12)
+    at doListen (node:net:2135:7)
+    at processTicksAndRejections (node:internal/process/task_queues:83:21)
+[ERROR] 23:15:32 Error: listen EADDRINUSE: address already in use 127.0.0.1:3999
+[INFO] 23:59:47 Restarting: C:\Users\hansk\OneDrive\Documentos\ERP\backend\src\modules\pos\pos.schema.ts has been modified
+Error: listen EADDRINUSE: address already in use 127.0.0.1:3999
+    at Server.setupListenHandle [as _listen2] (node:net:1904:16)
+    at listenInCluster (node:net:1961:12)
+    at doListen (node:net:2135:7)
+    at processTicksAndRejections (node:internal/process/task_queues:83:21)
+[ERROR] 23:59:48 Error: listen EADDRINUSE: address already in use 127.0.0.1:3999
+[INFO] 00:00:06 Restarting: C:\Users\hansk\OneDrive\Documentos\ERP\backend\src\modules\pos\pos.service.ts has been modified
+Error: listen EADDRINUSE: address already in use 127.0.0.1:3999
+    at Server.setupListenHandle [as _listen2] (node:net:1904:16)
+    at listenInCluster (node:net:1961:12)
+    at doListen (node:net:2135:7)
+    at processTicksAndRejections (node:internal/process/task_queues:83:21)
+[ERROR] 00:00:08 Error: listen EADDRINUSE: address already in use 127.0.0.1:3999
+[INFO] 00:00:23 Restarting: C:\Users\hansk\OneDrive\Documentos\ERP\backend\src\modules\pos\pos.service.ts has been modified
+Error: listen EADDRINUSE: address already in use 127.0.0.1:3999
+    at Server.setupListenHandle [as _listen2] (node:net:1904:16)
+    at listenInCluster (node:net:1961:12)
+    at doListen (node:net:2135:7)
+    at processTicksAndRejections (node:internal/process/task_queues:83:21)
+[ERROR] 00:00:25 Error: listen EADDRINUSE: address already in use 127.0.0.1:3999
+[INFO] 00:00:34 Restarting: C:\Users\hansk\OneDrive\Documentos\ERP\backend\src\modules\pos\pos.service.ts has been modified
+Error: listen EADDRINUSE: address already in use 127.0.0.1:3999
+    at Server.setupListenHandle [as _listen2] (node:net:1904:16)
+    at listenInCluster (node:net:1961:12)
+    at doListen (node:net:2135:7)
+    at processTicksAndRejections (node:internal/process/task_queues:83:21)
+[ERROR] 00:00:36 Error: listen EADDRINUSE: address already in use 127.0.0.1:3999
+[INFO] 00:00:56 Restarting: C:\Users\hansk\OneDrive\Documentos\ERP\backend\src\modules\pos\pos.service.ts has been modified
+Error: listen EADDRINUSE: address already in use 127.0.0.1:3999
+    at Server.setupListenHandle [as _listen2] (node:net:1904:16)
+    at listenInCluster (node:net:1961:12)
+    at doListen (node:net:2135:7)
+    at processTicksAndRejections (node:internal/process/task_queues:83:21)
+[ERROR] 00:00:57 Error: listen EADDRINUSE: address already in use 127.0.0.1:3999
+[INFO] 00:01:11 Restarting: C:\Users\hansk\OneDrive\Documentos\ERP\backend\src\modules\pos\pos.service.ts has been modified
+Error: listen EADDRINUSE: address already in use 127.0.0.1:3999
+    at Server.setupListenHandle [as _listen2] (node:net:1904:16)
+    at listenInCluster (node:net:1961:12)
+    at doListen (node:net:2135:7)
+    at processTicksAndRejections (node:internal/process/task_queues:83:21)
+[ERROR] 00:01:12 Error: listen EADDRINUSE: address already in use 127.0.0.1:3999
+[INFO] 00:45:50 Restarting: C:\Users\hansk\OneDrive\Documentos\ERP\backend\src\modules\pos\pos.service.ts has been modified
+[2025-11-04 00:45:54.554 -0500] [31mERROR[39m (38656): [36mFailed to connect to database[39m
+    error: {
+      "clientVersion": "5.22.0",
+      "isRetryable": false,
+      "name": "InvalidDatasourceError",
+      "code": "P6001"
+    }
+[2025-11-04 00:45:54.555 -0500] [31mERROR[39m (38656): [36mFailed to start server[39m
+    error: {
+      "clientVersion": "5.22.0",
+      "isRetryable": false,
+      "name": "InvalidDatasourceError",
+      "code": "P6001"
+    }
+[INFO] 09:43:52 Restarting: C:\Users\hansk\OneDrive\Documentos\ERP\backend\src\modules\pos\pos.schema.ts has been modified
+[2025-11-04 09:43:54.706 -0500] [31mERROR[39m (7444): [36mFailed to connect to database[39m
+    error: {
+      "clientVersion": "5.22.0",
+      "isRetryable": false,
+      "name": "InvalidDatasourceError",
+      "code": "P6001"
+    }
+[2025-11-04 09:43:54.707 -0500] [31mERROR[39m (7444): [36mFailed to start server[39m
+    error: {
+      "clientVersion": "5.22.0",
+      "isRetryable": false,
+      "name": "InvalidDatasourceError",
+      "code": "P6001"
+    }
+[INFO] 09:44:26 Restarting: C:\Users\hansk\OneDrive\Documentos\ERP\backend\src\modules\pos\pos.schema.ts has been modified
+[2025-11-04 09:44:27.884 -0500] [31mERROR[39m (34792): [36mFailed to connect to database[39m
+    error: {
+      "clientVersion": "5.22.0",
+      "isRetryable": false,
+      "name": "InvalidDatasourceError",
+      "code": "P6001"
+    }
+[2025-11-04 09:44:27.885 -0500] [31mERROR[39m (34792): [36mFailed to start server[39m
+    error: {
+      "clientVersion": "5.22.0",
+      "isRetryable": false,
+      "name": "InvalidDatasourceError",
+      "code": "P6001"
+    }
+[INFO] 09:44:33 Restarting: C:\Users\hansk\OneDrive\Documentos\ERP\backend\src\modules\pos\pos.schema.ts has been modified
+[2025-11-04 09:44:35.385 -0500] [31mERROR[39m (21344): [36mFailed to connect to database[39m
+    error: {
+      "clientVersion": "5.22.0",
+      "isRetryable": false,
+      "name": "InvalidDatasourceError",
+      "code": "P6001"
+    }
+[2025-11-04 09:44:35.387 -0500] [31mERROR[39m (21344): [36mFailed to start server[39m
+    error: {
+      "clientVersion": "5.22.0",
+      "isRetryable": false,
+      "name": "InvalidDatasourceError",
+      "code": "P6001"
+    }
+[INFO] 09:46:05 Restarting: C:\Users\hansk\OneDrive\Documentos\ERP\backend\src\modules\pos\pos.service.ts has been modified
+[2025-11-04 09:46:07.850 -0500] [31mERROR[39m (35768): [36mFailed to connect to database[39m
+    error: {
+      "clientVersion": "5.22.0",
+      "isRetryable": false,
+      "name": "InvalidDatasourceError",
+      "code": "P6001"
+    }
+[2025-11-04 09:46:07.852 -0500] [31mERROR[39m (35768): [36mFailed to start server[39m
+    error: {
+      "clientVersion": "5.22.0",
+      "isRetryable": false,
+      "name": "InvalidDatasourceError",
+      "code": "P6001"
+    }
+[INFO] 09:46:22 Restarting: C:\Users\hansk\OneDrive\Documentos\ERP\backend\src\modules\pos\pos.service.ts has been modified
+Error: EBUSY: resource busy or locked, open 'C:\Users\hansk\OneDrive\Documentos\ERP\backend\src\modules\pos\pos.service.ts'
+    at Object.readFileSync (node:fs:448:20)
+    at Object.compile (C:\Users\hansk\OneDrive\Documentos\ERP\backend\node_modules\ts-node-dev\lib\compiler.js:223:37)
+    at Object.compileChanged (C:\Users\hansk\OneDrive\Documentos\ERP\backend\node_modules\ts-node-dev\lib\compiler.js:211:26)
+    at FSWatcher.restart (C:\Users\hansk\OneDrive\Documentos\ERP\backend\node_modules\ts-node-dev\lib\index.js:226:18)
+    at FSWatcher.emit (node:events:519:28)
+    at FSWatcher.emit (node:domain:488:12)
+    at FSWatcher.emitWithAll (C:\Users\hansk\OneDrive\Documentos\ERP\backend\node_modules\chokidar\index.js:540:8)
+    at FSWatcher._emit (C:\Users\hansk\OneDrive\Documentos\ERP\backend\node_modules\chokidar\index.js:632:8)
+    at listener (C:\Users\hansk\OneDrive\Documentos\ERP\backend\node_modules\chokidar\lib\nodefs-handler.js:370:20) {
+  errno: -4082,
+  code: 'EBUSY',
+  syscall: 'open',
+  path: 'C:\\Users\\hansk\\OneDrive\\Documentos\\ERP\\backend\\src\\modules\\pos\\pos.service.ts'
+}
+[2025-11-04 09:46:25.028 -0500] [31mERROR[39m (39888): [36mFailed to connect to database[39m
+    error: {
+      "clientVersion": "5.22.0",
+      "isRetryable": false,
+      "name": "InvalidDatasourceError",
+      "code": "P6001"
+    }
+[2025-11-04 09:46:25.031 -0500] [31mERROR[39m (39888): [36mFailed to start server[39m
+    error: {
+      "clientVersion": "5.22.0",
+      "isRetryable": false,
+      "name": "InvalidDatasourceError",
+      "code": "P6001"
+    }
+[INFO] 09:46:35 Restarting: C:\Users\hansk\OneDrive\Documentos\ERP\backend\src\modules\pos\pos.service.ts has been modified
+Error: EBUSY: resource busy or locked, open 'C:\Users\hansk\OneDrive\Documentos\ERP\backend\src\modules\pos\pos.service.ts'
+    at Object.readFileSync (node:fs:448:20)
+    at Object.compileChanged (C:\Users\hansk\OneDrive\Documentos\ERP\backend\node_modules\ts-node-dev\lib\compiler.js:210:41)
+    at FSWatcher.restart (C:\Users\hansk\OneDrive\Documentos\ERP\backend\node_modules\ts-node-dev\lib\index.js:226:18)
+    at FSWatcher.emit (node:events:519:28)
+    at FSWatcher.emit (node:domain:488:12)
+    at FSWatcher.emitWithAll (C:\Users\hansk\OneDrive\Documentos\ERP\backend\node_modules\chokidar\index.js:540:8)
+    at FSWatcher._emit (C:\Users\hansk\OneDrive\Documentos\ERP\backend\node_modules\chokidar\index.js:632:8)
+    at listener (C:\Users\hansk\OneDrive\Documentos\ERP\backend\node_modules\chokidar\lib\nodefs-handler.js:370:20) {
+  errno: -4082,
+  code: 'EBUSY',
+  syscall: 'open',
+  path: 'C:\\Users\\hansk\\OneDrive\\Documentos\\ERP\\backend\\src\\modules\\pos\\pos.service.ts'
+}
+[2025-11-04 09:46:38.460 -0500] [31mERROR[39m (29212): [36mFailed to connect to database[39m
+    error: {
+      "clientVersion": "5.22.0",
+      "isRetryable": false,
+      "name": "InvalidDatasourceError",
+      "code": "P6001"
+    }
+[2025-11-04 09:46:38.463 -0500] [31mERROR[39m (29212): [36mFailed to start server[39m
+    error: {
+      "clientVersion": "5.22.0",
+      "isRetryable": false,
+      "name": "InvalidDatasourceError",
+      "code": "P6001"
+    }
+[INFO] 09:46:55 Restarting: C:\Users\hansk\OneDrive\Documentos\ERP\backend\src\modules\pos\pos.service.ts has been modified
+[2025-11-04 09:46:57.222 -0500] [31mERROR[39m (10476): [36mFailed to connect to database[39m
+    error: {
+      "clientVersion": "5.22.0",
+      "isRetryable": false,
+      "name": "InvalidDatasourceError",
+      "code": "P6001"
+    }
+[2025-11-04 09:46:57.224 -0500] [31mERROR[39m (10476): [36mFailed to start server[39m
+    error: {
+      "clientVersion": "5.22.0",
+      "isRetryable": false,
+      "name": "InvalidDatasourceError",
+      "code": "P6001"
+    }
+[INFO] 09:48:16 Restarting: C:\Users\hansk\OneDrive\Documentos\ERP\backend\src\modules\pos\pos.service.ts has been modified
+Error: EBUSY: resource busy or locked, open 'C:\Users\hansk\OneDrive\Documentos\ERP\backend\src\modules\pos\pos.service.ts'
+    at Object.readFileSync (node:fs:448:20)
+    at Object.compile (C:\Users\hansk\OneDrive\Documentos\ERP\backend\node_modules\ts-node-dev\lib\compiler.js:223:37)
+    at Object.compileChanged (C:\Users\hansk\OneDrive\Documentos\ERP\backend\node_modules\ts-node-dev\lib\compiler.js:211:26)
+    at FSWatcher.restart (C:\Users\hansk\OneDrive\Documentos\ERP\backend\node_modules\ts-node-dev\lib\index.js:226:18)
+    at FSWatcher.emit (node:events:519:28)
+    at FSWatcher.emit (node:domain:488:12)
+    at FSWatcher.emitWithAll (C:\Users\hansk\OneDrive\Documentos\ERP\backend\node_modules\chokidar\index.js:540:8)
+    at FSWatcher._emit (C:\Users\hansk\OneDrive\Documentos\ERP\backend\node_modules\chokidar\index.js:632:8)
+    at listener (C:\Users\hansk\OneDrive\Documentos\ERP\backend\node_modules\chokidar\lib\nodefs-handler.js:370:20) {
+  errno: -4082,
+  code: 'EBUSY',
+  syscall: 'open',
+  path: 'C:\\Users\\hansk\\OneDrive\\Documentos\\ERP\\backend\\src\\modules\\pos\\pos.service.ts'
+}
+[2025-11-04 09:48:20.050 -0500] [31mERROR[39m (33724): [36mFailed to connect to database[39m
+    error: {
+      "clientVersion": "5.22.0",
+      "isRetryable": false,
+      "name": "InvalidDatasourceError",
+      "code": "P6001"
+    }
+[2025-11-04 09:48:20.052 -0500] [31mERROR[39m (33724): [36mFailed to start server[39m
+    error: {
+      "clientVersion": "5.22.0",
+      "isRetryable": false,
+      "name": "InvalidDatasourceError",
+      "code": "P6001"
+    }
+[INFO] 09:48:49 Restarting: C:\Users\hansk\OneDrive\Documentos\ERP\backend\src\modules\pos\pos.service.ts has been modified
+[2025-11-04 09:48:52.341 -0500] [31mERROR[39m (45932): [36mFailed to connect to database[39m
+    error: {
+      "clientVersion": "5.22.0",
+      "isRetryable": false,
+      "name": "InvalidDatasourceError",
+      "code": "P6001"
+    }
+[2025-11-04 09:48:52.343 -0500] [31mERROR[39m (45932): [36mFailed to start server[39m
+    error: {
+      "clientVersion": "5.22.0",
+      "isRetryable": false,
+      "name": "InvalidDatasourceError",
+      "code": "P6001"
+    }
+[INFO] 09:49:10 Restarting: C:\Users\hansk\OneDrive\Documentos\ERP\backend\src\modules\pos\pos.service.ts has been modified
+[2025-11-04 09:49:14.319 -0500] [31mERROR[39m (30492): [36mFailed to connect to database[39m
+    error: {
+      "clientVersion": "5.22.0",
+      "isRetryable": false,
+      "name": "InvalidDatasourceError",
+      "code": "P6001"
+    }
+[2025-11-04 09:49:14.322 -0500] [31mERROR[39m (30492): [36mFailed to start server[39m
+    error: {
+      "clientVersion": "5.22.0",
+      "isRetryable": false,
+      "name": "InvalidDatasourceError",
+      "code": "P6001"
+    }
+[INFO] 09:49:17 Restarting: C:\Users\hansk\OneDrive\Documentos\ERP\backend\src\modules\pos\pos.service.ts has been modified
+[2025-11-04 09:49:20.478 -0500] [31mERROR[39m (6148): [36mFailed to connect to database[39m
+    error: {
+      "clientVersion": "5.22.0",
+      "isRetryable": false,
+      "name": "InvalidDatasourceError",
+      "code": "P6001"
+    }
+[2025-11-04 09:49:20.480 -0500] [31mERROR[39m (6148): [36mFailed to start server[39m
+    error: {
+      "clientVersion": "5.22.0",
+      "isRetryable": false,
+      "name": "InvalidDatasourceError",
+      "code": "P6001"
+    }
+[INFO] 09:49:25 Restarting: C:\Users\hansk\OneDrive\Documentos\ERP\backend\src\modules\pos\pos.service.ts has been modified
+[2025-11-04 09:49:27.425 -0500] [31mERROR[39m (43320): [36mFailed to connect to database[39m
+    error: {
+      "clientVersion": "5.22.0",
+      "isRetryable": false,
+      "name": "InvalidDatasourceError",
+      "code": "P6001"
+    }
+[2025-11-04 09:49:27.429 -0500] [31mERROR[39m (43320): [36mFailed to start server[39m
+    error: {
+      "clientVersion": "5.22.0",
+      "isRetryable": false,
+      "name": "InvalidDatasourceError",
+      "code": "P6001"
+    }
+[INFO] 09:55:47 Restarting: C:\Users\hansk\OneDrive\Documentos\ERP\backend\src\modules\pos\pos.service.ts has been modified
+Error: EBUSY: resource busy or locked, open 'C:\Users\hansk\OneDrive\Documentos\ERP\backend\src\modules\pos\pos.service.ts'
+    at Object.readFileSync (node:fs:448:20)
+    at Object.compileChanged (C:\Users\hansk\OneDrive\Documentos\ERP\backend\node_modules\ts-node-dev\lib\compiler.js:210:41)
+    at FSWatcher.restart (C:\Users\hansk\OneDrive\Documentos\ERP\backend\node_modules\ts-node-dev\lib\index.js:226:18)
+    at FSWatcher.emit (node:events:519:28)
+    at FSWatcher.emit (node:domain:488:12)
+    at FSWatcher.emitWithAll (C:\Users\hansk\OneDrive\Documentos\ERP\backend\node_modules\chokidar\index.js:540:8)
+    at FSWatcher._emit (C:\Users\hansk\OneDrive\Documentos\ERP\backend\node_modules\chokidar\index.js:632:8)
+    at listener (C:\Users\hansk\OneDrive\Documentos\ERP\backend\node_modules\chokidar\lib\nodefs-handler.js:370:20) {
+  errno: -4082,
+  code: 'EBUSY',
+  syscall: 'open',
+  path: 'C:\\Users\\hansk\\OneDrive\\Documentos\\ERP\\backend\\src\\modules\\pos\\pos.service.ts'
+}
+[2025-11-04 09:55:49.427 -0500] [31mERROR[39m (26328): [36mFailed to connect to database[39m
+    error: {
+      "clientVersion": "5.22.0",
+      "isRetryable": false,
+      "name": "InvalidDatasourceError",
+      "code": "P6001"
+    }
+[2025-11-04 09:55:49.428 -0500] [31mERROR[39m (26328): [36mFailed to start server[39m
+    error: {
+      "clientVersion": "5.22.0",
+      "isRetryable": false,
+      "name": "InvalidDatasourceError",
+      "code": "P6001"
+    }
+[INFO] 00:21:12 Restarting: C:\Users\hansk\OneDrive\Documentos\ERP\backend\src\modules\pos\pos.service.ts has been modified
+[2025-11-09 00:21:15.644 -0500] [31mERROR[39m (36344): [36mFailed to connect to database[39m
+    error: {
+      "clientVersion": "5.22.0",
+      "isRetryable": false,
+      "name": "InvalidDatasourceError",
+      "code": "P6001"
+    }
+[2025-11-09 00:21:15.646 -0500] [31mERROR[39m (36344): [36mFailed to start server[39m
+    error: {
+      "clientVersion": "5.22.0",
+      "isRetryable": false,
+      "name": "InvalidDatasourceError",
+      "code": "P6001"
+    }
+[INFO] 00:23:45 Restarting: C:\Users\hansk\OneDrive\Documentos\ERP\backend\src\modules\pos\pos.service.ts has been modified
+[2025-11-09 00:23:46.863 -0500] [31mERROR[39m (14156): [36mFailed to connect to database[39m
+    error: {
+      "clientVersion": "5.22.0",
+      "isRetryable": false,
+      "name": "InvalidDatasourceError",
+      "code": "P6001"
+    }
+[2025-11-09 00:23:46.864 -0500] [31mERROR[39m (14156): [36mFailed to start server[39m
+    error: {
+      "clientVersion": "5.22.0",
+      "isRetryable": false,
+      "name": "InvalidDatasourceError",
+      "code": "P6001"
+    }
+[INFO] 00:27:26 Restarting: C:\Users\hansk\OneDrive\Documentos\ERP\backend\src\modules\pos\pos.service.ts has been modified
+Error: EBUSY: resource busy or locked, open 'C:\Users\hansk\OneDrive\Documentos\ERP\backend\src\modules\pos\pos.service.ts'
+    at Object.readFileSync (node:fs:448:20)
+    at Object.compileChanged (C:\Users\hansk\OneDrive\Documentos\ERP\backend\node_modules\ts-node-dev\lib\compiler.js:210:41)
+    at FSWatcher.restart (C:\Users\hansk\OneDrive\Documentos\ERP\backend\node_modules\ts-node-dev\lib\index.js:226:18)
+    at FSWatcher.emit (node:events:519:28)
+    at FSWatcher.emit (node:domain:488:12)
+    at FSWatcher.emitWithAll (C:\Users\hansk\OneDrive\Documentos\ERP\backend\node_modules\chokidar\index.js:540:8)
+    at FSWatcher._emit (C:\Users\hansk\OneDrive\Documentos\ERP\backend\node_modules\chokidar\index.js:632:8)
+    at listener (C:\Users\hansk\OneDrive\Documentos\ERP\backend\node_modules\chokidar\lib\nodefs-handler.js:370:20) {
+  errno: -4082,
+  code: 'EBUSY',
+  syscall: 'open',
+  path: 'C:\\Users\\hansk\\OneDrive\\Documentos\\ERP\\backend\\src\\modules\\pos\\pos.service.ts'
+}
+[2025-11-09 00:27:28.402 -0500] [31mERROR[39m (44100): [36mFailed to connect to database[39m
+    error: {
+      "clientVersion": "5.22.0",
+      "isRetryable": false,
+      "name": "InvalidDatasourceError",
+      "code": "P6001"
+    }
+[2025-11-09 00:27:28.404 -0500] [31mERROR[39m (44100): [36mFailed to start server[39m
+    error: {
+      "clientVersion": "5.22.0",
+      "isRetryable": false,
+      "name": "InvalidDatasourceError",
+      "code": "P6001"
+    }
+[INFO] 00:31:18 Restarting: C:\Users\hansk\OneDrive\Documentos\ERP\backend\src\modules\pos\pos.service.ts has been modified
+Error: EBUSY: resource busy or locked, open 'C:\Users\hansk\OneDrive\Documentos\ERP\backend\src\modules\pos\pos.service.ts'
+    at Object.readFileSync (node:fs:448:20)
+    at Object.compile (C:\Users\hansk\OneDrive\Documentos\ERP\backend\node_modules\ts-node-dev\lib\compiler.js:223:37)
+    at Object.compileChanged (C:\Users\hansk\OneDrive\Documentos\ERP\backend\node_modules\ts-node-dev\lib\compiler.js:211:26)
+    at FSWatcher.restart (C:\Users\hansk\OneDrive\Documentos\ERP\backend\node_modules\ts-node-dev\lib\index.js:226:18)
+    at FSWatcher.emit (node:events:519:28)
+    at FSWatcher.emit (node:domain:488:12)
+    at FSWatcher.emitWithAll (C:\Users\hansk\OneDrive\Documentos\ERP\backend\node_modules\chokidar\index.js:540:8)
+    at FSWatcher._emit (C:\Users\hansk\OneDrive\Documentos\ERP\backend\node_modules\chokidar\index.js:632:8)
+    at listener (C:\Users\hansk\OneDrive\Documentos\ERP\backend\node_modules\chokidar\lib\nodefs-handler.js:370:20) {
+  errno: -4082,
+  code: 'EBUSY',
+  syscall: 'open',
+  path: 'C:\\Users\\hansk\\OneDrive\\Documentos\\ERP\\backend\\src\\modules\\pos\\pos.service.ts'
+}
+Compilation error in C:\Users\hansk\OneDrive\Documentos\ERP\backend\src\modules\pos\pos.service.ts
+[ERROR] 00:31:21 ⨯ Unable to compile TypeScript:
+src/modules/pos/pos.service.ts(922,37): error TS1005: ',' expected.
+src/modules/pos/pos.service.ts(922,47): error TS1005: ',' expected.
+src/modules/pos/pos.service.ts(1022,39): error TS1005: ',' expected.
+src/modules/pos/pos.service.ts(1022,49): error TS1005: ',' expected.
+src/modules/pos/pos.service.ts(1092,1): error TS1005: '}' expected.
+
+[INFO] 00:31:51 Restarting: C:\Users\hansk\OneDrive\Documentos\ERP\backend\src\modules\pos\pos.service.ts has been modified
+Compilation error in C:\Users\hansk\OneDrive\Documentos\ERP\backend\src\modules\pos\pos.service.ts
+[ERROR] 00:31:54 ⨯ Unable to compile TypeScript:
+src/modules/pos/pos.service.ts(922,37): error TS1005: ',' expected.
+src/modules/pos/pos.service.ts(922,47): error TS1005: ',' expected.
+src/modules/pos/pos.service.ts(1092,1): error TS1005: '}' expected.
+
+[INFO] 00:32:12 Restarting: C:\Users\hansk\OneDrive\Documentos\ERP\backend\src\modules\pos\pos.service.ts has been modified
+Compilation error in C:\Users\hansk\OneDrive\Documentos\ERP\backend\src\modules\pos\pos.service.ts
+[ERROR] 00:32:14 ⨯ Unable to compile TypeScript:
+src/modules/pos/pos.service.ts(922,37): error TS1005: ',' expected.
+src/modules/pos/pos.service.ts(922,47): error TS1005: ',' expected.
+
+[INFO] 00:32:27 Restarting: C:\Users\hansk\OneDrive\Documentos\ERP\backend\src\modules\pos\pos.service.ts has been modified
+Error: EBUSY: resource busy or locked, open 'C:\Users\hansk\OneDrive\Documentos\ERP\backend\src\modules\pos\pos.service.ts'
+    at Object.readFileSync (node:fs:448:20)
+    at Object.compileChanged (C:\Users\hansk\OneDrive\Documentos\ERP\backend\node_modules\ts-node-dev\lib\compiler.js:210:41)
+    at FSWatcher.restart (C:\Users\hansk\OneDrive\Documentos\ERP\backend\node_modules\ts-node-dev\lib\index.js:226:18)
+    at FSWatcher.emit (node:events:519:28)
+    at FSWatcher.emit (node:domain:488:12)
+    at FSWatcher.emitWithAll (C:\Users\hansk\OneDrive\Documentos\ERP\backend\node_modules\chokidar\index.js:540:8)
+    at FSWatcher._emit (C:\Users\hansk\OneDrive\Documentos\ERP\backend\node_modules\chokidar\index.js:632:8)
+    at listener (C:\Users\hansk\OneDrive\Documentos\ERP\backend\node_modules\chokidar\lib\nodefs-handler.js:370:20) {
+  errno: -4082,
+  code: 'EBUSY',
+  syscall: 'open',
+  path: 'C:\\Users\\hansk\\OneDrive\\Documentos\\ERP\\backend\\src\\modules\\pos\\pos.service.ts'
+}
+[2025-11-09 00:32:29.333 -0500] [31mERROR[39m (45016): [36mFailed to connect to database[39m
+    error: {
+      "clientVersion": "5.22.0",
+      "isRetryable": false,
+      "name": "InvalidDatasourceError",
+      "code": "P6001"
+    }
+[2025-11-09 00:32:29.335 -0500] [31mERROR[39m (45016): [36mFailed to start server[39m
+    error: {
+      "clientVersion": "5.22.0",
+      "isRetryable": false,
+      "name": "InvalidDatasourceError",
+      "code": "P6001"
+    }
+[INFO] 00:32:50 Restarting: C:\Users\hansk\OneDrive\Documentos\ERP\backend\src\modules\pos\pos.routes.ts has been modified
+[2025-11-09 00:32:53.182 -0500] [31mERROR[39m (45844): [36mFailed to connect to database[39m
+    error: {
+      "clientVersion": "5.22.0",
+      "isRetryable": false,
+      "name": "InvalidDatasourceError",
+      "code": "P6001"
+    }
+[2025-11-09 00:32:53.184 -0500] [31mERROR[39m (45844): [36mFailed to start server[39m
+    error: {
+      "clientVersion": "5.22.0",
+      "isRetryable": false,
+      "name": "InvalidDatasourceError",
+      "code": "P6001"
+    }
+[INFO] 00:32:57 Restarting: C:\Users\hansk\OneDrive\Documentos\ERP\backend\src\modules\pos\pos.routes.ts has been modified
+[2025-11-09 00:32:59.671 -0500] [31mERROR[39m (38380): [36mFailed to connect to database[39m
+    error: {
+      "clientVersion": "5.22.0",
+      "isRetryable": false,
+      "name": "InvalidDatasourceError",
+      "code": "P6001"
+    }
+[2025-11-09 00:32:59.674 -0500] [31mERROR[39m (38380): [36mFailed to start server[39m
+    error: {
+      "clientVersion": "5.22.0",
+      "isRetryable": false,
+      "name": "InvalidDatasourceError",
+      "code": "P6001"
+    }
+[INFO] 00:33:39 Restarting: C:\Users\hansk\OneDrive\Documentos\ERP\backend\src\modules\pos\pos.service.ts has been modified
+[2025-11-09 00:33:42.035 -0500] [31mERROR[39m (6024): [36mFailed to connect to database[39m
+    error: {
+      "clientVersion": "5.22.0",
+      "isRetryable": false,
+      "name": "InvalidDatasourceError",
+      "code": "P6001"
+    }
+[2025-11-09 00:33:42.037 -0500] [31mERROR[39m (6024): [36mFailed to start server[39m
+    error: {
+      "clientVersion": "5.22.0",
+      "isRetryable": false,
+      "name": "InvalidDatasourceError",
+      "code": "P6001"
+    }
+[INFO] 00:41:13 Restarting: C:\Users\hansk\OneDrive\Documentos\ERP\backend\src\modules\pos\pos.service.ts has been modified
+[2025-11-09 00:41:16.688 -0500] [31mERROR[39m (35876): [36mFailed to connect to database[39m
+    error: {
+      "clientVersion": "5.22.0",
+      "isRetryable": false,
+      "name": "InvalidDatasourceError",
+      "code": "P6001"
+    }
+[2025-11-09 00:41:16.691 -0500] [31mERROR[39m (35876): [36mFailed to start server[39m
+    error: {
+      "clientVersion": "5.22.0",
+      "isRetryable": false,
+      "name": "InvalidDatasourceError",
+      "code": "P6001"
+    }
+[INFO] 00:41:17 Restarting: C:\Users\hansk\OneDrive\Documentos\ERP\backend\src\modules\pos\pos.service.ts has been modified
+[2025-11-09 00:41:20.563 -0500] [31mERROR[39m (41472): [36mFailed to connect to database[39m
+    error: {
+      "clientVersion": "5.22.0",
+      "isRetryable": false,
+      "name": "InvalidDatasourceError",
+      "code": "P6001"
+    }
+[2025-11-09 00:41:20.566 -0500] [31mERROR[39m (41472): [36mFailed to start server[39m
+    error: {
+      "clientVersion": "5.22.0",
+      "isRetryable": false,
+      "name": "InvalidDatasourceError",
+      "code": "P6001"
+    }
+[INFO] 00:41:26 Restarting: C:\Users\hansk\OneDrive\Documentos\ERP\backend\src\modules\pos\pos.service.ts has been modified
+[2025-11-09 00:41:28.788 -0500] [31mERROR[39m (40020): [36mFailed to connect to database[39m
+    error: {
+      "clientVersion": "5.22.0",
+      "isRetryable": false,
+      "name": "InvalidDatasourceError",
+      "code": "P6001"
+    }
+[2025-11-09 00:41:28.791 -0500] [31mERROR[39m (40020): [36mFailed to start server[39m
+    error: {
+      "clientVersion": "5.22.0",
+      "isRetryable": false,
+      "name": "InvalidDatasourceError",
+      "code": "P6001"
+    }
+[INFO] 00:41:32 Restarting: C:\Users\hansk\OneDrive\Documentos\ERP\backend\src\modules\pos\pos.service.ts has been modified
+[2025-11-09 00:41:37.093 -0500] [31mERROR[39m (40596): [36mFailed to connect to database[39m
+    error: {
+      "clientVersion": "5.22.0",
+      "isRetryable": false,
+      "name": "InvalidDatasourceError",
+      "code": "P6001"
+    }
+[2025-11-09 00:41:37.100 -0500] [31mERROR[39m (40596): [36mFailed to start server[39m
+    error: {
+      "clientVersion": "5.22.0",
+      "isRetryable": false,
+      "name": "InvalidDatasourceError",
+      "code": "P6001"
+    }
+[INFO] 00:41:56 Restarting: C:\Users\hansk\OneDrive\Documentos\ERP\backend\src\modules\pos\pos.service.ts has been modified
+[2025-11-09 00:41:59.092 -0500] [31mERROR[39m (35088): [36mFailed to connect to database[39m
+    error: {
+      "clientVersion": "5.22.0",
+      "isRetryable": false,
+      "name": "InvalidDatasourceError",
+      "code": "P6001"
+    }
+[2025-11-09 00:41:59.095 -0500] [31mERROR[39m (35088): [36mFailed to start server[39m
+    error: {
+      "clientVersion": "5.22.0",
+      "isRetryable": false,
+      "name": "InvalidDatasourceError",
+      "code": "P6001"
+    }
+[INFO] 00:42:02 Restarting: C:\Users\hansk\OneDrive\Documentos\ERP\backend\src\modules\pos\pos.service.ts has been modified
+[2025-11-09 00:42:04.709 -0500] [31mERROR[39m (43124): [36mFailed to connect to database[39m
+    error: {
+      "clientVersion": "5.22.0",
+      "isRetryable": false,
+      "name": "InvalidDatasourceError",
+      "code": "P6001"
+    }
+[2025-11-09 00:42:04.711 -0500] [31mERROR[39m (43124): [36mFailed to start server[39m
+    error: {
+      "clientVersion": "5.22.0",
+      "isRetryable": false,
+      "name": "InvalidDatasourceError",
+      "code": "P6001"
+    }
+[INFO] 00:42:34 Restarting: C:\Users\hansk\OneDrive\Documentos\ERP\backend\src\modules\pos\pos.service.ts has been modified
+[2025-11-09 00:42:36.903 -0500] [31mERROR[39m (38280): [36mFailed to connect to database[39m
+    error: {
+      "clientVersion": "5.22.0",
+      "isRetryable": false,
+      "name": "InvalidDatasourceError",
+      "code": "P6001"
+    }
+[2025-11-09 00:42:36.907 -0500] [31mERROR[39m (38280): [36mFailed to start server[39m
+    error: {
+      "clientVersion": "5.22.0",
+      "isRetryable": false,
+      "name": "InvalidDatasourceError",
+      "code": "P6001"
+    }
+[INFO] 01:05:22 Restarting: C:\Users\hansk\OneDrive\Documentos\ERP\backend\src\modules\pos\pos.schema.ts has been modified
+[2025-11-09 01:05:23.652 -0500] [31mERROR[39m (47012): [36mFailed to connect to database[39m
+    error: {
+      "clientVersion": "5.22.0",
+      "isRetryable": false,
+      "name": "InvalidDatasourceError",
+      "code": "P6001"
+    }
+[2025-11-09 01:05:23.654 -0500] [31mERROR[39m (47012): [36mFailed to start server[39m
+    error: {
+      "clientVersion": "5.22.0",
+      "isRetryable": false,
+      "name": "InvalidDatasourceError",
+      "code": "P6001"
+    }
+[INFO] 01:05:28 Restarting: C:\Users\hansk\OneDrive\Documentos\ERP\backend\src\modules\pos\pos.service.ts has been modified
+[2025-11-09 01:05:30.251 -0500] [31mERROR[39m (41868): [36mFailed to connect to database[39m
+    error: {
+      "clientVersion": "5.22.0",
+      "isRetryable": false,
+      "name": "InvalidDatasourceError",
+      "code": "P6001"
+    }
+[2025-11-09 01:05:30.252 -0500] [31mERROR[39m (41868): [36mFailed to start server[39m
+    error: {
+      "clientVersion": "5.22.0",
+      "isRetryable": false,
+      "name": "InvalidDatasourceError",
+      "code": "P6001"
+    }

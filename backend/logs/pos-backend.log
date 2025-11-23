@@ -1,0 +1,2817 @@
+
+> erp-backend@0.1.0 dev
+> ts-node-dev --respawn --transpile-only src/server.ts
+
+[INFO] 12:21:14 ts-node-dev ver. 2.0.0 (using ts-node ver. 10.9.2, typescript ver. 5.9.3)
+Error: listen EADDRINUSE: address already in use :::3000
+    at Server.setupListenHandle [as _listen2] (node:net:1904:16)
+    at listenInCluster (node:net:1961:12)
+    at Server.listen (node:net:2063:7)
+    at Function.listen (c:\Users\hansk\OneDrive\Documentos\ERP\backend\node_modules\express\lib\application.js:635:24)
+    at start (c:\Users\hansk\OneDrive\Documentos\ERP\backend\src\server.ts:10:9)
+[ERROR] 12:21:16 Error: listen EADDRINUSE: address already in use :::3000
+[INFO] 13:37:38 Restarting: c:\Users\hansk\OneDrive\Documentos\ERP\backend\src\modules\pos\pos.schema.ts has been modified
+[2025-10-19 13:37:41.664 -0500] [32mINFO[39m (12460): [36mDatabase connection established[39m
+[2025-10-19 13:37:41.677 -0500] [32mINFO[39m (12460): [36mERP backend running on port 3000[39m
+[INFO] 13:38:49 Restarting: c:\Users\hansk\OneDrive\Documentos\ERP\backend\src\modules\pos\pos.service.ts has been modified
+Error: listen EADDRINUSE: address already in use :::3000
+    at Server.setupListenHandle [as _listen2] (node:net:1904:16)
+    at listenInCluster (node:net:1961:12)
+    at Server.listen (node:net:2063:7)
+    at Function.listen (c:\Users\hansk\OneDrive\Documentos\ERP\backend\node_modules\express\lib\application.js:635:24)
+    at start (c:\Users\hansk\OneDrive\Documentos\ERP\backend\src\server.ts:10:9)
+[ERROR] 13:38:51 Error: listen EADDRINUSE: address already in use :::3000
+[INFO] 13:38:58 Restarting: c:\Users\hansk\OneDrive\Documentos\ERP\backend\src\modules\pos\pos.service.ts has been modified
+Error: listen EADDRINUSE: address already in use :::3000
+    at Server.setupListenHandle [as _listen2] (node:net:1904:16)
+    at listenInCluster (node:net:1961:12)
+    at Server.listen (node:net:2063:7)
+    at Function.listen (c:\Users\hansk\OneDrive\Documentos\ERP\backend\node_modules\express\lib\application.js:635:24)
+    at start (c:\Users\hansk\OneDrive\Documentos\ERP\backend\src\server.ts:10:9)
+[ERROR] 13:39:01 Error: listen EADDRINUSE: address already in use :::3000
+[INFO] 13:39:09 Restarting: c:\Users\hansk\OneDrive\Documentos\ERP\backend\src\modules\pos\pos.service.ts has been modified
+Compilation error in c:\Users\hansk\OneDrive\Documentos\ERP\backend\src\modules\pos\pos.service.ts
+[ERROR] 13:39:11 ⨯ Unable to compile TypeScript:
+src/modules/pos/pos.service.ts(17,30): error TS1127: Invalid character.
+src/modules/pos/pos.service.ts(17,31): error TS1435: Unknown keyword or identifier. Did you mean 'const'?
+src/modules/pos/pos.service.ts(20,4): error TS1109: Expression expected.
+
+[INFO] 13:39:39 Restarting: c:\Users\hansk\OneDrive\Documentos\ERP\backend\src\modules\pos\pos.service.ts has been modified
+Error: EBUSY: resource busy or locked, open 'c:\Users\hansk\OneDrive\Documentos\ERP\backend\src\modules\pos\pos.service.ts'
+    at Object.readFileSync (node:fs:448:20)
+    at Object.compileChanged (c:\Users\hansk\OneDrive\Documentos\ERP\backend\node_modules\ts-node-dev\lib\compiler.js:210:41)
+    at FSWatcher.restart (c:\Users\hansk\OneDrive\Documentos\ERP\backend\node_modules\ts-node-dev\lib\index.js:226:18)
+    at FSWatcher.emit (node:events:519:28)
+    at FSWatcher.emit (node:domain:488:12)
+    at FSWatcher.emitWithAll (c:\Users\hansk\OneDrive\Documentos\ERP\backend\node_modules\chokidar\index.js:540:8)
+    at FSWatcher._emit (c:\Users\hansk\OneDrive\Documentos\ERP\backend\node_modules\chokidar\index.js:632:8)
+    at listener (c:\Users\hansk\OneDrive\Documentos\ERP\backend\node_modules\chokidar\lib\nodefs-handler.js:370:20) {
+  errno: -4082,
+  code: 'EBUSY',
+  syscall: 'open',
+  path: 'c:\\Users\\hansk\\OneDrive\\Documentos\\ERP\\backend\\src\\modules\\pos\\pos.service.ts'
+}
+Compilation error in c:\Users\hansk\OneDrive\Documentos\ERP\backend\src\modules\pos\pos.service.ts
+[ERROR] 13:39:45 ⨯ Unable to compile TypeScript:
+src/modules/pos/pos.service.ts(17,30): error TS1127: Invalid character.
+src/modules/pos/pos.service.ts(17,31): error TS1435: Unknown keyword or identifier. Did you mean 'const'?
+src/modules/pos/pos.service.ts(20,4): error TS1109: Expression expected.
+src/modules/pos/pos.service.ts(27,45): error TS1127: Invalid character.
+src/modules/pos/pos.service.ts(27,47): error TS1127: Invalid character.
+src/modules/pos/pos.service.ts(27,48): error TS1435: Unknown keyword or identifier. Did you mean 'export'?
+src/modules/pos/pos.service.ts(71,17): error TS1003: Identifier expected.
+src/modules/pos/pos.service.ts(93,43): error TS1005: ',' expected.
+src/modules/pos/pos.service.ts(93,46): error TS1005: ',' expected.
+src/modules/pos/pos.service.ts(101,36): error TS1005: ',' expected.
+src/modules/pos/pos.service.ts(101,46): error TS1005: ',' expected.
+src/modules/pos/pos.service.ts(101,52): error TS1005: ',' expected.
+src/modules/pos/pos.service.ts(101,55): error TS1005: ',' expected.
+
+[INFO] 13:44:07 Restarting: c:\Users\hansk\OneDrive\Documentos\ERP\backend\src\modules\pos\pos.service.ts has been modified
+Error: listen EADDRINUSE: address already in use :::3000
+    at Server.setupListenHandle [as _listen2] (node:net:1904:16)
+    at listenInCluster (node:net:1961:12)
+    at Server.listen (node:net:2063:7)
+    at Function.listen (c:\Users\hansk\OneDrive\Documentos\ERP\backend\node_modules\express\lib\application.js:635:24)
+    at start (c:\Users\hansk\OneDrive\Documentos\ERP\backend\src\server.ts:10:9)
+[ERROR] 13:44:12 Error: listen EADDRINUSE: address already in use :::3000
+[INFO] 13:44:32 Restarting: c:\Users\hansk\OneDrive\Documentos\ERP\backend\src\modules\pos\pos.routes.ts has been modified
+Compilation error in c:\Users\hansk\OneDrive\Documentos\ERP\backend\src\modules\pos\pos.routes.ts
+[ERROR] 13:44:34 ⨯ Unable to compile TypeScript:
+src/modules/pos/pos.routes.ts(6,21): error TS1127: Invalid character.
+src/modules/pos/pos.routes.ts(6,25): error TS1005: ',' expected.
+src/modules/pos/pos.routes.ts(6,42): error TS1127: Invalid character.
+src/modules/pos/pos.routes.ts(6,46): error TS1005: ',' expected.
+src/modules/pos/pos.routes.ts(6,67): error TS1127: Invalid character.
+src/modules/pos/pos.routes.ts(6,71): error TS1005: ',' expected.
+src/modules/pos/pos.routes.ts(6,93): error TS1127: Invalid character.
+src/modules/pos/pos.routes.ts(6,97): error TS1005: ',' expected.
+src/modules/pos/pos.routes.ts(6,118): error TS1127: Invalid character.
+src/modules/pos/pos.routes.ts(6,122): error TS1005: ',' expected.
+src/modules/pos/pos.routes.ts(6,146): error TS1127: Invalid character.
+src/modules/pos/pos.routes.ts(6,150): error TS1005: ',' expected.
+src/modules/pos/pos.routes.ts(6,168): error TS1127: Invalid character.
+src/modules/pos/pos.routes.ts(6,172): error TS1005: ',' expected.
+src/modules/pos/pos.routes.ts(9,16): error TS1127: Invalid character.
+src/modules/pos/pos.routes.ts(9,20): error TS1005: ',' expected.
+src/modules/pos/pos.routes.ts(9,32): error TS1127: Invalid character.
+src/modules/pos/pos.routes.ts(9,36): error TS1005: ',' expected.
+src/modules/pos/pos.routes.ts(9,47): error TS1127: Invalid character.
+src/modules/pos/pos.routes.ts(9,51): error TS1005: ',' expected.
+src/modules/pos/pos.routes.ts(9,66): error TS1127: Invalid character.
+src/modules/pos/pos.routes.ts(9,70): error TS1005: ',' expected.
+src/modules/pos/pos.routes.ts(9,83): error TS1127: Invalid character.
+src/modules/pos/pos.routes.ts(9,87): error TS1005: ',' expected.
+src/modules/pos/pos.routes.ts(9,98): error TS1127: Invalid character.
+src/modules/pos/pos.routes.ts(9,102): error TS1005: ',' expected.
+src/modules/pos/pos.routes.ts(9,112): error TS1127: Invalid character.
+src/modules/pos/pos.routes.ts(9,116): error TS1005: ',' expected.
+src/modules/pos/pos.routes.ts(9,129): error TS1127: Invalid character.
+src/modules/pos/pos.routes.ts(9,133): error TS1005: ',' expected.
+src/modules/pos/pos.routes.ts(9,147): error TS1127: Invalid character.
+src/modules/pos/pos.routes.ts(9,151): error TS1005: ',' expected.
+src/modules/pos/pos.routes.ts(9,163): error TS1127: Invalid character.
+src/modules/pos/pos.routes.ts(9,167): error TS1005: ',' expected.
+
+[INFO] 13:44:42 Restarting: c:\Users\hansk\OneDrive\Documentos\ERP\backend\src\modules\pos\pos.routes.ts has been modified
+TypeError: Router.use() requires a middleware function but got a Object
+    at Function.use (c:\Users\hansk\OneDrive\Documentos\ERP\backend\node_modules\express\lib\router\index.js:469:13)
+    at Object.<anonymous> (c:\Users\hansk\OneDrive\Documentos\ERP\backend\src\modules\index.ts:21:8)
+    at Module._compile (node:internal/modules/cjs/loader:1469:14)
+    at Module._compile (c:\Users\hansk\OneDrive\Documentos\ERP\backend\node_modules\source-map-support\source-map-support.js:568:25)
+    at Module.m._compile (C:\Users\hansk\AppData\Local\Temp\ts-node-dev-hook-5150565766715127.js:69:33)
+    at Module._extensions..js (node:internal/modules/cjs/loader:1548:10)
+    at require.extensions..jsx.require.extensions..js (C:\Users\hansk\AppData\Local\Temp\ts-node-dev-hook-5150565766715127.js:114:20)
+    at require.extensions.<computed> (C:\Users\hansk\AppData\Local\Temp\ts-node-dev-hook-5150565766715127.js:71:20)
+    at Object.nodeDevHook [as .ts] (c:\Users\hansk\OneDrive\Documentos\ERP\backend\node_modules\ts-node-dev\lib\hook.js:63:13)
+    at Module.load (node:internal/modules/cjs/loader:1288:32)
+[ERROR] 13:44:44 TypeError: Router.use() requires a middleware function but got a Object
+[INFO] 13:44:54 Restarting: c:\Users\hansk\OneDrive\Documentos\ERP\backend\src\modules\pos\pos.routes.ts has been modified
+TypeError: Router.use() requires a middleware function but got a Object
+    at Function.use (c:\Users\hansk\OneDrive\Documentos\ERP\backend\node_modules\express\lib\router\index.js:469:13)
+    at Object.<anonymous> (c:\Users\hansk\OneDrive\Documentos\ERP\backend\src\modules\index.ts:21:8)
+    at Module._compile (node:internal/modules/cjs/loader:1469:14)
+    at Module._compile (c:\Users\hansk\OneDrive\Documentos\ERP\backend\node_modules\source-map-support\source-map-support.js:568:25)
+    at Module.m._compile (C:\Users\hansk\AppData\Local\Temp\ts-node-dev-hook-5150565766715127.js:69:33)
+    at Module._extensions..js (node:internal/modules/cjs/loader:1548:10)
+    at require.extensions..jsx.require.extensions..js (C:\Users\hansk\AppData\Local\Temp\ts-node-dev-hook-5150565766715127.js:114:20)
+    at require.extensions.<computed> (C:\Users\hansk\AppData\Local\Temp\ts-node-dev-hook-5150565766715127.js:71:20)
+    at Object.nodeDevHook [as .ts] (c:\Users\hansk\OneDrive\Documentos\ERP\backend\node_modules\ts-node-dev\lib\hook.js:63:13)
+    at Module.load (node:internal/modules/cjs/loader:1288:32)
+[ERROR] 13:44:56 TypeError: Router.use() requires a middleware function but got a Object
+[INFO] 13:45:55 Restarting: c:\Users\hansk\OneDrive\Documentos\ERP\backend\src\modules\pos\pos.routes.ts has been modified
+Error: listen EADDRINUSE: address already in use :::3000
+    at Server.setupListenHandle [as _listen2] (node:net:1904:16)
+    at listenInCluster (node:net:1961:12)
+    at Server.listen (node:net:2063:7)
+    at Function.listen (c:\Users\hansk\OneDrive\Documentos\ERP\backend\node_modules\express\lib\application.js:635:24)
+    at start (c:\Users\hansk\OneDrive\Documentos\ERP\backend\src\server.ts:10:9)
+[ERROR] 13:45:57 Error: listen EADDRINUSE: address already in use :::3000
+[INFO] 13:46:12 Restarting: c:\Users\hansk\OneDrive\Documentos\ERP\backend\src\modules\pos\pos.schema.ts has been modified
+Error: listen EADDRINUSE: address already in use :::3000
+    at Server.setupListenHandle [as _listen2] (node:net:1904:16)
+    at listenInCluster (node:net:1961:12)
+    at Server.listen (node:net:2063:7)
+    at Function.listen (c:\Users\hansk\OneDrive\Documentos\ERP\backend\node_modules\express\lib\application.js:635:24)
+    at start (c:\Users\hansk\OneDrive\Documentos\ERP\backend\src\server.ts:10:9)
+[ERROR] 13:46:14 Error: listen EADDRINUSE: address already in use :::3000
+[INFO] 13:47:16 Restarting: c:\Users\hansk\OneDrive\Documentos\ERP\backend\src\modules\pos\pos.schema.ts has been modified
+Error: listen EADDRINUSE: address already in use :::3000
+    at Server.setupListenHandle [as _listen2] (node:net:1904:16)
+    at listenInCluster (node:net:1961:12)
+    at Server.listen (node:net:2063:7)
+    at Function.listen (c:\Users\hansk\OneDrive\Documentos\ERP\backend\node_modules\express\lib\application.js:635:24)
+    at start (c:\Users\hansk\OneDrive\Documentos\ERP\backend\src\server.ts:10:9)
+[ERROR] 13:47:19 Error: listen EADDRINUSE: address already in use :::3000
+[INFO] 14:29:34 Restarting: c:\Users\hansk\OneDrive\Documentos\ERP\backend\src\modules\pos\pos.service.ts has been modified
+Error: listen EADDRINUSE: address already in use :::3000
+    at Server.setupListenHandle [as _listen2] (node:net:1904:16)
+    at listenInCluster (node:net:1961:12)
+    at Server.listen (node:net:2063:7)
+    at Function.listen (c:\Users\hansk\OneDrive\Documentos\ERP\backend\node_modules\express\lib\application.js:635:24)
+    at start (c:\Users\hansk\OneDrive\Documentos\ERP\backend\src\server.ts:10:9)
+[ERROR] 14:29:40 Error: listen EADDRINUSE: address already in use :::3000
+[INFO] 14:30:32 Restarting: c:\Users\hansk\OneDrive\Documentos\ERP\backend\src\modules\pos\pos.routes.ts has been modified
+Error: listen EADDRINUSE: address already in use :::3000
+    at Server.setupListenHandle [as _listen2] (node:net:1904:16)
+    at listenInCluster (node:net:1961:12)
+    at Server.listen (node:net:2063:7)
+    at Function.listen (c:\Users\hansk\OneDrive\Documentos\ERP\backend\node_modules\express\lib\application.js:635:24)
+    at start (c:\Users\hansk\OneDrive\Documentos\ERP\backend\src\server.ts:10:9)
+[ERROR] 14:30:38 Error: listen EADDRINUSE: address already in use :::3000
+[INFO] 14:43:44 Restarting: c:\Users\hansk\OneDrive\Documentos\ERP\backend\src\modules\pos\pos.service.ts has been modified
+Error: listen EADDRINUSE: address already in use :::3000
+    at Server.setupListenHandle [as _listen2] (node:net:1904:16)
+    at listenInCluster (node:net:1961:12)
+    at Server.listen (node:net:2063:7)
+    at Function.listen (c:\Users\hansk\OneDrive\Documentos\ERP\backend\node_modules\express\lib\application.js:635:24)
+    at start (c:\Users\hansk\OneDrive\Documentos\ERP\backend\src\server.ts:10:9)
+[ERROR] 14:43:48 Error: listen EADDRINUSE: address already in use :::3000
+[INFO] 14:43:50 Restarting: c:\Users\hansk\OneDrive\Documentos\ERP\backend\src\modules\pos\pos.service.ts has been modified
+Error: listen EADDRINUSE: address already in use :::3000
+    at Server.setupListenHandle [as _listen2] (node:net:1904:16)
+    at listenInCluster (node:net:1961:12)
+    at Server.listen (node:net:2063:7)
+    at Function.listen (c:\Users\hansk\OneDrive\Documentos\ERP\backend\node_modules\express\lib\application.js:635:24)
+    at start (c:\Users\hansk\OneDrive\Documentos\ERP\backend\src\server.ts:10:9)
+[ERROR] 14:43:52 Error: listen EADDRINUSE: address already in use :::3000
+[INFO] 14:43:56 Restarting: c:\Users\hansk\OneDrive\Documentos\ERP\backend\src\modules\pos\pos.service.ts has been modified
+Error: listen EADDRINUSE: address already in use :::3000
+    at Server.setupListenHandle [as _listen2] (node:net:1904:16)
+    at listenInCluster (node:net:1961:12)
+    at Server.listen (node:net:2063:7)
+    at Function.listen (c:\Users\hansk\OneDrive\Documentos\ERP\backend\node_modules\express\lib\application.js:635:24)
+    at start (c:\Users\hansk\OneDrive\Documentos\ERP\backend\src\server.ts:10:9)
+[ERROR] 14:43:59 Error: listen EADDRINUSE: address already in use :::3000
+[INFO] 14:44:03 Restarting: c:\Users\hansk\OneDrive\Documentos\ERP\backend\src\modules\pos\pos.service.ts has been modified
+Error: listen EADDRINUSE: address already in use :::3000
+    at Server.setupListenHandle [as _listen2] (node:net:1904:16)
+    at listenInCluster (node:net:1961:12)
+    at Server.listen (node:net:2063:7)
+    at Function.listen (c:\Users\hansk\OneDrive\Documentos\ERP\backend\node_modules\express\lib\application.js:635:24)
+    at start (c:\Users\hansk\OneDrive\Documentos\ERP\backend\src\server.ts:10:9)
+[ERROR] 14:44:04 Error: listen EADDRINUSE: address already in use :::3000
+[INFO] 14:44:10 Restarting: c:\Users\hansk\OneDrive\Documentos\ERP\backend\src\modules\pos\pos.service.ts has been modified
+Error: listen EADDRINUSE: address already in use :::3000
+    at Server.setupListenHandle [as _listen2] (node:net:1904:16)
+    at listenInCluster (node:net:1961:12)
+    at Server.listen (node:net:2063:7)
+    at Function.listen (c:\Users\hansk\OneDrive\Documentos\ERP\backend\node_modules\express\lib\application.js:635:24)
+    at start (c:\Users\hansk\OneDrive\Documentos\ERP\backend\src\server.ts:10:9)
+[ERROR] 14:44:12 Error: listen EADDRINUSE: address already in use :::3000
+[INFO] 14:44:18 Restarting: c:\Users\hansk\OneDrive\Documentos\ERP\backend\src\modules\pos\pos.service.ts has been modified
+[2025-10-19 14:44:22.136 -0500] [32mINFO[39m (23584): [36mDatabase connection established[39m
+[2025-10-19 14:44:22.143 -0500] [32mINFO[39m (23584): [36mERP backend running on port 3000[39m
+[2025-10-19 14:52:10.326 -0500] [34mDEBUG[39m (23584): [36mIncoming request[39m
+    method: "GET"
+    url: "/api/auth/me"
+[2025-10-19 14:52:10.526 -0500] [34mDEBUG[39m (23584): [36mIncoming request[39m
+    method: "GET"
+    url: "/api/auth/me"
+[2025-10-19 14:52:10.544 -0500] [34mDEBUG[39m (23584): [36mIncoming request[39m
+    method: "GET"
+    url: "/api/pos/terminals"
+[2025-10-19 14:52:10.548 -0500] [34mDEBUG[39m (23584): [36mIncoming request[39m
+    method: "GET"
+    url: "/api/pos/sessions?onlyOpen=true"
+[2025-10-19 14:52:10.554 -0500] [34mDEBUG[39m (23584): [36mIncoming request[39m
+    method: "GET"
+    url: "/api/inventory/products"
+[2025-10-19 14:52:10.557 -0500] [34mDEBUG[39m (23584): [36mIncoming request[39m
+    method: "GET"
+    url: "/api/crm/customers"
+[2025-10-19 14:52:10.561 -0500] [34mDEBUG[39m (23584): [36mIncoming request[39m
+    method: "GET"
+    url: "/api/pos/sales?limit=20"
+[2025-10-19 14:52:10.566 -0500] [34mDEBUG[39m (23584): [36mIncoming request[39m
+    method: "GET"
+    url: "/api/inventory/warehouses"
+[2025-10-19 14:52:10.576 -0500] [34mDEBUG[39m (23584): [36mIncoming request[39m
+    method: "GET"
+    url: "/api/pos/terminals"
+[2025-10-19 14:52:10.677 -0500] [34mDEBUG[39m (23584): [36mIncoming request[39m
+    method: "GET"
+    url: "/api/pos/sessions?onlyOpen=true"
+[2025-10-19 14:52:10.701 -0500] [34mDEBUG[39m (23584): [36mIncoming request[39m
+    method: "GET"
+    url: "/api/crm/customers"
+[2025-10-19 14:52:10.706 -0500] [34mDEBUG[39m (23584): [36mIncoming request[39m
+    method: "GET"
+    url: "/api/inventory/products"
+[2025-10-19 14:52:10.718 -0500] [34mDEBUG[39m (23584): [36mIncoming request[39m
+    method: "GET"
+    url: "/api/pos/sales?limit=20"
+[2025-10-19 14:52:10.740 -0500] [34mDEBUG[39m (23584): [36mIncoming request[39m
+    method: "GET"
+    url: "/api/inventory/warehouses"
+[2025-10-19 14:52:17.257 -0500] [34mDEBUG[39m (23584): [36mIncoming request[39m
+    method: "GET"
+    url: "/api/pos/sales/1d3beb9c-4e08-4fdf-aaa3-1d05205c1c98"
+[2025-10-19 14:52:22.932 -0500] [34mDEBUG[39m (23584): [36mIncoming request[39m
+    method: "GET"
+    url: "/api/pos/sales/f52c68ac-c81c-42fe-bfaf-6b3933b8dc8f"
+[2025-10-19 14:52:29.110 -0500] [34mDEBUG[39m (23584): [36mIncoming request[39m
+    method: "GET"
+    url: "/api/pos/sales/328cde2a-813d-4b64-bc64-ab12447f4bd0"
+[2025-10-19 14:52:37.949 -0500] [34mDEBUG[39m (23584): [36mIncoming request[39m
+    method: "GET"
+    url: "/api/inventory/products"
+[2025-10-19 14:52:37.952 -0500] [34mDEBUG[39m (23584): [36mIncoming request[39m
+    method: "GET"
+    url: "/api/procurement/orders"
+[2025-10-19 14:52:37.956 -0500] [34mDEBUG[39m (23584): [36mIncoming request[39m
+    method: "GET"
+    url: "/api/procurement/suppliers"
+[2025-10-19 14:52:37.959 -0500] [34mDEBUG[39m (23584): [36mIncoming request[39m
+    method: "GET"
+    url: "/api/inventory/warehouses"
+[2025-10-19 14:52:38.753 -0500] [34mDEBUG[39m (23584): [36mIncoming request[39m
+    method: "GET"
+    url: "/api/inventory/products"
+[2025-10-19 14:52:38.757 -0500] [34mDEBUG[39m (23584): [36mIncoming request[39m
+    method: "GET"
+    url: "/api/sales/orders"
+[2025-10-19 14:52:38.767 -0500] [34mDEBUG[39m (23584): [36mIncoming request[39m
+    method: "GET"
+    url: "/api/crm/customers"
+[2025-10-19 14:52:42.540 -0500] [34mDEBUG[39m (23584): [36mIncoming request[39m
+    method: "GET"
+    url: "/api/inventory/products"
+[2025-10-19 14:52:42.554 -0500] [34mDEBUG[39m (23584): [36mIncoming request[39m
+    method: "GET"
+    url: "/api/inventory/warehouses"
+[2025-10-19 14:52:42.559 -0500] [34mDEBUG[39m (23584): [36mIncoming request[39m
+    method: "GET"
+    url: "/api/procurement/suppliers"
+[2025-10-19 14:52:42.563 -0500] [34mDEBUG[39m (23584): [36mIncoming request[39m
+    method: "GET"
+    url: "/api/inventory/stock"
+[2025-10-19 14:53:24.881 -0500] [34mDEBUG[39m (23584): [36mIncoming request[39m
+    method: "POST"
+    url: "/api/pos/sales"
+[2025-10-19 14:53:24.967 -0500] [32mINFO[39m (23584): [36mPOS sale recorded[39m
+    saleId: "64363b9b-10b6-419f-807f-f0698fd28068"
+    receiptNumber: "POS-1-MGY4JHD4"
+[2025-10-19 14:53:24.988 -0500] [34mDEBUG[39m (23584): [36mIncoming request[39m
+    method: "GET"
+    url: "/api/pos/terminals"
+[2025-10-19 14:53:24.991 -0500] [34mDEBUG[39m (23584): [36mIncoming request[39m
+    method: "GET"
+    url: "/api/inventory/products"
+[2025-10-19 14:53:24.994 -0500] [34mDEBUG[39m (23584): [36mIncoming request[39m
+    method: "GET"
+    url: "/api/pos/sessions?onlyOpen=true"
+[2025-10-19 14:53:24.999 -0500] [34mDEBUG[39m (23584): [36mIncoming request[39m
+    method: "GET"
+    url: "/api/crm/customers"
+[2025-10-19 14:53:25.002 -0500] [34mDEBUG[39m (23584): [36mIncoming request[39m
+    method: "GET"
+    url: "/api/pos/sales?limit=20"
+[2025-10-19 14:53:25.004 -0500] [34mDEBUG[39m (23584): [36mIncoming request[39m
+    method: "GET"
+    url: "/api/inventory/warehouses"
+[2025-10-19 14:53:32.869 -0500] [34mDEBUG[39m (23584): [36mIncoming request[39m
+    method: "GET"
+    url: "/api/auth/me"
+[2025-10-19 14:53:32.908 -0500] [34mDEBUG[39m (23584): [36mIncoming request[39m
+    method: "GET"
+    url: "/api/auth/me"
+[2025-10-19 14:53:32.938 -0500] [34mDEBUG[39m (23584): [36mIncoming request[39m
+    method: "GET"
+    url: "/api/inventory/products"
+[2025-10-19 14:53:32.941 -0500] [34mDEBUG[39m (23584): [36mIncoming request[39m
+    method: "GET"
+    url: "/api/inventory/warehouses"
+[2025-10-19 14:53:32.943 -0500] [34mDEBUG[39m (23584): [36mIncoming request[39m
+    method: "GET"
+    url: "/api/procurement/suppliers"
+[2025-10-19 14:53:32.946 -0500] [34mDEBUG[39m (23584): [36mIncoming request[39m
+    method: "GET"
+    url: "/api/inventory/stock"
+[2025-10-19 14:53:36.739 -0500] [34mDEBUG[39m (23584): [36mIncoming request[39m
+    method: "GET"
+    url: "/api/inventory/products"
+[2025-10-19 14:53:36.742 -0500] [34mDEBUG[39m (23584): [36mIncoming request[39m
+    method: "GET"
+    url: "/api/sales/orders"
+[2025-10-19 14:53:36.744 -0500] [34mDEBUG[39m (23584): [36mIncoming request[39m
+    method: "GET"
+    url: "/api/crm/customers"
+[2025-10-19 14:53:45.434 -0500] [34mDEBUG[39m (23584): [36mIncoming request[39m
+    method: "GET"
+    url: "/api/procurement/orders"
+[2025-10-19 14:53:45.437 -0500] [34mDEBUG[39m (23584): [36mIncoming request[39m
+    method: "GET"
+    url: "/api/inventory/warehouses"
+[2025-10-19 14:53:45.440 -0500] [34mDEBUG[39m (23584): [36mIncoming request[39m
+    method: "GET"
+    url: "/api/procurement/suppliers"
+[2025-10-19 14:53:45.444 -0500] [34mDEBUG[39m (23584): [36mIncoming request[39m
+    method: "GET"
+    url: "/api/inventory/products"
+[2025-10-19 14:53:46.713 -0500] [34mDEBUG[39m (23584): [36mIncoming request[39m
+    method: "GET"
+    url: "/api/inventory/products"
+[2025-10-19 14:53:46.720 -0500] [34mDEBUG[39m (23584): [36mIncoming request[39m
+    method: "GET"
+    url: "/api/sales/orders"
+[2025-10-19 14:53:46.722 -0500] [34mDEBUG[39m (23584): [36mIncoming request[39m
+    method: "GET"
+    url: "/api/crm/customers"
+[2025-10-19 14:53:50.019 -0500] [34mDEBUG[39m (23584): [36mIncoming request[39m
+    method: "GET"
+    url: "/api/inventory/products"
+[2025-10-19 14:53:50.021 -0500] [34mDEBUG[39m (23584): [36mIncoming request[39m
+    method: "GET"
+    url: "/api/inventory/warehouses"
+[2025-10-19 14:53:50.024 -0500] [34mDEBUG[39m (23584): [36mIncoming request[39m
+    method: "GET"
+    url: "/api/procurement/suppliers"
+[2025-10-19 14:53:50.029 -0500] [34mDEBUG[39m (23584): [36mIncoming request[39m
+    method: "GET"
+    url: "/api/inventory/stock"
+[2025-10-19 14:53:54.367 -0500] [34mDEBUG[39m (23584): [36mIncoming request[39m
+    method: "GET"
+    url: "/api/finance/summary"
+[2025-10-19 14:53:54.371 -0500] [34mDEBUG[39m (23584): [36mIncoming request[39m
+    method: "GET"
+    url: "/api/finance/ledger"
+[2025-10-19 14:53:58.521 -0500] [34mDEBUG[39m (23584): [36mIncoming request[39m
+    method: "GET"
+    url: "/api/sales/orders"
+[2025-10-19 14:53:58.531 -0500] [34mDEBUG[39m (23584): [36mIncoming request[39m
+    method: "GET"
+    url: "/api/crm/customers"
+[2025-10-19 14:53:58.542 -0500] [34mDEBUG[39m (23584): [36mIncoming request[39m
+    method: "GET"
+    url: "/api/inventory/products"
+[2025-10-19 14:57:11.899 -0500] [34mDEBUG[39m (23584): [36mIncoming request[39m
+    method: "GET"
+    url: "/api/procurement/orders"
+[2025-10-19 14:57:11.950 -0500] [34mDEBUG[39m (23584): [36mIncoming request[39m
+    method: "GET"
+    url: "/api/inventory/warehouses"
+[2025-10-19 14:57:11.953 -0500] [34mDEBUG[39m (23584): [36mIncoming request[39m
+    method: "GET"
+    url: "/api/procurement/suppliers"
+[2025-10-19 14:57:11.959 -0500] [34mDEBUG[39m (23584): [36mIncoming request[39m
+    method: "GET"
+    url: "/api/inventory/products"
+[2025-10-19 14:57:18.509 -0500] [34mDEBUG[39m (23584): [36mIncoming request[39m
+    method: "GET"
+    url: "/api/sales/invoices"
+[2025-10-19 15:13:58.763 -0500] [34mDEBUG[39m (23584): [36mIncoming request[39m
+    method: "GET"
+    url: "/api/pos/terminals"
+[2025-10-19 15:13:58.822 -0500] [34mDEBUG[39m (23584): [36mIncoming request[39m
+    method: "GET"
+    url: "/api/pos/sessions?onlyOpen=true"
+[2025-10-19 15:13:58.831 -0500] [34mDEBUG[39m (23584): [36mIncoming request[39m
+    method: "GET"
+    url: "/api/inventory/products"
+[2025-10-19 15:13:58.848 -0500] [34mDEBUG[39m (23584): [36mIncoming request[39m
+    method: "GET"
+    url: "/api/pos/sales?limit=20"
+[2025-10-19 15:13:58.856 -0500] [34mDEBUG[39m (23584): [36mIncoming request[39m
+    method: "GET"
+    url: "/api/crm/customers"
+[2025-10-19 15:13:58.869 -0500] [34mDEBUG[39m (23584): [36mIncoming request[39m
+    method: "GET"
+    url: "/api/inventory/warehouses"
+[2025-10-19 15:13:59.323 -0500] [34mDEBUG[39m (23584): [36mIncoming request[39m
+    method: "GET"
+    url: "/api/crm/customers"
+[2025-10-19 15:13:59.333 -0500] [34mDEBUG[39m (23584): [36mIncoming request[39m
+    method: "GET"
+    url: "/api/inventory/products"
+[2025-10-19 15:13:59.377 -0500] [34mDEBUG[39m (23584): [36mIncoming request[39m
+    method: "GET"
+    url: "/api/pos/sessions?onlyOpen=true"
+[2025-10-19 15:13:59.391 -0500] [34mDEBUG[39m (23584): [36mIncoming request[39m
+    method: "GET"
+    url: "/api/pos/terminals"
+[2025-10-19 15:13:59.395 -0500] [34mDEBUG[39m (23584): [36mIncoming request[39m
+    method: "GET"
+    url: "/api/inventory/warehouses"
+[2025-10-19 15:13:59.399 -0500] [34mDEBUG[39m (23584): [36mIncoming request[39m
+    method: "GET"
+    url: "/api/pos/sales?limit=20"
+[2025-10-19 15:14:25.280 -0500] [34mDEBUG[39m (23584): [36mIncoming request[39m
+    method: "POST"
+    url: "/api/pos/sales"
+[2025-10-19 15:14:25.358 -0500] [31mERROR[39m (23584): [36mRequest failed[39m
+    err: {
+      "type": "Error",
+      "message": "Stock insuficiente para completar la venta",
+      "stack":
+          Error: Stock insuficiente para completar la venta
+              at c:\Users\hansk\OneDrive\Documentos\ERP\backend\src\modules\pos\pos.service.ts:772:23
+              at Proxy._transactionWithCallback (c:\Users\hansk\OneDrive\Documentos\ERP\backend\node_modules\@prisma\client\runtime\library.js:130:8000)
+              at c:\Users\hansk\OneDrive\Documentos\ERP\backend\src\modules\pos\pos.routes.ts:166:18
+      "status": 409
+    }
+[2025-10-19 15:14:40.610 -0500] [34mDEBUG[39m (23584): [36mIncoming request[39m
+    method: "GET"
+    url: "/api/reporting/dashboard"
+[2025-10-19 15:14:43.670 -0500] [34mDEBUG[39m (23584): [36mIncoming request[39m
+    method: "GET"
+    url: "/api/inventory/warehouses"
+[2025-10-19 15:14:43.693 -0500] [34mDEBUG[39m (23584): [36mIncoming request[39m
+    method: "GET"
+    url: "/api/inventory/products"
+[2025-10-19 15:14:43.696 -0500] [34mDEBUG[39m (23584): [36mIncoming request[39m
+    method: "GET"
+    url: "/api/procurement/suppliers"
+[2025-10-19 15:14:43.746 -0500] [34mDEBUG[39m (23584): [36mIncoming request[39m
+    method: "GET"
+    url: "/api/inventory/stock"
+[2025-10-19 15:14:52.290 -0500] [34mDEBUG[39m (23584): [36mIncoming request[39m
+    method: "POST"
+    url: "/api/pos/sales"
+[2025-10-19 15:14:52.332 -0500] [32mINFO[39m (23584): [36mPOS sale recorded[39m
+    saleId: "e6ea32c9-d5ae-4560-a5c8-2baba2cc5611"
+    receiptNumber: "POS-1-MGY5B2Q3"
+[2025-10-19 15:14:52.350 -0500] [34mDEBUG[39m (23584): [36mIncoming request[39m
+    method: "GET"
+    url: "/api/pos/terminals"
+[2025-10-19 15:14:52.354 -0500] [34mDEBUG[39m (23584): [36mIncoming request[39m
+    method: "GET"
+    url: "/api/pos/sessions?onlyOpen=true"
+[2025-10-19 15:14:52.357 -0500] [34mDEBUG[39m (23584): [36mIncoming request[39m
+    method: "GET"
+    url: "/api/inventory/products"
+[2025-10-19 15:14:52.358 -0500] [34mDEBUG[39m (23584): [36mIncoming request[39m
+    method: "GET"
+    url: "/api/crm/customers"
+[2025-10-19 15:14:52.360 -0500] [34mDEBUG[39m (23584): [36mIncoming request[39m
+    method: "GET"
+    url: "/api/inventory/warehouses"
+[2025-10-19 15:14:52.363 -0500] [34mDEBUG[39m (23584): [36mIncoming request[39m
+    method: "GET"
+    url: "/api/pos/sales?limit=20"
+[2025-10-19 15:15:01.978 -0500] [34mDEBUG[39m (23584): [36mIncoming request[39m
+    method: "GET"
+    url: "/api/inventory/products"
+[2025-10-19 15:15:01.982 -0500] [34mDEBUG[39m (23584): [36mIncoming request[39m
+    method: "GET"
+    url: "/api/inventory/warehouses"
+[2025-10-19 15:15:01.984 -0500] [34mDEBUG[39m (23584): [36mIncoming request[39m
+    method: "GET"
+    url: "/api/procurement/suppliers"
+[2025-10-19 15:15:01.990 -0500] [34mDEBUG[39m (23584): [36mIncoming request[39m
+    method: "GET"
+    url: "/api/inventory/stock"
+[2025-10-19 15:15:06.536 -0500] [34mDEBUG[39m (23584): [36mIncoming request[39m
+    method: "GET"
+    url: "/api/inventory/products"
+[2025-10-19 15:15:06.556 -0500] [34mDEBUG[39m (23584): [36mIncoming request[39m
+    method: "GET"
+    url: "/api/sales/orders"
+[2025-10-19 15:15:06.558 -0500] [34mDEBUG[39m (23584): [36mIncoming request[39m
+    method: "GET"
+    url: "/api/crm/customers"
+[2025-10-19 15:15:11.371 -0500] [34mDEBUG[39m (23584): [36mIncoming request[39m
+    method: "GET"
+    url: "/api/procurement/orders"
+[2025-10-19 15:15:11.373 -0500] [34mDEBUG[39m (23584): [36mIncoming request[39m
+    method: "GET"
+    url: "/api/inventory/warehouses"
+[2025-10-19 15:15:11.375 -0500] [34mDEBUG[39m (23584): [36mIncoming request[39m
+    method: "GET"
+    url: "/api/procurement/suppliers"
+[2025-10-19 15:15:11.377 -0500] [34mDEBUG[39m (23584): [36mIncoming request[39m
+    method: "GET"
+    url: "/api/inventory/products"
+[2025-10-19 15:15:12.228 -0500] [34mDEBUG[39m (23584): [36mIncoming request[39m
+    method: "GET"
+    url: "/api/sales/invoices"
+[2025-10-19 15:15:14.058 -0500] [34mDEBUG[39m (23584): [36mIncoming request[39m
+    method: "GET"
+    url: "/api/finance/summary"
+[2025-10-19 15:15:14.061 -0500] [34mDEBUG[39m (23584): [36mIncoming request[39m
+    method: "GET"
+    url: "/api/finance/ledger"
+[2025-10-19 15:15:25.854 -0500] [34mDEBUG[39m (23584): [36mIncoming request[39m
+    method: "GET"
+    url: "/api/procurement/orders"
+[2025-10-19 15:15:25.858 -0500] [34mDEBUG[39m (23584): [36mIncoming request[39m
+    method: "GET"
+    url: "/api/inventory/products"
+[2025-10-19 15:15:25.862 -0500] [34mDEBUG[39m (23584): [36mIncoming request[39m
+    method: "GET"
+    url: "/api/procurement/suppliers"
+[2025-10-19 15:15:25.869 -0500] [34mDEBUG[39m (23584): [36mIncoming request[39m
+    method: "GET"
+    url: "/api/inventory/warehouses"
+[2025-10-19 15:15:27.346 -0500] [34mDEBUG[39m (23584): [36mIncoming request[39m
+    method: "GET"
+    url: "/api/inventory/products"
+[2025-10-19 15:15:27.355 -0500] [34mDEBUG[39m (23584): [36mIncoming request[39m
+    method: "GET"
+    url: "/api/sales/orders"
+[2025-10-19 15:15:27.361 -0500] [34mDEBUG[39m (23584): [36mIncoming request[39m
+    method: "GET"
+    url: "/api/crm/customers"
+[2025-10-19 15:15:29.503 -0500] [34mDEBUG[39m (23584): [36mIncoming request[39m
+    method: "GET"
+    url: "/api/inventory/products"
+[2025-10-19 15:15:29.508 -0500] [34mDEBUG[39m (23584): [36mIncoming request[39m
+    method: "GET"
+    url: "/api/inventory/warehouses"
+[2025-10-19 15:15:29.526 -0500] [34mDEBUG[39m (23584): [36mIncoming request[39m
+    method: "GET"
+    url: "/api/procurement/suppliers"
+[2025-10-19 15:15:29.571 -0500] [34mDEBUG[39m (23584): [36mIncoming request[39m
+    method: "GET"
+    url: "/api/inventory/stock"
+[2025-10-19 15:16:20.341 -0500] [34mDEBUG[39m (23584): [36mIncoming request[39m
+    method: "GET"
+    url: "/api/auth/me"
+[2025-10-19 15:16:20.347 -0500] [34mDEBUG[39m (23584): [36mIncoming request[39m
+    method: "GET"
+    url: "/api/auth/me"
+[2025-10-19 15:16:20.386 -0500] [34mDEBUG[39m (23584): [36mIncoming request[39m
+    method: "GET"
+    url: "/api/reporting/dashboard"
+[2025-10-19 15:16:26.749 -0500] [34mDEBUG[39m (23584): [36mIncoming request[39m
+    method: "GET"
+    url: "/api/inventory/products"
+[2025-10-19 15:16:26.756 -0500] [34mDEBUG[39m (23584): [36mIncoming request[39m
+    method: "GET"
+    url: "/api/inventory/warehouses"
+[2025-10-19 15:16:26.758 -0500] [34mDEBUG[39m (23584): [36mIncoming request[39m
+    method: "GET"
+    url: "/api/procurement/suppliers"
+[2025-10-19 15:16:26.761 -0500] [34mDEBUG[39m (23584): [36mIncoming request[39m
+    method: "GET"
+    url: "/api/inventory/stock"
+[INFO] 15:17:49 Restarting: c:\Users\hansk\OneDrive\Documentos\ERP\backend\src\modules\pos\pos.service.ts has been modified
+[2025-10-19 15:17:54.306 -0500] [32mINFO[39m (28464): [36mDatabase connection established[39m
+[2025-10-19 15:17:54.405 -0500] [32mINFO[39m (28464): [36mERP backend running on port 3000[39m
+[2025-10-19 15:19:26.094 -0500] [34mDEBUG[39m (28464): [36mIncoming request[39m
+    method: "POST"
+    url: "/api/pos/sales"
+[2025-10-19 15:19:26.326 -0500] [31mERROR[39m (28464): [36mRequest failed[39m
+    err: {
+      "type": "Error",
+      "message": "No hay stock suficiente para Pañitos. Disponible: 0, solicitado: 1",
+      "stack":
+          Error: No hay stock suficiente para Pañitos. Disponible: 0, solicitado: 1
+              at c:\Users\hansk\OneDrive\Documentos\ERP\backend\src\modules\pos\pos.service.ts:775:23
+              at Proxy._transactionWithCallback (c:\Users\hansk\OneDrive\Documentos\ERP\backend\node_modules\@prisma\client\runtime\library.js:130:8000)
+              at c:\Users\hansk\OneDrive\Documentos\ERP\backend\src\modules\pos\pos.routes.ts:166:18
+      "status": 409
+    }
+[2025-10-19 15:21:41.382 -0500] [34mDEBUG[39m (28464): [36mIncoming request[39m
+    method: "GET"
+    url: "/api/auth/me"
+[2025-10-19 15:21:41.406 -0500] [34mDEBUG[39m (28464): [36mIncoming request[39m
+    method: "GET"
+    url: "/api/pos/terminals"
+[2025-10-19 15:21:41.412 -0500] [34mDEBUG[39m (28464): [36mIncoming request[39m
+    method: "GET"
+    url: "/api/pos/sessions?onlyOpen=true"
+[2025-10-19 15:21:41.421 -0500] [34mDEBUG[39m (28464): [36mIncoming request[39m
+    method: "GET"
+    url: "/api/pos/sales?limit=20"
+[2025-10-19 15:21:41.425 -0500] [34mDEBUG[39m (28464): [36mIncoming request[39m
+    method: "GET"
+    url: "/api/inventory/products"
+[2025-10-19 15:21:41.429 -0500] [34mDEBUG[39m (28464): [36mIncoming request[39m
+    method: "GET"
+    url: "/api/crm/customers"
+[2025-10-19 15:21:41.434 -0500] [34mDEBUG[39m (28464): [36mIncoming request[39m
+    method: "GET"
+    url: "/api/inventory/warehouses"
+[2025-10-19 15:21:45.373 -0500] [34mDEBUG[39m (28464): [36mIncoming request[39m
+    method: "GET"
+    url: "/api/auth/me"
+[2025-10-19 15:21:45.382 -0500] [34mDEBUG[39m (28464): [36mIncoming request[39m
+    method: "GET"
+    url: "/api/pos/terminals"
+[2025-10-19 15:21:45.385 -0500] [34mDEBUG[39m (28464): [36mIncoming request[39m
+    method: "GET"
+    url: "/api/pos/sessions?onlyOpen=true"
+[2025-10-19 15:21:45.387 -0500] [34mDEBUG[39m (28464): [36mIncoming request[39m
+    method: "GET"
+    url: "/api/inventory/products"
+[2025-10-19 15:21:45.390 -0500] [34mDEBUG[39m (28464): [36mIncoming request[39m
+    method: "GET"
+    url: "/api/crm/customers"
+[2025-10-19 15:21:45.392 -0500] [34mDEBUG[39m (28464): [36mIncoming request[39m
+    method: "GET"
+    url: "/api/pos/sales?limit=20"
+[2025-10-19 15:21:45.394 -0500] [34mDEBUG[39m (28464): [36mIncoming request[39m
+    method: "GET"
+    url: "/api/inventory/warehouses"
+[2025-10-19 15:25:09.175 -0500] [34mDEBUG[39m (28464): [36mIncoming request[39m
+    method: "GET"
+    url: "/api/auth/me"
+[2025-10-19 15:25:09.270 -0500] [34mDEBUG[39m (28464): [36mIncoming request[39m
+    method: "GET"
+    url: "/api/auth/me"
+[2025-10-19 15:25:09.287 -0500] [34mDEBUG[39m (28464): [36mIncoming request[39m
+    method: "GET"
+    url: "/api/pos/terminals"
+[2025-10-19 15:25:09.290 -0500] [34mDEBUG[39m (28464): [36mIncoming request[39m
+    method: "GET"
+    url: "/api/pos/sessions?onlyOpen=true"
+[2025-10-19 15:25:09.294 -0500] [34mDEBUG[39m (28464): [36mIncoming request[39m
+    method: "GET"
+    url: "/api/inventory/products"
+[2025-10-19 15:25:09.297 -0500] [34mDEBUG[39m (28464): [36mIncoming request[39m
+    method: "GET"
+    url: "/api/crm/customers"
+[2025-10-19 15:25:09.300 -0500] [34mDEBUG[39m (28464): [36mIncoming request[39m
+    method: "GET"
+    url: "/api/pos/sales?limit=20"
+[2025-10-19 15:25:09.303 -0500] [34mDEBUG[39m (28464): [36mIncoming request[39m
+    method: "GET"
+    url: "/api/inventory/warehouses"
+[2025-10-19 15:25:09.314 -0500] [34mDEBUG[39m (28464): [36mIncoming request[39m
+    method: "GET"
+    url: "/api/pos/sessions?onlyOpen=true"
+[2025-10-19 15:25:09.323 -0500] [34mDEBUG[39m (28464): [36mIncoming request[39m
+    method: "GET"
+    url: "/api/pos/terminals"
+[2025-10-19 15:25:09.329 -0500] [34mDEBUG[39m (28464): [36mIncoming request[39m
+    method: "GET"
+    url: "/api/inventory/products"
+[2025-10-19 15:25:09.454 -0500] [34mDEBUG[39m (28464): [36mIncoming request[39m
+    method: "GET"
+    url: "/api/inventory/warehouses"
+[2025-10-19 15:25:09.479 -0500] [34mDEBUG[39m (28464): [36mIncoming request[39m
+    method: "GET"
+    url: "/api/crm/customers"
+[2025-10-19 15:25:09.511 -0500] [34mDEBUG[39m (28464): [36mIncoming request[39m
+    method: "GET"
+    url: "/api/pos/sales?limit=20"
+[2025-10-19 15:25:49.026 -0500] [34mDEBUG[39m (28464): [36mIncoming request[39m
+    method: "POST"
+    url: "/api/pos/sales"
+[2025-10-19 15:25:49.078 -0500] [31mERROR[39m (28464): [36mRequest failed[39m
+    err: {
+      "type": "Error",
+      "message": "No hay stock suficiente para Pañitos. Disponible: 0, solicitado: 1",
+      "stack":
+          Error: No hay stock suficiente para Pañitos. Disponible: 0, solicitado: 1
+              at c:\Users\hansk\OneDrive\Documentos\ERP\backend\src\modules\pos\pos.service.ts:775:23
+              at Proxy._transactionWithCallback (c:\Users\hansk\OneDrive\Documentos\ERP\backend\node_modules\@prisma\client\runtime\library.js:130:8000)
+              at c:\Users\hansk\OneDrive\Documentos\ERP\backend\src\modules\pos\pos.routes.ts:166:18
+      "status": 409
+    }
+[INFO] 15:33:31 Restarting: c:\Users\hansk\OneDrive\Documentos\ERP\backend\src\modules\pos\pos.schema.ts has been modified
+[2025-10-19 15:33:33.421 -0500] [32mINFO[39m (46844): [36mDatabase connection established[39m
+[2025-10-19 15:33:33.429 -0500] [32mINFO[39m (46844): [36mERP backend running on port 3000[39m
+[INFO] 15:34:02 Restarting: c:\Users\hansk\OneDrive\Documentos\ERP\backend\src\modules\pos\pos.service.ts has been modified
+[2025-10-19 15:34:06.178 -0500] [32mINFO[39m (47604): [36mDatabase connection established[39m
+[2025-10-19 15:34:06.196 -0500] [32mINFO[39m (47604): [36mERP backend running on port 3000[39m
+[INFO] 15:34:24 Restarting: c:\Users\hansk\OneDrive\Documentos\ERP\backend\src\modules\pos\pos.service.ts has been modified
+Error: listen EADDRINUSE: address already in use :::3000
+    at Server.setupListenHandle [as _listen2] (node:net:1904:16)
+    at listenInCluster (node:net:1961:12)
+    at Server.listen (node:net:2063:7)
+    at Function.listen (c:\Users\hansk\OneDrive\Documentos\ERP\backend\node_modules\express\lib\application.js:635:24)
+    at start (c:\Users\hansk\OneDrive\Documentos\ERP\backend\src\server.ts:10:9)
+[ERROR] 15:34:28 Error: listen EADDRINUSE: address already in use :::3000
+[INFO] 15:34:33 Restarting: c:\Users\hansk\OneDrive\Documentos\ERP\backend\src\modules\pos\pos.service.ts has been modified
+Error: listen EADDRINUSE: address already in use :::3000
+    at Server.setupListenHandle [as _listen2] (node:net:1904:16)
+    at listenInCluster (node:net:1961:12)
+    at Server.listen (node:net:2063:7)
+    at Function.listen (c:\Users\hansk\OneDrive\Documentos\ERP\backend\node_modules\express\lib\application.js:635:24)
+    at start (c:\Users\hansk\OneDrive\Documentos\ERP\backend\src\server.ts:10:9)
+[ERROR] 15:34:40 Error: listen EADDRINUSE: address already in use :::3000
+[INFO] 15:34:45 Restarting: c:\Users\hansk\OneDrive\Documentos\ERP\backend\src\modules\pos\pos.routes.ts has been modified
+Error: listen EADDRINUSE: address already in use :::3000
+    at Server.setupListenHandle [as _listen2] (node:net:1904:16)
+    at listenInCluster (node:net:1961:12)
+    at Server.listen (node:net:2063:7)
+    at Function.listen (c:\Users\hansk\OneDrive\Documentos\ERP\backend\node_modules\express\lib\application.js:635:24)
+    at start (c:\Users\hansk\OneDrive\Documentos\ERP\backend\src\server.ts:10:9)
+[ERROR] 15:34:51 Error: listen EADDRINUSE: address already in use :::3000
+[INFO] 22:56:27 Restarting: c:\Users\hansk\OneDrive\Documentos\ERP\backend\src\modules\pos\pos.schema.ts has been modified
+Error: listen EADDRINUSE: address already in use :::3000
+    at Server.setupListenHandle [as _listen2] (node:net:1904:16)
+    at listenInCluster (node:net:1961:12)
+    at Server.listen (node:net:2063:7)
+    at Function.listen (c:\Users\hansk\OneDrive\Documentos\ERP\backend\node_modules\express\lib\application.js:635:24)
+    at start (c:\Users\hansk\OneDrive\Documentos\ERP\backend\src\server.ts:10:9)
+[ERROR] 22:56:31 Error: listen EADDRINUSE: address already in use :::3000
+[INFO] 22:56:36 Restarting: c:\Users\hansk\OneDrive\Documentos\ERP\backend\src\modules\pos\pos.service.ts has been modified
+[2025-10-19 22:56:39.509 -0500] [32mINFO[39m (46768): [36mDatabase connection established[39m
+[2025-10-19 22:56:39.519 -0500] [32mINFO[39m (46768): [36mERP backend running on port 3000[39m
+[2025-10-19 23:08:45.430 -0500] [34mDEBUG[39m (46768): [36mIncoming request[39m
+    method: "GET"
+    url: "/api/inventory/stock"
+[2025-10-19 23:08:47.327 -0500] [34mDEBUG[39m (46768): [36mIncoming request[39m
+    method: "GET"
+    url: "/api/crm/customers"
+[2025-10-19 23:08:47.337 -0500] [34mDEBUG[39m (46768): [36mIncoming request[39m
+    method: "GET"
+    url: "/api/sales/orders"
+[2025-10-19 23:08:47.342 -0500] [34mDEBUG[39m (46768): [36mIncoming request[39m
+    method: "GET"
+    url: "/api/inventory/products"
+[2025-10-19 23:29:55.203 -0500] [34mDEBUG[39m (46768): [36mIncoming request[39m
+    method: "GET"
+    url: "/api/crm/customers"
+[2025-10-19 23:29:55.262 -0500] [34mDEBUG[39m (46768): [36mIncoming request[39m
+    method: "GET"
+    url: "/api/inventory/warehouses"
+[2025-10-19 23:30:49.582 -0500] [34mDEBUG[39m (46768): [36mIncoming request[39m
+    method: "POST"
+    url: "/api/inventory/scans"
+[2025-10-19 23:31:05.030 -0500] [34mDEBUG[39m (46768): [36mIncoming request[39m
+    method: "POST"
+    url: "/api/pos/drafts"
+[2025-10-19 23:31:05.067 -0500] [31mERROR[39m (46768): [36mRequest failed[39m
+    err: {
+      "type": "TypeError",
+      "message": "Cannot read properties of undefined (reading 'create')",
+      "stack":
+          TypeError: Cannot read properties of undefined (reading 'create')
+              at c:\Users\hansk\OneDrive\Documentos\ERP\backend\src\modules\pos\pos.service.ts:630:37
+              at Proxy._transactionWithCallback (c:\Users\hansk\OneDrive\Documentos\ERP\backend\node_modules\@prisma\client\runtime\library.js:130:8000)
+              at c:\Users\hansk\OneDrive\Documentos\ERP\backend\src\modules\pos\pos.routes.ts:97:19
+    }
+[2025-10-19 23:31:22.112 -0500] [34mDEBUG[39m (46768): [36mIncoming request[39m
+    method: "GET"
+    url: "/api/inventory/warehouses"
+[2025-10-19 23:31:22.117 -0500] [34mDEBUG[39m (46768): [36mIncoming request[39m
+    method: "GET"
+    url: "/api/crm/customers"
+[2025-10-19 23:34:44.129 -0500] [34mDEBUG[39m (46768): [36mIncoming request[39m
+    method: "POST"
+    url: "/api/inventory/scans"
+[2025-10-19 23:39:23.230 -0500] [34mDEBUG[39m (46768): [36mIncoming request[39m
+    method: "POST"
+    url: "/api/pos/drafts"
+[2025-10-19 23:39:23.302 -0500] [31mERROR[39m (46768): [36mRequest failed[39m
+    err: {
+      "type": "TypeError",
+      "message": "Cannot read properties of undefined (reading 'create')",
+      "stack":
+          TypeError: Cannot read properties of undefined (reading 'create')
+              at c:\Users\hansk\OneDrive\Documentos\ERP\backend\src\modules\pos\pos.service.ts:630:37
+              at Proxy._transactionWithCallback (c:\Users\hansk\OneDrive\Documentos\ERP\backend\node_modules\@prisma\client\runtime\library.js:130:8000)
+              at c:\Users\hansk\OneDrive\Documentos\ERP\backend\src\modules\pos\pos.routes.ts:97:19
+    }
+[2025-10-19 23:39:55.606 -0500] [34mDEBUG[39m (46768): [36mIncoming request[39m
+    method: "GET"
+    url: "/api/inventory/warehouses"
+[2025-10-19 23:39:55.612 -0500] [34mDEBUG[39m (46768): [36mIncoming request[39m
+    method: "GET"
+    url: "/api/crm/customers"
+[2025-10-19 23:40:07.193 -0500] [34mDEBUG[39m (46768): [36mIncoming request[39m
+    method: "POST"
+    url: "/api/inventory/scans"
+[2025-10-19 23:40:26.877 -0500] [34mDEBUG[39m (46768): [36mIncoming request[39m
+    method: "POST"
+    url: "/api/pos/drafts"
+[2025-10-19 23:40:26.888 -0500] [31mERROR[39m (46768): [36mRequest failed[39m
+    err: {
+      "type": "TypeError",
+      "message": "Cannot read properties of undefined (reading 'create')",
+      "stack":
+          TypeError: Cannot read properties of undefined (reading 'create')
+              at c:\Users\hansk\OneDrive\Documentos\ERP\backend\src\modules\pos\pos.service.ts:630:37
+              at Proxy._transactionWithCallback (c:\Users\hansk\OneDrive\Documentos\ERP\backend\node_modules\@prisma\client\runtime\library.js:130:8000)
+              at c:\Users\hansk\OneDrive\Documentos\ERP\backend\src\modules\pos\pos.routes.ts:97:19
+    }
+[2025-10-19 23:40:33.193 -0500] [34mDEBUG[39m (46768): [36mIncoming request[39m
+    method: "POST"
+    url: "/api/pos/drafts"
+[2025-10-19 23:40:33.198 -0500] [31mERROR[39m (46768): [36mRequest failed[39m
+    err: {
+      "type": "TypeError",
+      "message": "Cannot read properties of undefined (reading 'create')",
+      "stack":
+          TypeError: Cannot read properties of undefined (reading 'create')
+              at c:\Users\hansk\OneDrive\Documentos\ERP\backend\src\modules\pos\pos.service.ts:630:37
+              at Proxy._transactionWithCallback (c:\Users\hansk\OneDrive\Documentos\ERP\backend\node_modules\@prisma\client\runtime\library.js:130:8000)
+              at c:\Users\hansk\OneDrive\Documentos\ERP\backend\src\modules\pos\pos.routes.ts:97:19
+    }
+[2025-10-19 23:41:20.777 -0500] [34mDEBUG[39m (46768): [36mIncoming request[39m
+    method: "POST"
+    url: "/api/pos/drafts"
+[2025-10-19 23:41:20.782 -0500] [31mERROR[39m (46768): [36mRequest failed[39m
+    err: {
+      "type": "TypeError",
+      "message": "Cannot read properties of undefined (reading 'create')",
+      "stack":
+          TypeError: Cannot read properties of undefined (reading 'create')
+              at c:\Users\hansk\OneDrive\Documentos\ERP\backend\src\modules\pos\pos.service.ts:630:37
+              at Proxy._transactionWithCallback (c:\Users\hansk\OneDrive\Documentos\ERP\backend\node_modules\@prisma\client\runtime\library.js:130:8000)
+              at c:\Users\hansk\OneDrive\Documentos\ERP\backend\src\modules\pos\pos.routes.ts:97:19
+    }
+[2025-10-19 23:41:28.911 -0500] [34mDEBUG[39m (46768): [36mIncoming request[39m
+    method: "POST"
+    url: "/api/pos/drafts"
+[2025-10-19 23:41:28.916 -0500] [31mERROR[39m (46768): [36mRequest failed[39m
+    err: {
+      "type": "TypeError",
+      "message": "Cannot read properties of undefined (reading 'create')",
+      "stack":
+          TypeError: Cannot read properties of undefined (reading 'create')
+              at c:\Users\hansk\OneDrive\Documentos\ERP\backend\src\modules\pos\pos.service.ts:630:37
+              at Proxy._transactionWithCallback (c:\Users\hansk\OneDrive\Documentos\ERP\backend\node_modules\@prisma\client\runtime\library.js:130:8000)
+              at c:\Users\hansk\OneDrive\Documentos\ERP\backend\src\modules\pos\pos.routes.ts:97:19
+    }
+[2025-10-19 23:41:33.744 -0500] [34mDEBUG[39m (46768): [36mIncoming request[39m
+    method: "POST"
+    url: "/api/pos/drafts"
+[2025-10-19 23:41:33.749 -0500] [31mERROR[39m (46768): [36mRequest failed[39m
+    err: {
+      "type": "TypeError",
+      "message": "Cannot read properties of undefined (reading 'create')",
+      "stack":
+          TypeError: Cannot read properties of undefined (reading 'create')
+              at c:\Users\hansk\OneDrive\Documentos\ERP\backend\src\modules\pos\pos.service.ts:630:37
+              at Proxy._transactionWithCallback (c:\Users\hansk\OneDrive\Documentos\ERP\backend\node_modules\@prisma\client\runtime\library.js:130:8000)
+              at c:\Users\hansk\OneDrive\Documentos\ERP\backend\src\modules\pos\pos.routes.ts:97:19
+    }
+[2025-10-19 23:41:37.673 -0500] [34mDEBUG[39m (46768): [36mIncoming request[39m
+    method: "POST"
+    url: "/api/pos/drafts"
+[2025-10-19 23:41:37.677 -0500] [31mERROR[39m (46768): [36mRequest failed[39m
+    err: {
+      "type": "TypeError",
+      "message": "Cannot read properties of undefined (reading 'create')",
+      "stack":
+          TypeError: Cannot read properties of undefined (reading 'create')
+              at c:\Users\hansk\OneDrive\Documentos\ERP\backend\src\modules\pos\pos.service.ts:630:37
+              at Proxy._transactionWithCallback (c:\Users\hansk\OneDrive\Documentos\ERP\backend\node_modules\@prisma\client\runtime\library.js:130:8000)
+              at c:\Users\hansk\OneDrive\Documentos\ERP\backend\src\modules\pos\pos.routes.ts:97:19
+    }
+[INFO] 23:42:08 Restarting: c:\Users\hansk\OneDrive\Documentos\ERP\backend\src\modules\pos\pos.service.ts has been modified
+[2025-10-19 23:42:10.776 -0500] [32mINFO[39m (53096): [36mDatabase connection established[39m
+[2025-10-19 23:42:10.790 -0500] [32mINFO[39m (53096): [36mERP backend running on port 3000[39m
+[2025-10-19 23:44:16.846 -0500] [34mDEBUG[39m (53096): [36mIncoming request[39m
+    method: "GET"
+    url: "/api/inventory/warehouses"
+[2025-10-19 23:44:16.866 -0500] [34mDEBUG[39m (53096): [36mIncoming request[39m
+    method: "GET"
+    url: "/api/crm/customers"
+[2025-10-19 23:44:28.328 -0500] [34mDEBUG[39m (53096): [36mIncoming request[39m
+    method: "GET"
+    url: "/api/inventory/warehouses"
+[2025-10-19 23:44:28.330 -0500] [34mDEBUG[39m (53096): [36mIncoming request[39m
+    method: "GET"
+    url: "/api/crm/customers"
+[2025-10-19 23:44:42.139 -0500] [34mDEBUG[39m (53096): [36mIncoming request[39m
+    method: "POST"
+    url: "/api/inventory/scans"
+[2025-10-19 23:44:48.560 -0500] [34mDEBUG[39m (53096): [36mIncoming request[39m
+    method: "POST"
+    url: "/api/pos/drafts"
+[2025-10-19 23:44:48.577 -0500] [31mERROR[39m (53096): [36mRequest failed[39m
+    err: {
+      "type": "TypeError",
+      "message": "Cannot read properties of undefined (reading 'create')",
+      "stack":
+          TypeError: Cannot read properties of undefined (reading 'create')
+              at c:\Users\hansk\OneDrive\Documentos\ERP\backend\src\modules\pos\pos.service.ts:630:37
+              at Proxy._transactionWithCallback (c:\Users\hansk\OneDrive\Documentos\ERP\backend\node_modules\@prisma\client\runtime\library.js:130:8000)
+              at c:\Users\hansk\OneDrive\Documentos\ERP\backend\src\modules\pos\pos.routes.ts:97:19
+    }
+[2025-10-19 23:45:03.935 -0500] [34mDEBUG[39m (53096): [36mIncoming request[39m
+    method: "POST"
+    url: "/api/pos/drafts"
+[2025-10-19 23:45:03.942 -0500] [31mERROR[39m (53096): [36mRequest failed[39m
+    err: {
+      "type": "TypeError",
+      "message": "Cannot read properties of undefined (reading 'create')",
+      "stack":
+          TypeError: Cannot read properties of undefined (reading 'create')
+              at c:\Users\hansk\OneDrive\Documentos\ERP\backend\src\modules\pos\pos.service.ts:630:37
+              at Proxy._transactionWithCallback (c:\Users\hansk\OneDrive\Documentos\ERP\backend\node_modules\@prisma\client\runtime\library.js:130:8000)
+              at c:\Users\hansk\OneDrive\Documentos\ERP\backend\src\modules\pos\pos.routes.ts:97:19
+    }
+[2025-10-19 23:46:15.370 -0500] [34mDEBUG[39m (53096): [36mIncoming request[39m
+    method: "GET"
+    url: "/api/inventory/warehouses"
+[2025-10-19 23:46:15.376 -0500] [34mDEBUG[39m (53096): [36mIncoming request[39m
+    method: "GET"
+    url: "/api/crm/customers"
+[2025-10-19 23:46:24.580 -0500] [34mDEBUG[39m (53096): [36mIncoming request[39m
+    method: "POST"
+    url: "/api/inventory/scans"
+[2025-10-19 23:46:34.652 -0500] [34mDEBUG[39m (53096): [36mIncoming request[39m
+    method: "POST"
+    url: "/api/pos/pre-sales"
+[2025-10-19 23:49:25.889 -0500] [34mDEBUG[39m (53096): [36mIncoming request[39m
+    method: "POST"
+    url: "/api/auth/login"
+[2025-10-19 23:49:25.960 -0500] [31mERROR[39m (53096): [36mRequest failed[39m
+    err: {
+      "type": "Error",
+      "message": "Invalid credentials",
+      "stack":
+          Error: Invalid credentials
+              at login (c:\Users\hansk\OneDrive\Documentos\ERP\backend\src\modules\auth\auth.service.ts:51:19)
+              at c:\Users\hansk\OneDrive\Documentos\ERP\backend\src\modules\auth\auth.routes.ts:38:20
+      "status": 401
+    }
+[2025-10-19 23:49:26.956 -0500] [34mDEBUG[39m (53096): [36mIncoming request[39m
+    method: "POST"
+    url: "/api/auth/login"
+[2025-10-19 23:49:26.958 -0500] [31mERROR[39m (53096): [36mRequest failed[39m
+    err: {
+      "type": "Error",
+      "message": "Invalid credentials",
+      "stack":
+          Error: Invalid credentials
+              at login (c:\Users\hansk\OneDrive\Documentos\ERP\backend\src\modules\auth\auth.service.ts:51:19)
+              at c:\Users\hansk\OneDrive\Documentos\ERP\backend\src\modules\auth\auth.routes.ts:38:20
+      "status": 401
+    }
+[2025-10-19 23:49:32.278 -0500] [34mDEBUG[39m (53096): [36mIncoming request[39m
+    method: "POST"
+    url: "/api/auth/login"
+[2025-10-19 23:49:32.282 -0500] [31mERROR[39m (53096): [36mRequest failed[39m
+    err: {
+      "type": "Error",
+      "message": "Invalid credentials",
+      "stack":
+          Error: Invalid credentials
+              at login (c:\Users\hansk\OneDrive\Documentos\ERP\backend\src\modules\auth\auth.service.ts:51:19)
+              at c:\Users\hansk\OneDrive\Documentos\ERP\backend\src\modules\auth\auth.routes.ts:38:20
+      "status": 401
+    }
+[2025-10-19 23:49:33.746 -0500] [34mDEBUG[39m (53096): [36mIncoming request[39m
+    method: "POST"
+    url: "/api/auth/login"
+[2025-10-19 23:49:33.749 -0500] [31mERROR[39m (53096): [36mRequest failed[39m
+    err: {
+      "type": "Error",
+      "message": "Invalid credentials",
+      "stack":
+          Error: Invalid credentials
+              at login (c:\Users\hansk\OneDrive\Documentos\ERP\backend\src\modules\auth\auth.service.ts:51:19)
+              at c:\Users\hansk\OneDrive\Documentos\ERP\backend\src\modules\auth\auth.routes.ts:38:20
+      "status": 401
+    }
+[2025-10-19 23:49:34.342 -0500] [34mDEBUG[39m (53096): [36mIncoming request[39m
+    method: "POST"
+    url: "/api/auth/login"
+[2025-10-19 23:49:34.344 -0500] [31mERROR[39m (53096): [36mRequest failed[39m
+    err: {
+      "type": "Error",
+      "message": "Invalid credentials",
+      "stack":
+          Error: Invalid credentials
+              at login (c:\Users\hansk\OneDrive\Documentos\ERP\backend\src\modules\auth\auth.service.ts:51:19)
+              at c:\Users\hansk\OneDrive\Documentos\ERP\backend\src\modules\auth\auth.routes.ts:38:20
+      "status": 401
+    }
+[2025-10-19 23:49:34.518 -0500] [34mDEBUG[39m (53096): [36mIncoming request[39m
+    method: "POST"
+    url: "/api/auth/login"
+[2025-10-19 23:49:34.520 -0500] [31mERROR[39m (53096): [36mRequest failed[39m
+    err: {
+      "type": "Error",
+      "message": "Invalid credentials",
+      "stack":
+          Error: Invalid credentials
+              at login (c:\Users\hansk\OneDrive\Documentos\ERP\backend\src\modules\auth\auth.service.ts:51:19)
+              at c:\Users\hansk\OneDrive\Documentos\ERP\backend\src\modules\auth\auth.routes.ts:38:20
+      "status": 401
+    }
+[2025-10-19 23:49:34.698 -0500] [34mDEBUG[39m (53096): [36mIncoming request[39m
+    method: "POST"
+    url: "/api/auth/login"
+[2025-10-19 23:49:34.700 -0500] [31mERROR[39m (53096): [36mRequest failed[39m
+    err: {
+      "type": "Error",
+      "message": "Invalid credentials",
+      "stack":
+          Error: Invalid credentials
+              at login (c:\Users\hansk\OneDrive\Documentos\ERP\backend\src\modules\auth\auth.service.ts:51:19)
+              at c:\Users\hansk\OneDrive\Documentos\ERP\backend\src\modules\auth\auth.routes.ts:38:20
+      "status": 401
+    }
+[2025-10-19 23:49:34.878 -0500] [34mDEBUG[39m (53096): [36mIncoming request[39m
+    method: "POST"
+    url: "/api/auth/login"
+[2025-10-19 23:49:34.879 -0500] [31mERROR[39m (53096): [36mRequest failed[39m
+    err: {
+      "type": "Error",
+      "message": "Invalid credentials",
+      "stack":
+          Error: Invalid credentials
+              at login (c:\Users\hansk\OneDrive\Documentos\ERP\backend\src\modules\auth\auth.service.ts:51:19)
+              at c:\Users\hansk\OneDrive\Documentos\ERP\backend\src\modules\auth\auth.routes.ts:38:20
+      "status": 401
+    }
+[2025-10-19 23:49:35.045 -0500] [34mDEBUG[39m (53096): [36mIncoming request[39m
+    method: "POST"
+    url: "/api/auth/login"
+[2025-10-19 23:49:35.047 -0500] [31mERROR[39m (53096): [36mRequest failed[39m
+    err: {
+      "type": "Error",
+      "message": "Invalid credentials",
+      "stack":
+          Error: Invalid credentials
+              at login (c:\Users\hansk\OneDrive\Documentos\ERP\backend\src\modules\auth\auth.service.ts:51:19)
+              at c:\Users\hansk\OneDrive\Documentos\ERP\backend\src\modules\auth\auth.routes.ts:38:20
+      "status": 401
+    }
+[2025-10-19 23:49:36.070 -0500] [34mDEBUG[39m (53096): [36mIncoming request[39m
+    method: "POST"
+    url: "/api/auth/login"
+[2025-10-19 23:49:36.071 -0500] [31mERROR[39m (53096): [36mRequest failed[39m
+    err: {
+      "type": "Error",
+      "message": "Invalid credentials",
+      "stack":
+          Error: Invalid credentials
+              at login (c:\Users\hansk\OneDrive\Documentos\ERP\backend\src\modules\auth\auth.service.ts:51:19)
+              at c:\Users\hansk\OneDrive\Documentos\ERP\backend\src\modules\auth\auth.routes.ts:38:20
+      "status": 401
+    }
+[2025-10-19 23:50:26.860 -0500] [34mDEBUG[39m (53096): [36mIncoming request[39m
+    method: "POST"
+    url: "/api/auth/login"
+[2025-10-19 23:50:26.866 -0500] [31mERROR[39m (53096): [36mRequest failed[39m
+    err: {
+      "type": "Error",
+      "message": "Invalid credentials",
+      "stack":
+          Error: Invalid credentials
+              at login (c:\Users\hansk\OneDrive\Documentos\ERP\backend\src\modules\auth\auth.service.ts:51:19)
+              at c:\Users\hansk\OneDrive\Documentos\ERP\backend\src\modules\auth\auth.routes.ts:38:20
+      "status": 401
+    }
+[2025-10-19 23:50:45.994 -0500] [34mDEBUG[39m (53096): [36mIncoming request[39m
+    method: "POST"
+    url: "/api/auth/login"
+[2025-10-19 23:50:45.998 -0500] [31mERROR[39m (53096): [36mRequest failed[39m
+    err: {
+      "type": "Error",
+      "message": "Invalid credentials",
+      "stack":
+          Error: Invalid credentials
+              at login (c:\Users\hansk\OneDrive\Documentos\ERP\backend\src\modules\auth\auth.service.ts:51:19)
+              at c:\Users\hansk\OneDrive\Documentos\ERP\backend\src\modules\auth\auth.routes.ts:38:20
+      "status": 401
+    }
+[2025-10-19 23:50:46.862 -0500] [34mDEBUG[39m (53096): [36mIncoming request[39m
+    method: "POST"
+    url: "/api/auth/login"
+[2025-10-19 23:50:46.864 -0500] [31mERROR[39m (53096): [36mRequest failed[39m
+    err: {
+      "type": "Error",
+      "message": "Invalid credentials",
+      "stack":
+          Error: Invalid credentials
+              at login (c:\Users\hansk\OneDrive\Documentos\ERP\backend\src\modules\auth\auth.service.ts:51:19)
+              at c:\Users\hansk\OneDrive\Documentos\ERP\backend\src\modules\auth\auth.routes.ts:38:20
+      "status": 401
+    }
+[2025-10-19 23:50:47.015 -0500] [34mDEBUG[39m (53096): [36mIncoming request[39m
+    method: "POST"
+    url: "/api/auth/login"
+[2025-10-19 23:50:47.017 -0500] [31mERROR[39m (53096): [36mRequest failed[39m
+    err: {
+      "type": "Error",
+      "message": "Invalid credentials",
+      "stack":
+          Error: Invalid credentials
+              at login (c:\Users\hansk\OneDrive\Documentos\ERP\backend\src\modules\auth\auth.service.ts:51:19)
+              at c:\Users\hansk\OneDrive\Documentos\ERP\backend\src\modules\auth\auth.routes.ts:38:20
+      "status": 401
+    }
+[2025-10-19 23:51:12.875 -0500] [34mDEBUG[39m (53096): [36mIncoming request[39m
+    method: "POST"
+    url: "/api/auth/login"
+[2025-10-19 23:51:12.878 -0500] [31mERROR[39m (53096): [36mRequest failed[39m
+    err: {
+      "type": "Error",
+      "message": "Invalid credentials",
+      "stack":
+          Error: Invalid credentials
+              at login (c:\Users\hansk\OneDrive\Documentos\ERP\backend\src\modules\auth\auth.service.ts:51:19)
+              at c:\Users\hansk\OneDrive\Documentos\ERP\backend\src\modules\auth\auth.routes.ts:38:20
+      "status": 401
+    }
+[2025-10-19 23:51:13.629 -0500] [34mDEBUG[39m (53096): [36mIncoming request[39m
+    method: "POST"
+    url: "/api/auth/login"
+[2025-10-19 23:51:13.631 -0500] [31mERROR[39m (53096): [36mRequest failed[39m
+    err: {
+      "type": "Error",
+      "message": "Invalid credentials",
+      "stack":
+          Error: Invalid credentials
+              at login (c:\Users\hansk\OneDrive\Documentos\ERP\backend\src\modules\auth\auth.service.ts:51:19)
+              at c:\Users\hansk\OneDrive\Documentos\ERP\backend\src\modules\auth\auth.routes.ts:38:20
+      "status": 401
+    }
+[2025-10-19 23:51:14.070 -0500] [34mDEBUG[39m (53096): [36mIncoming request[39m
+    method: "POST"
+    url: "/api/auth/login"
+[2025-10-19 23:51:14.072 -0500] [31mERROR[39m (53096): [36mRequest failed[39m
+    err: {
+      "type": "Error",
+      "message": "Invalid credentials",
+      "stack":
+          Error: Invalid credentials
+              at login (c:\Users\hansk\OneDrive\Documentos\ERP\backend\src\modules\auth\auth.service.ts:51:19)
+              at c:\Users\hansk\OneDrive\Documentos\ERP\backend\src\modules\auth\auth.routes.ts:38:20
+      "status": 401
+    }
+[2025-10-19 23:51:14.264 -0500] [34mDEBUG[39m (53096): [36mIncoming request[39m
+    method: "POST"
+    url: "/api/auth/login"
+[2025-10-19 23:51:14.266 -0500] [31mERROR[39m (53096): [36mRequest failed[39m
+    err: {
+      "type": "Error",
+      "message": "Invalid credentials",
+      "stack":
+          Error: Invalid credentials
+              at login (c:\Users\hansk\OneDrive\Documentos\ERP\backend\src\modules\auth\auth.service.ts:51:19)
+              at c:\Users\hansk\OneDrive\Documentos\ERP\backend\src\modules\auth\auth.routes.ts:38:20
+      "status": 401
+    }
+[2025-10-19 23:51:27.510 -0500] [34mDEBUG[39m (53096): [36mIncoming request[39m
+    method: "POST"
+    url: "/api/auth/login"
+[2025-10-19 23:51:27.794 -0500] [34mDEBUG[39m (53096): [36mIncoming request[39m
+    method: "GET"
+    url: "/api/auth/me"
+[2025-10-19 23:51:27.820 -0500] [34mDEBUG[39m (53096): [36mIncoming request[39m
+    method: "GET"
+    url: "/api/pos/terminals"
+[2025-10-19 23:51:27.827 -0500] [34mDEBUG[39m (53096): [36mIncoming request[39m
+    method: "GET"
+    url: "/api/pos/sessions?onlyOpen=true"
+[2025-10-19 23:51:27.832 -0500] [34mDEBUG[39m (53096): [36mIncoming request[39m
+    method: "GET"
+    url: "/api/inventory/products"
+[2025-10-19 23:51:27.838 -0500] [34mDEBUG[39m (53096): [36mIncoming request[39m
+    method: "GET"
+    url: "/api/crm/customers"
+[2025-10-19 23:51:27.846 -0500] [34mDEBUG[39m (53096): [36mIncoming request[39m
+    method: "GET"
+    url: "/api/inventory/warehouses"
+[2025-10-19 23:51:27.849 -0500] [34mDEBUG[39m (53096): [36mIncoming request[39m
+    method: "GET"
+    url: "/api/pos/sales?limit=20"
+[2025-10-19 23:51:27.911 -0500] [34mDEBUG[39m (53096): [36mIncoming request[39m
+    method: "GET"
+    url: "/api/pos/pre-sales?limit=50"
+[2025-10-19 23:52:47.691 -0500] [34mDEBUG[39m (53096): [36mIncoming request[39m
+    method: "GET"
+    url: "/api/sales/orders"
+[2025-10-19 23:52:50.669 -0500] [34mDEBUG[39m (53096): [36mIncoming request[39m
+    method: "GET"
+    url: "/api/inventory/products"
+[2025-10-19 23:52:50.690 -0500] [34mDEBUG[39m (53096): [36mIncoming request[39m
+    method: "GET"
+    url: "/api/procurement/suppliers"
+[2025-10-19 23:52:50.693 -0500] [34mDEBUG[39m (53096): [36mIncoming request[39m
+    method: "GET"
+    url: "/api/inventory/warehouses"
+[2025-10-19 23:52:50.695 -0500] [34mDEBUG[39m (53096): [36mIncoming request[39m
+    method: "GET"
+    url: "/api/inventory/stock"
+[2025-10-19 23:53:02.482 -0500] [34mDEBUG[39m (53096): [36mIncoming request[39m
+    method: "POST"
+    url: "/api/inventory/movements"
+[2025-10-19 23:53:02.537 -0500] [34mDEBUG[39m (53096): [36mIncoming request[39m
+    method: "GET"
+    url: "/api/inventory/stock"
+[2025-10-19 23:53:30.315 -0500] [34mDEBUG[39m (53096): [36mIncoming request[39m
+    method: "GET"
+    url: "/api/auth/me"
+[2025-10-19 23:53:30.347 -0500] [34mDEBUG[39m (53096): [36mIncoming request[39m
+    method: "GET"
+    url: "/api/pos/terminals"
+[2025-10-19 23:53:30.366 -0500] [34mDEBUG[39m (53096): [36mIncoming request[39m
+    method: "GET"
+    url: "/api/pos/sessions?onlyOpen=true"
+[2025-10-19 23:53:30.369 -0500] [34mDEBUG[39m (53096): [36mIncoming request[39m
+    method: "GET"
+    url: "/api/inventory/products"
+[2025-10-19 23:53:30.372 -0500] [34mDEBUG[39m (53096): [36mIncoming request[39m
+    method: "GET"
+    url: "/api/crm/customers"
+[2025-10-19 23:53:30.375 -0500] [34mDEBUG[39m (53096): [36mIncoming request[39m
+    method: "GET"
+    url: "/api/pos/sales?limit=20"
+[2025-10-19 23:53:30.378 -0500] [34mDEBUG[39m (53096): [36mIncoming request[39m
+    method: "GET"
+    url: "/api/inventory/warehouses"
+[2025-10-19 23:53:30.380 -0500] [34mDEBUG[39m (53096): [36mIncoming request[39m
+    method: "GET"
+    url: "/api/pos/pre-sales?limit=50"
+[2025-10-19 23:54:32.339 -0500] [34mDEBUG[39m (53096): [36mIncoming request[39m
+    method: "GET"
+    url: "/api/sales/orders"
+[2025-10-19 23:54:32.342 -0500] [34mDEBUG[39m (53096): [36mIncoming request[39m
+    method: "GET"
+    url: "/api/crm/customers"
+[2025-10-19 23:54:32.345 -0500] [34mDEBUG[39m (53096): [36mIncoming request[39m
+    method: "GET"
+    url: "/api/inventory/products"
+[2025-10-19 23:54:40.810 -0500] [34mDEBUG[39m (53096): [36mIncoming request[39m
+    method: "POST"
+    url: "/api/sales/orders/1dee495b-fa1f-46a2-a85e-3ff3714644cb/invoices"
+[2025-10-19 23:54:40.825 -0500] [32mINFO[39m (53096): [36mInvoice created[39m
+    invoiceId: "83db6a10-929c-45e4-8fc9-fcbfca635ff7"
+    orderId: "1dee495b-fa1f-46a2-a85e-3ff3714644cb"
+[2025-10-19 23:54:40.839 -0500] [34mDEBUG[39m (53096): [36mIncoming request[39m
+    method: "GET"
+    url: "/api/sales/orders"
+[2025-10-19 23:54:41.181 -0500] [34mDEBUG[39m (53096): [36mIncoming request[39m
+    method: "GET"
+    url: "/api/auth/me"
+[2025-10-19 23:54:41.232 -0500] [34mDEBUG[39m (53096): [36mIncoming request[39m
+    method: "GET"
+    url: "/api/pos/terminals"
+[2025-10-19 23:54:41.235 -0500] [34mDEBUG[39m (53096): [36mIncoming request[39m
+    method: "GET"
+    url: "/api/inventory/products"
+[2025-10-19 23:54:41.237 -0500] [34mDEBUG[39m (53096): [36mIncoming request[39m
+    method: "GET"
+    url: "/api/crm/customers"
+[2025-10-19 23:54:41.240 -0500] [34mDEBUG[39m (53096): [36mIncoming request[39m
+    method: "GET"
+    url: "/api/pos/sales?limit=20"
+[2025-10-19 23:54:41.242 -0500] [34mDEBUG[39m (53096): [36mIncoming request[39m
+    method: "GET"
+    url: "/api/inventory/warehouses"
+[2025-10-19 23:54:41.245 -0500] [34mDEBUG[39m (53096): [36mIncoming request[39m
+    method: "GET"
+    url: "/api/pos/sessions?onlyOpen=true"
+[2025-10-19 23:54:41.254 -0500] [34mDEBUG[39m (53096): [36mIncoming request[39m
+    method: "GET"
+    url: "/api/pos/pre-sales?limit=50"
+[2025-10-19 23:54:54.190 -0500] [34mDEBUG[39m (53096): [36mIncoming request[39m
+    method: "GET"
+    url: "/api/auth/me"
+[2025-10-19 23:54:54.221 -0500] [34mDEBUG[39m (53096): [36mIncoming request[39m
+    method: "GET"
+    url: "/api/auth/me"
+[2025-10-19 23:54:54.263 -0500] [34mDEBUG[39m (53096): [36mIncoming request[39m
+    method: "GET"
+    url: "/api/pos/terminals"
+[2025-10-19 23:54:54.269 -0500] [34mDEBUG[39m (53096): [36mIncoming request[39m
+    method: "GET"
+    url: "/api/inventory/products"
+[2025-10-19 23:54:54.274 -0500] [34mDEBUG[39m (53096): [36mIncoming request[39m
+    method: "GET"
+    url: "/api/pos/sessions?onlyOpen=true"
+[2025-10-19 23:54:54.281 -0500] [34mDEBUG[39m (53096): [36mIncoming request[39m
+    method: "GET"
+    url: "/api/crm/customers"
+[2025-10-19 23:54:54.307 -0500] [34mDEBUG[39m (53096): [36mIncoming request[39m
+    method: "GET"
+    url: "/api/pos/sales?limit=20"
+[2025-10-19 23:54:54.311 -0500] [34mDEBUG[39m (53096): [36mIncoming request[39m
+    method: "GET"
+    url: "/api/inventory/warehouses"
+[2025-10-19 23:54:54.379 -0500] [34mDEBUG[39m (53096): [36mIncoming request[39m
+    method: "GET"
+    url: "/api/pos/pre-sales?limit=50"
+[2025-10-19 23:54:54.383 -0500] [34mDEBUG[39m (53096): [36mIncoming request[39m
+    method: "GET"
+    url: "/api/inventory/products"
+[2025-10-19 23:54:54.390 -0500] [34mDEBUG[39m (53096): [36mIncoming request[39m
+    method: "GET"
+    url: "/api/pos/terminals"
+[2025-10-19 23:54:54.395 -0500] [34mDEBUG[39m (53096): [36mIncoming request[39m
+    method: "GET"
+    url: "/api/pos/sessions?onlyOpen=true"
+[2025-10-19 23:54:54.403 -0500] [34mDEBUG[39m (53096): [36mIncoming request[39m
+    method: "GET"
+    url: "/api/crm/customers"
+[2025-10-19 23:54:54.417 -0500] [34mDEBUG[39m (53096): [36mIncoming request[39m
+    method: "GET"
+    url: "/api/inventory/warehouses"
+[2025-10-19 23:54:54.423 -0500] [34mDEBUG[39m (53096): [36mIncoming request[39m
+    method: "GET"
+    url: "/api/pos/pre-sales?limit=50"
+[2025-10-19 23:54:54.448 -0500] [34mDEBUG[39m (53096): [36mIncoming request[39m
+    method: "GET"
+    url: "/api/pos/sales?limit=20"
+[2025-10-19 23:55:23.008 -0500] [34mDEBUG[39m (53096): [36mIncoming request[39m
+    method: "POST"
+    url: "/api/pos/sales"
+[2025-10-19 23:55:23.081 -0500] [32mINFO[39m (53096): [36mPOS sale recorded[39m
+    saleId: "3d59bdde-53ae-456e-a464-0739ce0a1c96"
+    receiptNumber: "POS-1-MGYNWGIH"
+[2025-10-19 23:55:23.138 -0500] [34mDEBUG[39m (53096): [36mIncoming request[39m
+    method: "GET"
+    url: "/api/pos/terminals"
+[2025-10-19 23:55:23.146 -0500] [34mDEBUG[39m (53096): [36mIncoming request[39m
+    method: "GET"
+    url: "/api/inventory/products"
+[2025-10-19 23:55:23.149 -0500] [34mDEBUG[39m (53096): [36mIncoming request[39m
+    method: "GET"
+    url: "/api/pos/sessions?onlyOpen=true"
+[2025-10-19 23:55:23.152 -0500] [34mDEBUG[39m (53096): [36mIncoming request[39m
+    method: "GET"
+    url: "/api/crm/customers"
+[2025-10-19 23:55:23.155 -0500] [34mDEBUG[39m (53096): [36mIncoming request[39m
+    method: "GET"
+    url: "/api/inventory/warehouses"
+[2025-10-19 23:55:23.162 -0500] [34mDEBUG[39m (53096): [36mIncoming request[39m
+    method: "GET"
+    url: "/api/pos/sales?limit=20"
+[2025-10-19 23:55:23.181 -0500] [34mDEBUG[39m (53096): [36mIncoming request[39m
+    method: "GET"
+    url: "/api/pos/pre-sales?limit=50"
+[2025-10-19 23:55:40.375 -0500] [34mDEBUG[39m (53096): [36mIncoming request[39m
+    method: "GET"
+    url: "/api/auth/me"
+[2025-10-19 23:55:40.386 -0500] [34mDEBUG[39m (53096): [36mIncoming request[39m
+    method: "GET"
+    url: "/api/auth/me"
+[2025-10-19 23:55:40.450 -0500] [34mDEBUG[39m (53096): [36mIncoming request[39m
+    method: "GET"
+    url: "/api/sales/orders"
+[2025-10-19 23:55:40.480 -0500] [34mDEBUG[39m (53096): [36mIncoming request[39m
+    method: "GET"
+    url: "/api/crm/customers"
+[2025-10-19 23:55:40.495 -0500] [34mDEBUG[39m (53096): [36mIncoming request[39m
+    method: "GET"
+    url: "/api/inventory/products"
+[2025-10-19 23:55:47.608 -0500] [34mDEBUG[39m (53096): [36mIncoming request[39m
+    method: "GET"
+    url: "/api/procurement/orders"
+[2025-10-19 23:55:47.611 -0500] [34mDEBUG[39m (53096): [36mIncoming request[39m
+    method: "GET"
+    url: "/api/inventory/warehouses"
+[2025-10-19 23:55:47.614 -0500] [34mDEBUG[39m (53096): [36mIncoming request[39m
+    method: "GET"
+    url: "/api/procurement/suppliers"
+[2025-10-19 23:55:47.617 -0500] [34mDEBUG[39m (53096): [36mIncoming request[39m
+    method: "GET"
+    url: "/api/inventory/products"
+[2025-10-19 23:55:48.505 -0500] [34mDEBUG[39m (53096): [36mIncoming request[39m
+    method: "GET"
+    url: "/api/sales/invoices"
+[2025-10-19 23:55:50.403 -0500] [34mDEBUG[39m (53096): [36mIncoming request[39m
+    method: "GET"
+    url: "/api/inventory/products"
+[2025-10-19 23:55:50.407 -0500] [34mDEBUG[39m (53096): [36mIncoming request[39m
+    method: "GET"
+    url: "/api/sales/orders"
+[2025-10-19 23:55:50.409 -0500] [34mDEBUG[39m (53096): [36mIncoming request[39m
+    method: "GET"
+    url: "/api/crm/customers"
+[2025-10-19 23:55:55.096 -0500] [34mDEBUG[39m (53096): [36mIncoming request[39m
+    method: "PATCH"
+    url: "/api/sales/orders/f9bcc8ff-d014-4f8e-9399-c76300f5f0c7/status"
+[2025-10-19 23:55:55.105 -0500] [34mDEBUG[39m (53096): [36mIncoming request[39m
+    method: "GET"
+    url: "/api/sales/orders"
+[2025-10-19 23:55:56.621 -0500] [34mDEBUG[39m (53096): [36mIncoming request[39m
+    method: "PATCH"
+    url: "/api/sales/orders/f9bcc8ff-d014-4f8e-9399-c76300f5f0c7/status"
+[2025-10-19 23:55:56.630 -0500] [34mDEBUG[39m (53096): [36mIncoming request[39m
+    method: "GET"
+    url: "/api/sales/orders"
+[2025-10-19 23:55:59.259 -0500] [34mDEBUG[39m (53096): [36mIncoming request[39m
+    method: "GET"
+    url: "/api/reporting/dashboard"
+[2025-10-19 23:56:15.183 -0500] [34mDEBUG[39m (53096): [36mIncoming request[39m
+    method: "POST"
+    url: "/api/pos/sales"
+[2025-10-19 23:56:15.232 -0500] [32mINFO[39m (53096): [36mPOS sale recorded[39m
+    saleId: "0fd84a2f-4720-4cb8-8b0f-0bd6f4769b3e"
+    receiptNumber: "POS-1-MGYNXKRH"
+[2025-10-19 23:56:15.248 -0500] [34mDEBUG[39m (53096): [36mIncoming request[39m
+    method: "GET"
+    url: "/api/pos/terminals"
+[2025-10-19 23:56:15.252 -0500] [34mDEBUG[39m (53096): [36mIncoming request[39m
+    method: "GET"
+    url: "/api/pos/sessions?onlyOpen=true"
+[2025-10-19 23:56:15.259 -0500] [34mDEBUG[39m (53096): [36mIncoming request[39m
+    method: "GET"
+    url: "/api/inventory/products"
+[2025-10-19 23:56:15.261 -0500] [34mDEBUG[39m (53096): [36mIncoming request[39m
+    method: "GET"
+    url: "/api/crm/customers"
+[2025-10-19 23:56:15.263 -0500] [34mDEBUG[39m (53096): [36mIncoming request[39m
+    method: "GET"
+    url: "/api/pos/sales?limit=20"
+[2025-10-19 23:56:15.265 -0500] [34mDEBUG[39m (53096): [36mIncoming request[39m
+    method: "GET"
+    url: "/api/inventory/warehouses"
+[2025-10-19 23:56:15.276 -0500] [34mDEBUG[39m (53096): [36mIncoming request[39m
+    method: "GET"
+    url: "/api/pos/pre-sales?limit=50"
+[2025-10-19 23:56:24.083 -0500] [34mDEBUG[39m (53096): [36mIncoming request[39m
+    method: "GET"
+    url: "/api/auth/me"
+[2025-10-19 23:56:24.090 -0500] [34mDEBUG[39m (53096): [36mIncoming request[39m
+    method: "GET"
+    url: "/api/auth/me"
+[2025-10-19 23:56:24.168 -0500] [34mDEBUG[39m (53096): [36mIncoming request[39m
+    method: "GET"
+    url: "/api/reporting/dashboard"
+[2025-10-19 23:56:25.542 -0500] [34mDEBUG[39m (53096): [36mIncoming request[39m
+    method: "GET"
+    url: "/api/sales/orders"
+[2025-10-19 23:56:25.544 -0500] [34mDEBUG[39m (53096): [36mIncoming request[39m
+    method: "GET"
+    url: "/api/crm/customers"
+[2025-10-19 23:56:25.549 -0500] [34mDEBUG[39m (53096): [36mIncoming request[39m
+    method: "GET"
+    url: "/api/inventory/products"
+[2025-10-19 23:56:30.653 -0500] [34mDEBUG[39m (53096): [36mIncoming request[39m
+    method: "GET"
+    url: "/api/auth/me"
+[2025-10-19 23:56:30.756 -0500] [34mDEBUG[39m (53096): [36mIncoming request[39m
+    method: "GET"
+    url: "/api/auth/me"
+[2025-10-19 23:56:30.795 -0500] [34mDEBUG[39m (53096): [36mIncoming request[39m
+    method: "GET"
+    url: "/api/sales/orders"
+[2025-10-19 23:56:30.798 -0500] [34mDEBUG[39m (53096): [36mIncoming request[39m
+    method: "GET"
+    url: "/api/crm/customers"
+[2025-10-19 23:56:30.800 -0500] [34mDEBUG[39m (53096): [36mIncoming request[39m
+    method: "GET"
+    url: "/api/inventory/products"
+[2025-10-19 23:56:45.309 -0500] [34mDEBUG[39m (53096): [36mIncoming request[39m
+    method: "GET"
+    url: "/api/inventory/products"
+[2025-10-19 23:56:45.312 -0500] [34mDEBUG[39m (53096): [36mIncoming request[39m
+    method: "GET"
+    url: "/api/inventory/warehouses"
+[2025-10-19 23:56:45.314 -0500] [34mDEBUG[39m (53096): [36mIncoming request[39m
+    method: "GET"
+    url: "/api/procurement/suppliers"
+[2025-10-19 23:56:45.316 -0500] [34mDEBUG[39m (53096): [36mIncoming request[39m
+    method: "GET"
+    url: "/api/inventory/stock"
+[2025-10-19 23:56:46.355 -0500] [34mDEBUG[39m (53096): [36mIncoming request[39m
+    method: "GET"
+    url: "/api/reporting/dashboard"
+[2025-10-19 23:57:36.575 -0500] [34mDEBUG[39m (53096): [36mIncoming request[39m
+    method: "GET"
+    url: "/api/sales/orders"
+[2025-10-19 23:57:36.577 -0500] [34mDEBUG[39m (53096): [36mIncoming request[39m
+    method: "GET"
+    url: "/api/crm/customers"
+[2025-10-19 23:57:36.583 -0500] [34mDEBUG[39m (53096): [36mIncoming request[39m
+    method: "GET"
+    url: "/api/inventory/products"
+[2025-10-19 23:57:41.017 -0500] [34mDEBUG[39m (53096): [36mIncoming request[39m
+    method: "GET"
+    url: "/api/inventory/products"
+[2025-10-19 23:57:41.020 -0500] [34mDEBUG[39m (53096): [36mIncoming request[39m
+    method: "GET"
+    url: "/api/procurement/orders"
+[2025-10-19 23:57:41.022 -0500] [34mDEBUG[39m (53096): [36mIncoming request[39m
+    method: "GET"
+    url: "/api/inventory/warehouses"
+[2025-10-19 23:57:41.026 -0500] [34mDEBUG[39m (53096): [36mIncoming request[39m
+    method: "GET"
+    url: "/api/procurement/suppliers"
+[2025-10-19 23:57:41.519 -0500] [34mDEBUG[39m (53096): [36mIncoming request[39m
+    method: "GET"
+    url: "/api/sales/invoices"
+[2025-10-19 23:57:50.741 -0500] [34mDEBUG[39m (53096): [36mIncoming request[39m
+    method: "POST"
+    url: "/api/finance/payments"
+[2025-10-19 23:57:50.760 -0500] [32mINFO[39m (53096): [36mPayment recorded[39m
+    paymentId: "1acc89d6-6956-4899-80fd-cb3805ed0fe6"
+[2025-10-19 23:57:50.768 -0500] [34mDEBUG[39m (53096): [36mIncoming request[39m
+    method: "GET"
+    url: "/api/sales/invoices"
+[2025-10-19 23:57:55.439 -0500] [34mDEBUG[39m (53096): [36mIncoming request[39m
+    method: "POST"
+    url: "/api/finance/payments"
+[2025-10-19 23:57:55.450 -0500] [32mINFO[39m (53096): [36mPayment recorded[39m
+    paymentId: "ffe46901-eb9a-4f80-aefe-9e5fbac9a586"
+[2025-10-19 23:57:55.463 -0500] [34mDEBUG[39m (53096): [36mIncoming request[39m
+    method: "GET"
+    url: "/api/sales/invoices"
+[2025-10-19 23:58:01.467 -0500] [34mDEBUG[39m (53096): [36mIncoming request[39m
+    method: "GET"
+    url: "/api/reporting/dashboard"
+[2025-10-19 23:58:03.758 -0500] [34mDEBUG[39m (53096): [36mIncoming request[39m
+    method: "GET"
+    url: "/api/inventory/products"
+[2025-10-19 23:58:03.763 -0500] [34mDEBUG[39m (53096): [36mIncoming request[39m
+    method: "GET"
+    url: "/api/inventory/warehouses"
+[2025-10-19 23:58:03.768 -0500] [34mDEBUG[39m (53096): [36mIncoming request[39m
+    method: "GET"
+    url: "/api/procurement/suppliers"
+[2025-10-19 23:58:03.770 -0500] [34mDEBUG[39m (53096): [36mIncoming request[39m
+    method: "GET"
+    url: "/api/inventory/stock"
+[2025-10-19 23:58:05.360 -0500] [34mDEBUG[39m (53096): [36mIncoming request[39m
+    method: "GET"
+    url: "/api/inventory/products"
+[2025-10-19 23:58:05.362 -0500] [34mDEBUG[39m (53096): [36mIncoming request[39m
+    method: "GET"
+    url: "/api/sales/orders"
+[2025-10-19 23:58:05.364 -0500] [34mDEBUG[39m (53096): [36mIncoming request[39m
+    method: "GET"
+    url: "/api/crm/customers"
+[2025-10-19 23:58:10.651 -0500] [34mDEBUG[39m (53096): [36mIncoming request[39m
+    method: "GET"
+    url: "/api/procurement/orders"
+[2025-10-19 23:58:10.656 -0500] [34mDEBUG[39m (53096): [36mIncoming request[39m
+    method: "GET"
+    url: "/api/inventory/warehouses"
+[2025-10-19 23:58:10.658 -0500] [34mDEBUG[39m (53096): [36mIncoming request[39m
+    method: "GET"
+    url: "/api/procurement/suppliers"
+[2025-10-19 23:58:10.661 -0500] [34mDEBUG[39m (53096): [36mIncoming request[39m
+    method: "GET"
+    url: "/api/inventory/products"
+[2025-10-19 23:58:11.090 -0500] [34mDEBUG[39m (53096): [36mIncoming request[39m
+    method: "GET"
+    url: "/api/sales/invoices"
+[2025-10-19 23:58:13.448 -0500] [34mDEBUG[39m (53096): [36mIncoming request[39m
+    method: "GET"
+    url: "/api/inventory/products"
+[2025-10-19 23:58:13.450 -0500] [34mDEBUG[39m (53096): [36mIncoming request[39m
+    method: "GET"
+    url: "/api/sales/orders"
+[2025-10-19 23:58:13.452 -0500] [34mDEBUG[39m (53096): [36mIncoming request[39m
+    method: "GET"
+    url: "/api/crm/customers"
+[2025-10-19 23:58:18.053 -0500] [34mDEBUG[39m (53096): [36mIncoming request[39m
+    method: "GET"
+    url: "/api/auth/me"
+[2025-10-19 23:58:18.061 -0500] [34mDEBUG[39m (53096): [36mIncoming request[39m
+    method: "GET"
+    url: "/api/auth/me"
+[2025-10-19 23:58:18.099 -0500] [34mDEBUG[39m (53096): [36mIncoming request[39m
+    method: "GET"
+    url: "/api/sales/orders"
+[2025-10-19 23:58:18.102 -0500] [34mDEBUG[39m (53096): [36mIncoming request[39m
+    method: "GET"
+    url: "/api/crm/customers"
+[2025-10-19 23:58:18.115 -0500] [34mDEBUG[39m (53096): [36mIncoming request[39m
+    method: "GET"
+    url: "/api/inventory/products"
+[2025-10-19 23:58:53.975 -0500] [34mDEBUG[39m (53096): [36mIncoming request[39m
+    method: "POST"
+    url: "/api/inventory/scans"
+[2025-10-19 23:59:19.512 -0500] [34mDEBUG[39m (53096): [36mIncoming request[39m
+    method: "POST"
+    url: "/api/pos/pre-sales"
+[2025-10-19 23:59:53.878 -0500] [34mDEBUG[39m (53096): [36mIncoming request[39m
+    method: "GET"
+    url: "/api/auth/me"
+[2025-10-19 23:59:53.885 -0500] [34mDEBUG[39m (53096): [36mIncoming request[39m
+    method: "GET"
+    url: "/api/auth/me"
+[2025-10-19 23:59:53.970 -0500] [34mDEBUG[39m (53096): [36mIncoming request[39m
+    method: "GET"
+    url: "/api/pos/terminals"
+[2025-10-19 23:59:53.973 -0500] [34mDEBUG[39m (53096): [36mIncoming request[39m
+    method: "GET"
+    url: "/api/pos/sessions?onlyOpen=true"
+[2025-10-19 23:59:53.981 -0500] [34mDEBUG[39m (53096): [36mIncoming request[39m
+    method: "GET"
+    url: "/api/inventory/warehouses"
+[2025-10-19 23:59:53.995 -0500] [34mDEBUG[39m (53096): [36mIncoming request[39m
+    method: "GET"
+    url: "/api/pos/pre-sales?limit=50"
+[2025-10-19 23:59:53.998 -0500] [34mDEBUG[39m (53096): [36mIncoming request[39m
+    method: "GET"
+    url: "/api/inventory/products"
+[2025-10-19 23:59:54.001 -0500] [34mDEBUG[39m (53096): [36mIncoming request[39m
+    method: "GET"
+    url: "/api/crm/customers"
+[2025-10-19 23:59:54.011 -0500] [34mDEBUG[39m (53096): [36mIncoming request[39m
+    method: "GET"
+    url: "/api/pos/sales?limit=20"
+[2025-10-19 23:59:54.018 -0500] [34mDEBUG[39m (53096): [36mIncoming request[39m
+    method: "GET"
+    url: "/api/pos/terminals"
+[2025-10-19 23:59:54.023 -0500] [34mDEBUG[39m (53096): [36mIncoming request[39m
+    method: "GET"
+    url: "/api/inventory/warehouses"
+[2025-10-19 23:59:54.026 -0500] [34mDEBUG[39m (53096): [36mIncoming request[39m
+    method: "GET"
+    url: "/api/inventory/products"
+[2025-10-19 23:59:54.029 -0500] [34mDEBUG[39m (53096): [36mIncoming request[39m
+    method: "GET"
+    url: "/api/pos/pre-sales?limit=50"
+[2025-10-19 23:59:54.032 -0500] [34mDEBUG[39m (53096): [36mIncoming request[39m
+    method: "GET"
+    url: "/api/pos/sessions?onlyOpen=true"
+[2025-10-19 23:59:54.037 -0500] [34mDEBUG[39m (53096): [36mIncoming request[39m
+    method: "GET"
+    url: "/api/crm/customers"
+[2025-10-19 23:59:54.057 -0500] [34mDEBUG[39m (53096): [36mIncoming request[39m
+    method: "GET"
+    url: "/api/pos/sales?limit=20"
+[2025-10-20 00:00:06.794 -0500] [34mDEBUG[39m (53096): [36mIncoming request[39m
+    method: "POST"
+    url: "/api/pos/sales"
+[2025-10-20 00:00:06.828 -0500] [32mINFO[39m (53096): [36mPOS sale recorded[39m
+    saleId: "444c1ff8-cbce-49e2-bab4-459d5a49b8b7"
+    receiptNumber: "POS-1-MGYO2JGX"
+[2025-10-20 00:00:06.848 -0500] [34mDEBUG[39m (53096): [36mIncoming request[39m
+    method: "GET"
+    url: "/api/pos/terminals"
+[2025-10-20 00:00:06.850 -0500] [34mDEBUG[39m (53096): [36mIncoming request[39m
+    method: "GET"
+    url: "/api/pos/sessions?onlyOpen=true"
+[2025-10-20 00:00:06.852 -0500] [34mDEBUG[39m (53096): [36mIncoming request[39m
+    method: "GET"
+    url: "/api/inventory/products"
+[2025-10-20 00:00:06.854 -0500] [34mDEBUG[39m (53096): [36mIncoming request[39m
+    method: "GET"
+    url: "/api/crm/customers"
+[2025-10-20 00:00:06.858 -0500] [34mDEBUG[39m (53096): [36mIncoming request[39m
+    method: "GET"
+    url: "/api/pos/sales?limit=20"
+[2025-10-20 00:00:06.860 -0500] [34mDEBUG[39m (53096): [36mIncoming request[39m
+    method: "GET"
+    url: "/api/inventory/warehouses"
+[2025-10-20 00:00:06.866 -0500] [34mDEBUG[39m (53096): [36mIncoming request[39m
+    method: "GET"
+    url: "/api/pos/pre-sales?limit=50"
+[2025-10-20 00:00:15.509 -0500] [34mDEBUG[39m (53096): [36mIncoming request[39m
+    method: "GET"
+    url: "/api/auth/me"
+[2025-10-20 00:00:15.518 -0500] [34mDEBUG[39m (53096): [36mIncoming request[39m
+    method: "GET"
+    url: "/api/auth/me"
+[2025-10-20 00:00:15.611 -0500] [34mDEBUG[39m (53096): [36mIncoming request[39m
+    method: "GET"
+    url: "/api/sales/orders"
+[2025-10-20 00:00:15.620 -0500] [34mDEBUG[39m (53096): [36mIncoming request[39m
+    method: "GET"
+    url: "/api/crm/customers"
+[2025-10-20 00:00:15.629 -0500] [34mDEBUG[39m (53096): [36mIncoming request[39m
+    method: "GET"
+    url: "/api/inventory/products"
+[2025-10-20 00:00:21.114 -0500] [34mDEBUG[39m (53096): [36mIncoming request[39m
+    method: "POST"
+    url: "/api/sales/orders/85b2e515-ef9b-4b07-b91c-8bc270de1cd0/invoices"
+[2025-10-20 00:00:21.120 -0500] [32mINFO[39m (53096): [36mInvoice created[39m
+    invoiceId: "12b8db67-316f-4a52-80cf-7b71756e8c12"
+    orderId: "85b2e515-ef9b-4b07-b91c-8bc270de1cd0"
+[2025-10-20 00:00:21.132 -0500] [34mDEBUG[39m (53096): [36mIncoming request[39m
+    method: "GET"
+    url: "/api/sales/orders"
+[2025-10-20 00:00:26.934 -0500] [34mDEBUG[39m (53096): [36mIncoming request[39m
+    method: "GET"
+    url: "/api/procurement/orders"
+[2025-10-20 00:00:26.940 -0500] [34mDEBUG[39m (53096): [36mIncoming request[39m
+    method: "GET"
+    url: "/api/inventory/warehouses"
+[2025-10-20 00:00:26.942 -0500] [34mDEBUG[39m (53096): [36mIncoming request[39m
+    method: "GET"
+    url: "/api/procurement/suppliers"
+[2025-10-20 00:00:26.944 -0500] [34mDEBUG[39m (53096): [36mIncoming request[39m
+    method: "GET"
+    url: "/api/inventory/products"
+[2025-10-20 00:00:32.530 -0500] [34mDEBUG[39m (53096): [36mIncoming request[39m
+    method: "GET"
+    url: "/api/sales/orders"
+[2025-10-20 00:00:32.536 -0500] [34mDEBUG[39m (53096): [36mIncoming request[39m
+    method: "GET"
+    url: "/api/crm/customers"
+[2025-10-20 00:00:32.542 -0500] [34mDEBUG[39m (53096): [36mIncoming request[39m
+    method: "GET"
+    url: "/api/inventory/products"
+[2025-10-20 00:00:36.012 -0500] [34mDEBUG[39m (53096): [36mIncoming request[39m
+    method: "GET"
+    url: "/api/inventory/products"
+[2025-10-20 00:00:36.020 -0500] [34mDEBUG[39m (53096): [36mIncoming request[39m
+    method: "GET"
+    url: "/api/inventory/warehouses"
+[2025-10-20 00:00:36.024 -0500] [34mDEBUG[39m (53096): [36mIncoming request[39m
+    method: "GET"
+    url: "/api/procurement/suppliers"
+[2025-10-20 00:00:36.026 -0500] [34mDEBUG[39m (53096): [36mIncoming request[39m
+    method: "GET"
+    url: "/api/inventory/stock"
+[2025-10-20 00:00:37.497 -0500] [34mDEBUG[39m (53096): [36mIncoming request[39m
+    method: "GET"
+    url: "/api/sales/orders"
+[2025-10-20 00:00:37.499 -0500] [34mDEBUG[39m (53096): [36mIncoming request[39m
+    method: "GET"
+    url: "/api/crm/customers"
+[2025-10-20 00:00:37.502 -0500] [34mDEBUG[39m (53096): [36mIncoming request[39m
+    method: "GET"
+    url: "/api/inventory/products"
+[2025-10-20 00:00:39.843 -0500] [34mDEBUG[39m (53096): [36mIncoming request[39m
+    method: "GET"
+    url: "/api/sales/invoices"
+[2025-10-20 00:00:44.953 -0500] [34mDEBUG[39m (53096): [36mIncoming request[39m
+    method: "POST"
+    url: "/api/finance/payments"
+[2025-10-20 00:00:44.967 -0500] [32mINFO[39m (53096): [36mPayment recorded[39m
+    paymentId: "f38b7659-dbea-46e6-9264-4e79cec164b3"
+[2025-10-20 00:00:44.975 -0500] [34mDEBUG[39m (53096): [36mIncoming request[39m
+    method: "GET"
+    url: "/api/sales/invoices"
+[INFO] 00:05:14 Restarting: c:\Users\hansk\OneDrive\Documentos\ERP\backend\src\modules\pos\pos.service.ts has been modified
+[2025-10-20 00:05:16.440 -0500] [32mINFO[39m (26972): [36mDatabase connection established[39m
+[2025-10-20 00:05:16.464 -0500] [32mINFO[39m (26972): [36mERP backend running on port 3000[39m
+[INFO] 00:05:30 Restarting: c:\Users\hansk\OneDrive\Documentos\ERP\backend\src\modules\pos\pos.service.ts has been modified
+[2025-10-20 00:05:32.481 -0500] [32mINFO[39m (24284): [36mDatabase connection established[39m
+[2025-10-20 00:05:32.489 -0500] [32mINFO[39m (24284): [36mERP backend running on port 3000[39m
+[2025-10-20 00:06:37.219 -0500] [34mDEBUG[39m (24284): [36mIncoming request[39m
+    method: "POST"
+    url: "/api/inventory/scans"
+[2025-10-20 00:06:48.138 -0500] [34mDEBUG[39m (24284): [36mIncoming request[39m
+    method: "POST"
+    url: "/api/pos/pre-sales"
+[2025-10-20 00:06:57.780 -0500] [34mDEBUG[39m (24284): [36mIncoming request[39m
+    method: "GET"
+    url: "/api/auth/me"
+[2025-10-20 00:06:57.788 -0500] [34mDEBUG[39m (24284): [36mIncoming request[39m
+    method: "GET"
+    url: "/api/auth/me"
+[2025-10-20 00:06:57.835 -0500] [34mDEBUG[39m (24284): [36mIncoming request[39m
+    method: "GET"
+    url: "/api/pos/terminals"
+[2025-10-20 00:06:57.850 -0500] [34mDEBUG[39m (24284): [36mIncoming request[39m
+    method: "GET"
+    url: "/api/inventory/products"
+[2025-10-20 00:06:57.854 -0500] [34mDEBUG[39m (24284): [36mIncoming request[39m
+    method: "GET"
+    url: "/api/crm/customers"
+[2025-10-20 00:06:57.858 -0500] [34mDEBUG[39m (24284): [36mIncoming request[39m
+    method: "GET"
+    url: "/api/pos/sales?limit=20"
+[2025-10-20 00:06:57.862 -0500] [34mDEBUG[39m (24284): [36mIncoming request[39m
+    method: "GET"
+    url: "/api/pos/sessions?onlyOpen=true"
+[2025-10-20 00:06:57.867 -0500] [34mDEBUG[39m (24284): [36mIncoming request[39m
+    method: "GET"
+    url: "/api/inventory/warehouses"
+[2025-10-20 00:06:57.870 -0500] [34mDEBUG[39m (24284): [36mIncoming request[39m
+    method: "GET"
+    url: "/api/pos/pre-sales?limit=50"
+[2025-10-20 00:06:57.879 -0500] [34mDEBUG[39m (24284): [36mIncoming request[39m
+    method: "GET"
+    url: "/api/pos/terminals"
+[2025-10-20 00:06:57.894 -0500] [34mDEBUG[39m (24284): [36mIncoming request[39m
+    method: "GET"
+    url: "/api/inventory/products"
+[2025-10-20 00:06:57.901 -0500] [34mDEBUG[39m (24284): [36mIncoming request[39m
+    method: "GET"
+    url: "/api/pos/sales?limit=20"
+[2025-10-20 00:06:58.023 -0500] [34mDEBUG[39m (24284): [36mIncoming request[39m
+    method: "GET"
+    url: "/api/inventory/warehouses"
+[2025-10-20 00:06:58.032 -0500] [34mDEBUG[39m (24284): [36mIncoming request[39m
+    method: "GET"
+    url: "/api/pos/pre-sales?limit=50"
+[2025-10-20 00:06:58.043 -0500] [34mDEBUG[39m (24284): [36mIncoming request[39m
+    method: "GET"
+    url: "/api/pos/sessions?onlyOpen=true"
+[2025-10-20 00:06:58.093 -0500] [34mDEBUG[39m (24284): [36mIncoming request[39m
+    method: "GET"
+    url: "/api/crm/customers"
+[2025-10-20 00:07:05.692 -0500] [34mDEBUG[39m (24284): [36mIncoming request[39m
+    method: "POST"
+    url: "/api/pos/sales"
+[2025-10-20 00:07:05.741 -0500] [32mINFO[39m (24284): [36mPOS sale recorded[39m
+    saleId: "ef9809b9-b9f2-42c3-9b22-30f4bf028eb2"
+    receiptNumber: "POS-1-MGYOBIP5"
+[2025-10-20 00:07:05.749 -0500] [32mINFO[39m (24284): [36mInvoice created[39m
+    invoiceId: "75bed912-ae34-453b-9cbc-2a899bc4c0d6"
+    orderId: "2782f9c1-2f81-401d-9003-fb792a083aae"
+[2025-10-20 00:07:05.764 -0500] [32mINFO[39m (24284): [36mPayment recorded[39m
+    paymentId: "ad0c9572-5af8-4c07-8ebd-f6628598e3f3"
+[2025-10-20 00:07:05.778 -0500] [34mDEBUG[39m (24284): [36mIncoming request[39m
+    method: "GET"
+    url: "/api/pos/terminals"
+[2025-10-20 00:07:05.783 -0500] [34mDEBUG[39m (24284): [36mIncoming request[39m
+    method: "GET"
+    url: "/api/pos/sessions?onlyOpen=true"
+[2025-10-20 00:07:05.785 -0500] [34mDEBUG[39m (24284): [36mIncoming request[39m
+    method: "GET"
+    url: "/api/inventory/products"
+[2025-10-20 00:07:05.787 -0500] [34mDEBUG[39m (24284): [36mIncoming request[39m
+    method: "GET"
+    url: "/api/crm/customers"
+[2025-10-20 00:07:05.789 -0500] [34mDEBUG[39m (24284): [36mIncoming request[39m
+    method: "GET"
+    url: "/api/pos/sales?limit=20"
+[2025-10-20 00:07:05.791 -0500] [34mDEBUG[39m (24284): [36mIncoming request[39m
+    method: "GET"
+    url: "/api/inventory/warehouses"
+[2025-10-20 00:07:05.807 -0500] [34mDEBUG[39m (24284): [36mIncoming request[39m
+    method: "GET"
+    url: "/api/pos/pre-sales?limit=50"
+[2025-10-20 00:07:15.771 -0500] [34mDEBUG[39m (24284): [36mIncoming request[39m
+    method: "GET"
+    url: "/api/inventory/products"
+[2025-10-20 00:07:15.774 -0500] [34mDEBUG[39m (24284): [36mIncoming request[39m
+    method: "GET"
+    url: "/api/inventory/warehouses"
+[2025-10-20 00:07:15.777 -0500] [34mDEBUG[39m (24284): [36mIncoming request[39m
+    method: "GET"
+    url: "/api/procurement/suppliers"
+[2025-10-20 00:07:15.780 -0500] [34mDEBUG[39m (24284): [36mIncoming request[39m
+    method: "GET"
+    url: "/api/inventory/stock"
+[2025-10-20 00:07:18.937 -0500] [34mDEBUG[39m (24284): [36mIncoming request[39m
+    method: "GET"
+    url: "/api/inventory/products"
+[2025-10-20 00:07:18.949 -0500] [34mDEBUG[39m (24284): [36mIncoming request[39m
+    method: "GET"
+    url: "/api/sales/orders"
+[2025-10-20 00:07:18.952 -0500] [34mDEBUG[39m (24284): [36mIncoming request[39m
+    method: "GET"
+    url: "/api/crm/customers"
+[2025-10-20 00:07:25.868 -0500] [34mDEBUG[39m (24284): [36mIncoming request[39m
+    method: "GET"
+    url: "/api/procurement/orders"
+[2025-10-20 00:07:25.870 -0500] [34mDEBUG[39m (24284): [36mIncoming request[39m
+    method: "GET"
+    url: "/api/inventory/products"
+[2025-10-20 00:07:25.872 -0500] [34mDEBUG[39m (24284): [36mIncoming request[39m
+    method: "GET"
+    url: "/api/procurement/suppliers"
+[2025-10-20 00:07:25.874 -0500] [34mDEBUG[39m (24284): [36mIncoming request[39m
+    method: "GET"
+    url: "/api/inventory/warehouses"
+[2025-10-20 00:07:26.465 -0500] [34mDEBUG[39m (24284): [36mIncoming request[39m
+    method: "GET"
+    url: "/api/sales/invoices"
+[2025-10-20 00:08:04.830 -0500] [34mDEBUG[39m (24284): [36mIncoming request[39m
+    method: "POST"
+    url: "/api/pos/sessions/422002dd-b1fd-49f1-8d05-2d982a35818e/close"
+[2025-10-20 00:08:04.844 -0500] [32mINFO[39m (24284): [36mPOS session closed[39m
+    sessionId: "422002dd-b1fd-49f1-8d05-2d982a35818e"
+[2025-10-20 00:08:04.882 -0500] [34mDEBUG[39m (24284): [36mIncoming request[39m
+    method: "GET"
+    url: "/api/pos/terminals"
+[2025-10-20 00:08:04.884 -0500] [34mDEBUG[39m (24284): [36mIncoming request[39m
+    method: "GET"
+    url: "/api/pos/sessions?onlyOpen=true"
+[2025-10-20 00:08:04.886 -0500] [34mDEBUG[39m (24284): [36mIncoming request[39m
+    method: "GET"
+    url: "/api/inventory/products"
+[2025-10-20 00:08:04.888 -0500] [34mDEBUG[39m (24284): [36mIncoming request[39m
+    method: "GET"
+    url: "/api/crm/customers"
+[2025-10-20 00:08:04.890 -0500] [34mDEBUG[39m (24284): [36mIncoming request[39m
+    method: "GET"
+    url: "/api/pos/sales?limit=20"
+[2025-10-20 00:08:04.892 -0500] [34mDEBUG[39m (24284): [36mIncoming request[39m
+    method: "GET"
+    url: "/api/inventory/warehouses"
+[2025-10-20 00:08:04.898 -0500] [34mDEBUG[39m (24284): [36mIncoming request[39m
+    method: "GET"
+    url: "/api/pos/pre-sales?limit=50"
+[2025-10-20 00:08:07.252 -0500] [34mDEBUG[39m (24284): [36mIncoming request[39m
+    method: "GET"
+    url: "/api/pos/terminals"
+[2025-10-20 00:08:07.254 -0500] [34mDEBUG[39m (24284): [36mIncoming request[39m
+    method: "GET"
+    url: "/api/pos/sessions?onlyOpen=true"
+[2025-10-20 00:08:07.256 -0500] [34mDEBUG[39m (24284): [36mIncoming request[39m
+    method: "GET"
+    url: "/api/inventory/products"
+[2025-10-20 00:08:07.258 -0500] [34mDEBUG[39m (24284): [36mIncoming request[39m
+    method: "GET"
+    url: "/api/crm/customers"
+[2025-10-20 00:08:07.260 -0500] [34mDEBUG[39m (24284): [36mIncoming request[39m
+    method: "GET"
+    url: "/api/pos/sales?limit=20"
+[2025-10-20 00:08:07.262 -0500] [34mDEBUG[39m (24284): [36mIncoming request[39m
+    method: "GET"
+    url: "/api/inventory/warehouses"
+[2025-10-20 00:08:07.266 -0500] [34mDEBUG[39m (24284): [36mIncoming request[39m
+    method: "GET"
+    url: "/api/pos/pre-sales?limit=50"
+[2025-10-20 00:08:07.873 -0500] [34mDEBUG[39m (24284): [36mIncoming request[39m
+    method: "GET"
+    url: "/api/pos/terminals"
+[2025-10-20 00:08:07.875 -0500] [34mDEBUG[39m (24284): [36mIncoming request[39m
+    method: "GET"
+    url: "/api/pos/sessions?onlyOpen=true"
+[2025-10-20 00:08:07.877 -0500] [34mDEBUG[39m (24284): [36mIncoming request[39m
+    method: "GET"
+    url: "/api/inventory/products"
+[2025-10-20 00:08:07.879 -0500] [34mDEBUG[39m (24284): [36mIncoming request[39m
+    method: "GET"
+    url: "/api/crm/customers"
+[2025-10-20 00:08:07.881 -0500] [34mDEBUG[39m (24284): [36mIncoming request[39m
+    method: "GET"
+    url: "/api/pos/sales?limit=20"
+[2025-10-20 00:08:07.882 -0500] [34mDEBUG[39m (24284): [36mIncoming request[39m
+    method: "GET"
+    url: "/api/inventory/warehouses"
+[2025-10-20 00:08:07.887 -0500] [34mDEBUG[39m (24284): [36mIncoming request[39m
+    method: "GET"
+    url: "/api/pos/pre-sales?limit=50"
+[2025-10-20 00:08:10.079 -0500] [34mDEBUG[39m (24284): [36mIncoming request[39m
+    method: "GET"
+    url: "/api/pos/terminals"
+[2025-10-20 00:08:10.081 -0500] [34mDEBUG[39m (24284): [36mIncoming request[39m
+    method: "GET"
+    url: "/api/pos/sessions?onlyOpen=true"
+[2025-10-20 00:08:10.083 -0500] [34mDEBUG[39m (24284): [36mIncoming request[39m
+    method: "GET"
+    url: "/api/inventory/products"
+[2025-10-20 00:08:10.084 -0500] [34mDEBUG[39m (24284): [36mIncoming request[39m
+    method: "GET"
+    url: "/api/crm/customers"
+[2025-10-20 00:08:10.086 -0500] [34mDEBUG[39m (24284): [36mIncoming request[39m
+    method: "GET"
+    url: "/api/pos/sales?limit=20"
+[2025-10-20 00:08:10.088 -0500] [34mDEBUG[39m (24284): [36mIncoming request[39m
+    method: "GET"
+    url: "/api/inventory/warehouses"
+[2025-10-20 00:08:10.094 -0500] [34mDEBUG[39m (24284): [36mIncoming request[39m
+    method: "GET"
+    url: "/api/pos/pre-sales?limit=50"
+[2025-10-20 00:18:15.030 -0500] [34mDEBUG[39m (24284): [36mIncoming request[39m
+    method: "GET"
+    url: "/api/auth/me"
+[2025-10-20 00:18:15.381 -0500] [34mDEBUG[39m (24284): [36mIncoming request[39m
+    method: "GET"
+    url: "/api/auth/me"
+[2025-10-20 00:18:15.435 -0500] [34mDEBUG[39m (24284): [36mIncoming request[39m
+    method: "GET"
+    url: "/api/sales/invoices"
+[2025-10-20 00:21:02.043 -0500] [34mDEBUG[39m (24284): [36mIncoming request[39m
+    method: "POST"
+    url: "/api/auth/login"
+[2025-10-20 00:21:02.178 -0500] [31mERROR[39m (24284): [36mRequest failed[39m
+    err: {
+      "type": "Error",
+      "message": "Invalid credentials",
+      "stack":
+          Error: Invalid credentials
+              at login (c:\Users\hansk\OneDrive\Documentos\ERP\backend\src\modules\auth\auth.service.ts:59:19)
+              at c:\Users\hansk\OneDrive\Documentos\ERP\backend\src\modules\auth\auth.routes.ts:38:20
+      "status": 401
+    }
+[2025-10-20 00:21:09.479 -0500] [34mDEBUG[39m (24284): [36mIncoming request[39m
+    method: "POST"
+    url: "/api/auth/login"
+[2025-10-20 00:21:09.681 -0500] [34mDEBUG[39m (24284): [36mIncoming request[39m
+    method: "GET"
+    url: "/api/auth/me"
+[2025-10-20 00:21:09.684 -0500] [34mDEBUG[39m (24284): [36mIncoming request[39m
+    method: "GET"
+    url: "/api/sales/invoices"
+[2025-10-20 00:27:40.760 -0500] [34mDEBUG[39m (24284): [36mIncoming request[39m
+    method: "GET"
+    url: "/api/crm/customers"
+[2025-10-20 00:27:40.791 -0500] [34mDEBUG[39m (24284): [36mIncoming request[39m
+    method: "GET"
+    url: "/api/crm/interactions"
+[2025-10-20 09:09:29.885 -0500] [34mDEBUG[39m (24284): [36mIncoming request[39m
+    method: "POST"
+    url: "/api/auth/login"
+[2025-10-20 09:09:30.407 -0500] [31mERROR[39m (24284): [36mRequest failed[39m
+    err: {
+      "type": "Error",
+      "message": "Invalid credentials",
+      "stack":
+          Error: Invalid credentials
+              at login (c:\Users\hansk\OneDrive\Documentos\ERP\backend\src\modules\auth\auth.service.ts:59:19)
+              at c:\Users\hansk\OneDrive\Documentos\ERP\backend\src\modules\auth\auth.routes.ts:38:20
+      "status": 401
+    }
+[2025-10-20 09:09:41.976 -0500] [34mDEBUG[39m (24284): [36mIncoming request[39m
+    method: "POST"
+    url: "/api/auth/login"
+[2025-10-20 09:09:42.433 -0500] [34mDEBUG[39m (24284): [36mIncoming request[39m
+    method: "GET"
+    url: "/api/auth/me"
+[2025-10-20 09:09:42.444 -0500] [34mDEBUG[39m (24284): [36mIncoming request[39m
+    method: "GET"
+    url: "/api/crm/customers"
+[2025-10-20 09:09:42.456 -0500] [34mDEBUG[39m (24284): [36mIncoming request[39m
+    method: "GET"
+    url: "/api/crm/interactions"
+[2025-10-20 09:11:36.780 -0500] [34mDEBUG[39m (24284): [36mIncoming request[39m
+    method: "GET"
+    url: "/api/reporting/dashboard"
+[2025-10-20 09:11:38.853 -0500] [34mDEBUG[39m (24284): [36mIncoming request[39m
+    method: "GET"
+    url: "/api/inventory/products"
+[2025-10-20 09:11:38.860 -0500] [34mDEBUG[39m (24284): [36mIncoming request[39m
+    method: "GET"
+    url: "/api/inventory/warehouses"
+[2025-10-20 09:11:38.867 -0500] [34mDEBUG[39m (24284): [36mIncoming request[39m
+    method: "GET"
+    url: "/api/procurement/suppliers"
+[2025-10-20 09:11:38.873 -0500] [34mDEBUG[39m (24284): [36mIncoming request[39m
+    method: "GET"
+    url: "/api/inventory/stock"
+[2025-10-20 09:11:40.045 -0500] [34mDEBUG[39m (24284): [36mIncoming request[39m
+    method: "GET"
+    url: "/api/inventory/products"
+[2025-10-20 09:11:40.052 -0500] [34mDEBUG[39m (24284): [36mIncoming request[39m
+    method: "GET"
+    url: "/api/sales/orders"
+[2025-10-20 09:11:40.058 -0500] [34mDEBUG[39m (24284): [36mIncoming request[39m
+    method: "GET"
+    url: "/api/crm/customers"
+[2025-10-20 09:11:40.976 -0500] [34mDEBUG[39m (24284): [36mIncoming request[39m
+    method: "GET"
+    url: "/api/inventory/warehouses"
+[2025-10-20 09:11:40.980 -0500] [34mDEBUG[39m (24284): [36mIncoming request[39m
+    method: "GET"
+    url: "/api/procurement/suppliers"
+[2025-10-20 09:11:40.983 -0500] [34mDEBUG[39m (24284): [36mIncoming request[39m
+    method: "GET"
+    url: "/api/inventory/products"
+[2025-10-20 09:11:40.987 -0500] [34mDEBUG[39m (24284): [36mIncoming request[39m
+    method: "GET"
+    url: "/api/procurement/orders"
+[2025-10-20 09:11:41.836 -0500] [34mDEBUG[39m (24284): [36mIncoming request[39m
+    method: "GET"
+    url: "/api/sales/invoices"
+[2025-10-20 09:11:42.716 -0500] [34mDEBUG[39m (24284): [36mIncoming request[39m
+    method: "GET"
+    url: "/api/finance/ledger"
+[2025-10-20 09:11:42.725 -0500] [34mDEBUG[39m (24284): [36mIncoming request[39m
+    method: "GET"
+    url: "/api/finance/summary"
+[2025-10-20 09:11:43.677 -0500] [34mDEBUG[39m (24284): [36mIncoming request[39m
+    method: "GET"
+    url: "/api/crm/customers"
+[2025-10-20 09:11:43.682 -0500] [34mDEBUG[39m (24284): [36mIncoming request[39m
+    method: "GET"
+    url: "/api/crm/interactions"
+[2025-10-20 09:14:57.453 -0500] [34mDEBUG[39m (24284): [36mIncoming request[39m
+    method: "GET"
+    url: "/api/inventory/products"
+[2025-10-20 09:14:57.467 -0500] [34mDEBUG[39m (24284): [36mIncoming request[39m
+    method: "GET"
+    url: "/api/inventory/warehouses"
+[2025-10-20 09:14:57.470 -0500] [34mDEBUG[39m (24284): [36mIncoming request[39m
+    method: "GET"
+    url: "/api/procurement/suppliers"
+[2025-10-20 09:14:57.477 -0500] [34mDEBUG[39m (24284): [36mIncoming request[39m
+    method: "GET"
+    url: "/api/inventory/stock"
+[2025-10-20 09:14:59.141 -0500] [34mDEBUG[39m (24284): [36mIncoming request[39m
+    method: "GET"
+    url: "/api/inventory/products"
+[2025-10-20 09:14:59.147 -0500] [34mDEBUG[39m (24284): [36mIncoming request[39m
+    method: "GET"
+    url: "/api/sales/orders"
+[2025-10-20 09:14:59.153 -0500] [34mDEBUG[39m (24284): [36mIncoming request[39m
+    method: "GET"
+    url: "/api/crm/customers"
+[2025-10-20 09:15:00.119 -0500] [34mDEBUG[39m (24284): [36mIncoming request[39m
+    method: "GET"
+    url: "/api/inventory/warehouses"
+[2025-10-20 09:15:00.128 -0500] [34mDEBUG[39m (24284): [36mIncoming request[39m
+    method: "GET"
+    url: "/api/procurement/suppliers"
+[2025-10-20 09:15:00.148 -0500] [34mDEBUG[39m (24284): [36mIncoming request[39m
+    method: "GET"
+    url: "/api/inventory/products"
+[2025-10-20 09:15:00.193 -0500] [34mDEBUG[39m (24284): [36mIncoming request[39m
+    method: "GET"
+    url: "/api/procurement/orders"
+[2025-10-20 09:19:00.671 -0500] [34mDEBUG[39m (24284): [36mIncoming request[39m
+    method: "GET"
+    url: "/api/auth/me"
+[2025-10-20 09:19:01.001 -0500] [34mDEBUG[39m (24284): [36mIncoming request[39m
+    method: "GET"
+    url: "/api/auth/me"
+[2025-10-20 09:19:01.075 -0500] [34mDEBUG[39m (24284): [36mIncoming request[39m
+    method: "GET"
+    url: "/api/procurement/orders"
+[2025-10-20 09:19:01.083 -0500] [34mDEBUG[39m (24284): [36mIncoming request[39m
+    method: "GET"
+    url: "/api/inventory/warehouses"
+[2025-10-20 09:19:01.087 -0500] [34mDEBUG[39m (24284): [36mIncoming request[39m
+    method: "GET"
+    url: "/api/procurement/suppliers"
+[2025-10-20 09:19:01.091 -0500] [34mDEBUG[39m (24284): [36mIncoming request[39m
+    method: "GET"
+    url: "/api/inventory/products"
+[2025-10-20 09:20:13.454 -0500] [34mDEBUG[39m (24284): [36mIncoming request[39m
+    method: "GET"
+    url: "/api/auth/me"
+[2025-10-20 09:20:13.472 -0500] [34mDEBUG[39m (24284): [36mIncoming request[39m
+    method: "GET"
+    url: "/api/auth/me"
+[2025-10-20 09:20:13.573 -0500] [34mDEBUG[39m (24284): [36mIncoming request[39m
+    method: "GET"
+    url: "/api/inventory/warehouses"
+[2025-10-20 09:20:13.592 -0500] [34mDEBUG[39m (24284): [36mIncoming request[39m
+    method: "GET"
+    url: "/api/procurement/orders"
+[2025-10-20 09:20:13.607 -0500] [34mDEBUG[39m (24284): [36mIncoming request[39m
+    method: "GET"
+    url: "/api/procurement/suppliers"
+[2025-10-20 09:20:13.611 -0500] [34mDEBUG[39m (24284): [36mIncoming request[39m
+    method: "GET"
+    url: "/api/inventory/products"
+[2025-10-20 09:37:32.926 -0500] [34mDEBUG[39m (24284): [36mIncoming request[39m
+    method: "GET"
+    url: "/api/auth/me"
+[2025-10-20 09:37:33.245 -0500] [34mDEBUG[39m (24284): [36mIncoming request[39m
+    method: "GET"
+    url: "/api/auth/me"
+[2025-10-20 09:37:33.318 -0500] [34mDEBUG[39m (24284): [36mIncoming request[39m
+    method: "GET"
+    url: "/api/procurement/orders"
+[2025-10-20 09:37:33.324 -0500] [34mDEBUG[39m (24284): [36mIncoming request[39m
+    method: "GET"
+    url: "/api/inventory/products"
+[2025-10-20 09:37:33.327 -0500] [34mDEBUG[39m (24284): [36mIncoming request[39m
+    method: "GET"
+    url: "/api/procurement/suppliers"
+[2025-10-20 09:37:33.341 -0500] [34mDEBUG[39m (24284): [36mIncoming request[39m
+    method: "GET"
+    url: "/api/inventory/warehouses"
+[2025-10-20 09:38:21.026 -0500] [34mDEBUG[39m (24284): [36mIncoming request[39m
+    method: "GET"
+    url: "/api/sales/invoices"
+[2025-10-20 09:38:23.111 -0500] [34mDEBUG[39m (24284): [36mIncoming request[39m
+    method: "GET"
+    url: "/api/sales/orders"
+[2025-10-20 09:38:23.115 -0500] [34mDEBUG[39m (24284): [36mIncoming request[39m
+    method: "GET"
+    url: "/api/crm/customers"
+[2025-10-20 09:38:23.120 -0500] [34mDEBUG[39m (24284): [36mIncoming request[39m
+    method: "GET"
+    url: "/api/inventory/products"
+[2025-10-20 09:38:30.124 -0500] [34mDEBUG[39m (24284): [36mIncoming request[39m
+    method: "GET"
+    url: "/api/inventory/products"
+[2025-10-20 09:38:30.129 -0500] [34mDEBUG[39m (24284): [36mIncoming request[39m
+    method: "GET"
+    url: "/api/inventory/warehouses"
+[2025-10-20 09:38:30.132 -0500] [34mDEBUG[39m (24284): [36mIncoming request[39m
+    method: "GET"
+    url: "/api/procurement/suppliers"
+[2025-10-20 09:38:30.135 -0500] [34mDEBUG[39m (24284): [36mIncoming request[39m
+    method: "GET"
+    url: "/api/inventory/stock"
+[2025-10-20 09:38:41.192 -0500] [34mDEBUG[39m (24284): [36mIncoming request[39m
+    method: "GET"
+    url: "/api/reporting/dashboard"
+[2025-10-20 10:04:46.475 -0500] [34mDEBUG[39m (24284): [36mIncoming request[39m
+    method: "GET"
+    url: "/api/crm/customers"
+[2025-10-20 10:04:46.537 -0500] [34mDEBUG[39m (24284): [36mIncoming request[39m
+    method: "GET"
+    url: "/api/inventory/warehouses"
+[INFO] 11:11:45 Restarting: c:\Users\hansk\OneDrive\Documentos\ERP\backend\src\server.ts has been modified
+[2025-10-21 11:11:52.591 -0500] [32mINFO[39m (22308): [36mDatabase connection established[39m
+[2025-10-21 11:11:52.622 -0500] [31mERROR[39m (22308): [36mFailed to start server[39m
+    error: {}
+[INFO] 11:12:11 Restarting: c:\Users\hansk\OneDrive\Documentos\ERP\backend\src\middleware\auth.ts has been modified
+[2025-10-21 11:12:15.135 -0500] [32mINFO[39m (61416): [36mDatabase connection established[39m
+[2025-10-21 11:12:15.150 -0500] [31mERROR[39m (61416): [36mFailed to start server[39m
+    error: {}
+[INFO] 11:12:48 Restarting: c:\Users\hansk\OneDrive\Documentos\ERP\backend\src\modules\auth\auth.service.ts has been modified
+[2025-10-21 11:12:53.384 -0500] [32mINFO[39m (61644): [36mDatabase connection established[39m
+[2025-10-21 11:12:53.414 -0500] [31mERROR[39m (61644): [36mFailed to start server[39m
+    error: {}
+[INFO] 11:13:03 Restarting: c:\Users\hansk\OneDrive\Documentos\ERP\backend\src\modules\auth\auth.schema.ts has been modified
+[2025-10-21 11:13:07.462 -0500] [32mINFO[39m (18808): [36mDatabase connection established[39m
+[2025-10-21 11:13:07.478 -0500] [31mERROR[39m (18808): [36mFailed to start server[39m
+    error: {}
+[INFO] 11:13:40 Restarting: c:\Users\hansk\OneDrive\Documentos\ERP\backend\src\modules\auth\auth.service.ts has been modified
+[2025-10-21 11:13:43.748 -0500] [32mINFO[39m (13400): [36mDatabase connection established[39m
+[2025-10-21 11:13:43.764 -0500] [31mERROR[39m (13400): [36mFailed to start server[39m
+    error: {}
+[INFO] 11:13:58 Restarting: c:\Users\hansk\OneDrive\Documentos\ERP\backend\src\modules\auth\auth.service.ts has been modified
+[2025-10-21 11:14:01.754 -0500] [32mINFO[39m (24868): [36mDatabase connection established[39m
+[2025-10-21 11:14:01.763 -0500] [31mERROR[39m (24868): [36mFailed to start server[39m
+    error: {}
+[INFO] 11:14:11 Restarting: c:\Users\hansk\OneDrive\Documentos\ERP\backend\src\modules\auth\auth.service.ts has been modified
+[2025-10-21 11:14:15.737 -0500] [32mINFO[39m (28192): [36mDatabase connection established[39m
+[2025-10-21 11:14:15.763 -0500] [31mERROR[39m (28192): [36mFailed to start server[39m
+    error: {}
+[INFO] 11:14:35 Restarting: c:\Users\hansk\OneDrive\Documentos\ERP\backend\src\modules\auth\auth.routes.ts has been modified
+[2025-10-21 11:14:38.510 -0500] [32mINFO[39m (60888): [36mDatabase connection established[39m
+[2025-10-21 11:14:38.517 -0500] [31mERROR[39m (60888): [36mFailed to start server[39m
+    error: {}
+[INFO] 11:15:23 Restarting: c:\Users\hansk\OneDrive\Documentos\ERP\backend\src\modules\pos\pos.routes.ts has been modified
+[INFO] 11:15:28 Restarting: c:\Users\hansk\OneDrive\Documentos\ERP\backend\src\modules\pos\pos.routes.ts has been modified
+[2025-10-21 11:15:27.569 -0500] [32mINFO[39m (30084): [36mDatabase connection established[39m
+[2025-10-21 11:15:27.585 -0500] [31mERROR[39m (30084): [36mFailed to start server[39m
+    error: {}
+[2025-10-21 11:15:32.353 -0500] [32mINFO[39m (30400): [36mDatabase connection established[39m
+[2025-10-21 11:15:32.364 -0500] [31mERROR[39m (30400): [36mFailed to start server[39m
+    error: {}
+[INFO] 11:15:39 Restarting: c:\Users\hansk\OneDrive\Documentos\ERP\backend\src\modules\pos\pos.routes.ts has been modified
+[INFO] 11:15:44 Restarting: c:\Users\hansk\OneDrive\Documentos\ERP\backend\src\modules\pos\pos.routes.ts has been modified
+[2025-10-21 11:15:47.818 -0500] [32mINFO[39m (36264): [36mDatabase connection established[39m
+[2025-10-21 11:15:47.828 -0500] [31mERROR[39m (36264): [36mFailed to start server[39m
+    error: {}
+[INFO] 11:15:52 Restarting: c:\Users\hansk\OneDrive\Documentos\ERP\backend\src\modules\pos\pos.routes.ts has been modified
+[2025-10-21 11:15:55.578 -0500] [32mINFO[39m (2620): [36mDatabase connection established[39m
+[2025-10-21 11:15:55.591 -0500] [31mERROR[39m (2620): [36mFailed to start server[39m
+    error: {}
+[INFO] 11:15:57 Restarting: c:\Users\hansk\OneDrive\Documentos\ERP\backend\src\modules\pos\pos.routes.ts has been modified
+[2025-10-21 11:16:00.915 -0500] [32mINFO[39m (44332): [36mDatabase connection established[39m
+[2025-10-21 11:16:00.922 -0500] [31mERROR[39m (44332): [36mFailed to start server[39m
+    error: {}
+[INFO] 11:16:04 Restarting: c:\Users\hansk\OneDrive\Documentos\ERP\backend\src\modules\pos\pos.routes.ts has been modified
+[2025-10-21 11:16:07.617 -0500] [32mINFO[39m (23640): [36mDatabase connection established[39m
+[2025-10-21 11:16:07.631 -0500] [31mERROR[39m (23640): [36mFailed to start server[39m
+    error: {}
+[INFO] 11:16:08 Restarting: c:\Users\hansk\OneDrive\Documentos\ERP\backend\src\modules\pos\pos.routes.ts has been modified
+[2025-10-21 11:16:12.444 -0500] [32mINFO[39m (42092): [36mDatabase connection established[39m
+[2025-10-21 11:16:12.465 -0500] [31mERROR[39m (42092): [36mFailed to start server[39m
+    error: {}
+[INFO] 11:16:15 Restarting: c:\Users\hansk\OneDrive\Documentos\ERP\backend\src\modules\pos\pos.routes.ts has been modified
+[2025-10-21 11:16:19.317 -0500] [32mINFO[39m (25000): [36mDatabase connection established[39m
+[2025-10-21 11:16:19.327 -0500] [31mERROR[39m (25000): [36mFailed to start server[39m
+    error: {}
+[INFO] 11:16:21 Restarting: c:\Users\hansk\OneDrive\Documentos\ERP\backend\src\modules\pos\pos.routes.ts has been modified
+[2025-10-21 11:16:26.501 -0500] [32mINFO[39m (34752): [36mDatabase connection established[39m
+[2025-10-21 11:16:26.509 -0500] [31mERROR[39m (34752): [36mFailed to start server[39m
+    error: {}
+[INFO] 11:16:28 Restarting: c:\Users\hansk\OneDrive\Documentos\ERP\backend\src\modules\pos\pos.routes.ts has been modified
+[2025-10-21 11:16:31.515 -0500] [32mINFO[39m (33696): [36mDatabase connection established[39m
+[2025-10-21 11:16:31.526 -0500] [31mERROR[39m (33696): [36mFailed to start server[39m
+    error: {}
+[INFO] 11:16:35 Restarting: c:\Users\hansk\OneDrive\Documentos\ERP\backend\src\modules\pos\pos.routes.ts has been modified
+[2025-10-21 11:16:38.850 -0500] [32mINFO[39m (26948): [36mDatabase connection established[39m
+[2025-10-21 11:16:38.864 -0500] [31mERROR[39m (26948): [36mFailed to start server[39m
+    error: {}
+[INFO] 11:16:42 Restarting: c:\Users\hansk\OneDrive\Documentos\ERP\backend\src\modules\pos\pos.routes.ts has been modified
+[2025-10-21 11:16:47.097 -0500] [32mINFO[39m (24788): [36mDatabase connection established[39m
+[2025-10-21 11:16:47.115 -0500] [31mERROR[39m (24788): [36mFailed to start server[39m
+    error: {}
+[INFO] 11:16:53 Restarting: c:\Users\hansk\OneDrive\Documentos\ERP\backend\src\modules\pos\pos.routes.ts has been modified
+[2025-10-21 11:16:57.480 -0500] [32mINFO[39m (41524): [36mDatabase connection established[39m
+[2025-10-21 11:16:57.488 -0500] [31mERROR[39m (41524): [36mFailed to start server[39m
+    error: {}
+[INFO] 11:16:59 Restarting: c:\Users\hansk\OneDrive\Documentos\ERP\backend\src\modules\pos\pos.routes.ts has been modified
+[2025-10-21 11:17:03.109 -0500] [32mINFO[39m (21376): [36mDatabase connection established[39m
+[2025-10-21 11:17:03.119 -0500] [31mERROR[39m (21376): [36mFailed to start server[39m
+    error: {}
+[INFO] 11:17:09 Restarting: c:\Users\hansk\OneDrive\Documentos\ERP\backend\src\modules\pos\pos.routes.ts has been modified
+[2025-10-21 11:17:12.900 -0500] [32mINFO[39m (22160): [36mDatabase connection established[39m
+[2025-10-21 11:17:12.922 -0500] [31mERROR[39m (22160): [36mFailed to start server[39m
+    error: {}
+[INFO] 12:10:11 Restarting: c:\Users\hansk\OneDrive\Documentos\ERP\backend\src\shared\permissions.ts has been modified
+[2025-10-21 12:10:13.694 -0500] [31mERROR[39m (56152): [36mFailed to connect to database[39m
+    error: {
+      "clientVersion": "5.22.0",
+      "isRetryable": false,
+      "name": "InvalidDatasourceError",
+      "code": "P6001"
+    }
+[2025-10-21 12:10:13.695 -0500] [31mERROR[39m (56152): [36mFailed to start server[39m
+    error: {
+      "clientVersion": "5.22.0",
+      "isRetryable": false,
+      "name": "InvalidDatasourceError",
+      "code": "P6001"
+    }
+[INFO] 12:33:34 Restarting: c:\Users\hansk\OneDrive\Documentos\ERP\backend\src\modules\pos\pos.schema.ts has been modified
+Compilation error in c:\Users\hansk\OneDrive\Documentos\ERP\backend\src\modules\pos\pos.schema.ts
+[ERROR] 12:33:36 ⨯ Unable to compile TypeScript:
+src/modules/pos/pos.schema.ts(22,154): error TS1127: Invalid character.
+src/modules/pos/pos.schema.ts(22,158): error TS1005: ',' expected.
+
+[INFO] 12:36:40 Restarting: c:\Users\hansk\OneDrive\Documentos\ERP\backend\src\modules\pos\pos.schema.ts has been modified
+Compilation error in c:\Users\hansk\OneDrive\Documentos\ERP\backend\src\modules\pos\pos.schema.ts
+Error: EBUSY: resource busy or locked, open 'c:\Users\hansk\OneDrive\Documentos\ERP\backend\src\modules\pos\pos.schema.ts'
+    at Object.<anonymous> (c:\Users\hansk\OneDrive\Documentos\ERP\backend\src\modules\pos\pos.schema.ts:1:7)
+    at Module._compile (node:internal/modules/cjs/loader:1469:14)
+    at Module._compile (c:\Users\hansk\OneDrive\Documentos\ERP\backend\node_modules\source-map-support\source-map-support.js:568:25)
+    at Module.m._compile (C:\Users\hansk\AppData\Local\Temp\ts-node-dev-hook-5150565766715127.js:69:33)
+    at Module._extensions..js (node:internal/modules/cjs/loader:1548:10)
+    at require.extensions..jsx.require.extensions..js (C:\Users\hansk\AppData\Local\Temp\ts-node-dev-hook-5150565766715127.js:114:20)
+    at require.extensions.<computed> (C:\Users\hansk\AppData\Local\Temp\ts-node-dev-hook-5150565766715127.js:71:20)
+    at Object.nodeDevHook [as .ts] (c:\Users\hansk\OneDrive\Documentos\ERP\backend\node_modules\ts-node-dev\lib\hook.js:63:13)
+    at Module.load (node:internal/modules/cjs/loader:1288:32)
+    at Function.Module._load (node:internal/modules/cjs/loader:1104:12)
+[ERROR] 12:36:41 Error: EBUSY: resource busy or locked, open 'c:\Users\hansk\OneDrive\Documentos\ERP\backend\src\modules\pos\pos.schema.ts'
+[INFO] 13:01:28 Restarting: c:\Users\hansk\OneDrive\Documentos\ERP\backend\src\modules\pos\pos.schema.ts has been modified
+[2025-10-21 13:01:30.064 -0500] [32mINFO[39m (59328): [36mDatabase connection established[39m
+Error: listen EADDRINUSE: address already in use :::3000
+    at Server.setupListenHandle [as _listen2] (node:net:1904:16)
+    at listenInCluster (node:net:1961:12)
+    at Server.listen (node:net:2063:7)
+    at Function.listen (c:\Users\hansk\OneDrive\Documentos\ERP\backend\node_modules\express\lib\application.js:635:24)
+    at start (c:\Users\hansk\OneDrive\Documentos\ERP\backend\src\server.ts:12:9)
+[ERROR] 13:01:30 Error: listen EADDRINUSE: address already in use :::3000
+[INFO] 13:11:45 Restarting: c:\Users\hansk\OneDrive\Documentos\ERP\backend\src\modules\pos\pos.service.ts has been modified
+[2025-10-21 13:11:46.779 -0500] [32mINFO[39m (2244): [36mDatabase connection established[39m
+[2025-10-21 13:11:46.854 -0500] [32mINFO[39m (2244): [36mERP backend running on port 3000[39m
+[INFO] 13:13:52 Restarting: c:\Users\hansk\OneDrive\Documentos\ERP\backend\src\modules\pos\pos.service.ts has been modified
+Error: listen EADDRINUSE: address already in use :::3000
+    at Server.setupListenHandle [as _listen2] (node:net:1904:16)
+    at listenInCluster (node:net:1961:12)
+    at Server.listen (node:net:2063:7)
+    at Function.listen (c:\Users\hansk\OneDrive\Documentos\ERP\backend\node_modules\express\lib\application.js:635:24)
+    at start (c:\Users\hansk\OneDrive\Documentos\ERP\backend\src\server.ts:12:9)
+[ERROR] 13:13:54 Error: listen EADDRINUSE: address already in use :::3000
+[INFO] 13:14:01 Restarting: c:\Users\hansk\OneDrive\Documentos\ERP\backend\src\modules\pos\pos.service.ts has been modified
+[2025-10-21 13:14:02.881 -0500] [32mINFO[39m (39152): [36mDatabase connection established[39m
+[2025-10-21 13:14:02.947 -0500] [32mINFO[39m (39152): [36mERP backend running on port 3000[39m
+[INFO] 13:14:13 Restarting: c:\Users\hansk\OneDrive\Documentos\ERP\backend\src\modules\pos\pos.service.ts has been modified
+Error: listen EADDRINUSE: address already in use :::3000
+    at Server.setupListenHandle [as _listen2] (node:net:1904:16)
+    at listenInCluster (node:net:1961:12)
+    at Server.listen (node:net:2063:7)
+    at Function.listen (c:\Users\hansk\OneDrive\Documentos\ERP\backend\node_modules\express\lib\application.js:635:24)
+    at start (c:\Users\hansk\OneDrive\Documentos\ERP\backend\src\server.ts:12:9)
+[ERROR] 13:14:15 Error: listen EADDRINUSE: address already in use :::3000
+[INFO] 13:17:10 Restarting: c:\Users\hansk\OneDrive\Documentos\ERP\backend\src\modules\pos\pos.service.ts has been modified
+Error: listen EADDRINUSE: address already in use :::3000
+    at Server.setupListenHandle [as _listen2] (node:net:1904:16)
+    at listenInCluster (node:net:1961:12)
+    at Server.listen (node:net:2063:7)
+    at Function.listen (c:\Users\hansk\OneDrive\Documentos\ERP\backend\node_modules\express\lib\application.js:635:24)
+    at start (c:\Users\hansk\OneDrive\Documentos\ERP\backend\src\server.ts:12:9)
+[ERROR] 13:17:11 Error: listen EADDRINUSE: address already in use :::3000
+[INFO] 13:18:37 Restarting: c:\Users\hansk\OneDrive\Documentos\ERP\backend\src\modules\pos\pos.service.ts has been modified
+Error: listen EADDRINUSE: address already in use :::3000
+    at Server.setupListenHandle [as _listen2] (node:net:1904:16)
+    at listenInCluster (node:net:1961:12)
+    at Server.listen (node:net:2063:7)
+    at Function.listen (c:\Users\hansk\OneDrive\Documentos\ERP\backend\node_modules\express\lib\application.js:635:24)
+    at start (c:\Users\hansk\OneDrive\Documentos\ERP\backend\src\server.ts:12:9)
+[ERROR] 13:18:39 Error: listen EADDRINUSE: address already in use :::3000
+[INFO] 13:18:51 Restarting: c:\Users\hansk\OneDrive\Documentos\ERP\backend\src\modules\pos\pos.service.ts has been modified
+Error: listen EADDRINUSE: address already in use :::3000
+    at Server.setupListenHandle [as _listen2] (node:net:1904:16)
+    at listenInCluster (node:net:1961:12)
+    at Server.listen (node:net:2063:7)
+    at Function.listen (c:\Users\hansk\OneDrive\Documentos\ERP\backend\node_modules\express\lib\application.js:635:24)
+    at start (c:\Users\hansk\OneDrive\Documentos\ERP\backend\src\server.ts:12:9)
+[ERROR] 13:18:52 Error: listen EADDRINUSE: address already in use :::3000
+[INFO] 13:19:26 Restarting: c:\Users\hansk\OneDrive\Documentos\ERP\backend\src\modules\pos\pos.service.ts has been modified
+Error: listen EADDRINUSE: address already in use :::3000
+    at Server.setupListenHandle [as _listen2] (node:net:1904:16)
+    at listenInCluster (node:net:1961:12)
+    at Server.listen (node:net:2063:7)
+    at Function.listen (c:\Users\hansk\OneDrive\Documentos\ERP\backend\node_modules\express\lib\application.js:635:24)
+    at start (c:\Users\hansk\OneDrive\Documentos\ERP\backend\src\server.ts:12:9)
+[ERROR] 13:19:28 Error: listen EADDRINUSE: address already in use :::3000
+[INFO] 13:19:36 Restarting: c:\Users\hansk\OneDrive\Documentos\ERP\backend\src\modules\pos\pos.service.ts has been modified
+Error: listen EADDRINUSE: address already in use :::3000
+    at Server.setupListenHandle [as _listen2] (node:net:1904:16)
+    at listenInCluster (node:net:1961:12)
+    at Server.listen (node:net:2063:7)
+    at Function.listen (c:\Users\hansk\OneDrive\Documentos\ERP\backend\node_modules\express\lib\application.js:635:24)
+    at start (c:\Users\hansk\OneDrive\Documentos\ERP\backend\src\server.ts:12:9)
+[ERROR] 13:19:38 Error: listen EADDRINUSE: address already in use :::3000
+[INFO] 13:19:50 Restarting: c:\Users\hansk\OneDrive\Documentos\ERP\backend\src\modules\pos\pos.service.ts has been modified
+[2025-10-21 13:19:52.112 -0500] [32mINFO[39m (48380): [36mDatabase connection established[39m
+[2025-10-21 13:19:52.175 -0500] [32mINFO[39m (48380): [36mERP backend running on port 3000[39m
+[INFO] 13:20:18 Restarting: c:\Users\hansk\OneDrive\Documentos\ERP\backend\src\modules\pos\pos.service.ts has been modified
+Error: listen EADDRINUSE: address already in use :::3000
+    at Server.setupListenHandle [as _listen2] (node:net:1904:16)
+    at listenInCluster (node:net:1961:12)
+    at Server.listen (node:net:2063:7)
+    at Function.listen (c:\Users\hansk\OneDrive\Documentos\ERP\backend\node_modules\express\lib\application.js:635:24)
+    at start (c:\Users\hansk\OneDrive\Documentos\ERP\backend\src\server.ts:12:9)
+[ERROR] 13:20:19 Error: listen EADDRINUSE: address already in use :::3000
+[INFO] 13:21:20 Restarting: c:\Users\hansk\OneDrive\Documentos\ERP\backend\src\modules\pos\pos.service.ts has been modified
+Error: listen EADDRINUSE: address already in use :::3000
+    at Server.setupListenHandle [as _listen2] (node:net:1904:16)
+    at listenInCluster (node:net:1961:12)
+    at Server.listen (node:net:2063:7)
+    at Function.listen (c:\Users\hansk\OneDrive\Documentos\ERP\backend\node_modules\express\lib\application.js:635:24)
+    at start (c:\Users\hansk\OneDrive\Documentos\ERP\backend\src\server.ts:12:9)
+[ERROR] 13:21:21 Error: listen EADDRINUSE: address already in use :::3000
+[INFO] 13:39:44 Restarting: c:\Users\hansk\OneDrive\Documentos\ERP\backend\src\modules\auth\auth.service.ts has been modified
+Compilation error in c:\Users\hansk\OneDrive\Documentos\ERP\backend\src\modules\auth\auth.service.ts
+[ERROR] 13:39:45 ⨯ Unable to compile TypeScript:
+src/modules/auth/auth.service.ts(11,31): error TS1127: Invalid character.
+src/modules/auth/auth.service.ts(11,35): error TS1005: ',' expected.
+src/modules/auth/auth.service.ts(11,54): error TS1127: Invalid character.
+
+[INFO] 13:39:57 Restarting: c:\Users\hansk\OneDrive\Documentos\ERP\backend\src\modules\auth\auth.service.ts has been modified
+Compilation error in c:\Users\hansk\OneDrive\Documentos\ERP\backend\src\modules\auth\auth.service.ts
+[ERROR] 13:39:58 ⨯ Unable to compile TypeScript:
+src/modules/auth/auth.service.ts(11,31): error TS1127: Invalid character.
+src/modules/auth/auth.service.ts(11,35): error TS1005: ',' expected.
+src/modules/auth/auth.service.ts(11,54): error TS1127: Invalid character.
+src/modules/auth/auth.service.ts(63,15): error TS1127: Invalid character.
+src/modules/auth/auth.service.ts(63,17): error TS1127: Invalid character.
+src/modules/auth/auth.service.ts(63,18): error TS1434: Unexpected keyword or identifier.
+src/modules/auth/auth.service.ts(63,50): error TS1127: Invalid character.
+src/modules/auth/auth.service.ts(63,52): error TS1127: Invalid character.
+src/modules/auth/auth.service.ts(63,60): error TS1005: ',' expected.
+src/modules/auth/auth.service.ts(63,79): error TS1127: Invalid character.
+src/modules/auth/auth.service.ts(63,81): error TS1127: Invalid character.
+src/modules/auth/auth.service.ts(63,89): error TS1005: ',' expected.
+src/modules/auth/auth.service.ts(63,110): error TS1127: Invalid character.
+src/modules/auth/auth.service.ts(63,112): error TS1127: Invalid character.
+src/modules/auth/auth.service.ts(63,120): error TS1005: ',' expected.
+src/modules/auth/auth.service.ts(63,138): error TS1127: Invalid character.
+src/modules/auth/auth.service.ts(63,140): error TS1127: Invalid character.
+src/modules/auth/auth.service.ts(63,148): error TS1005: ',' expected.
+src/modules/auth/auth.service.ts(63,209): error TS1127: Invalid character.
+src/modules/auth/auth.service.ts(63,211): error TS1127: Invalid character.
+src/modules/auth/auth.service.ts(63,220): error TS1127: Invalid character.
+src/modules/auth/auth.service.ts(63,222): error TS1127: Invalid character.
+src/modules/auth/auth.service.ts(63,224): error TS1127: Invalid character.
+src/modules/auth/auth.service.ts(63,226): error TS1127: Invalid character.
+src/modules/auth/auth.service.ts(63,227): error TS1434: Unexpected keyword or identifier.
+
+[INFO] 13:40:09 Restarting: c:\Users\hansk\OneDrive\Documentos\ERP\backend\src\modules\auth\auth.service.ts has been modified
+Compilation error in c:\Users\hansk\OneDrive\Documentos\ERP\backend\src\modules\auth\auth.service.ts
+[ERROR] 13:40:10 ⨯ Unable to compile TypeScript:
+src/modules/auth/auth.service.ts(11,31): error TS1127: Invalid character.
+src/modules/auth/auth.service.ts(11,35): error TS1005: ',' expected.
+src/modules/auth/auth.service.ts(11,54): error TS1127: Invalid character.
+src/modules/auth/auth.service.ts(63,15): error TS1127: Invalid character.
+src/modules/auth/auth.service.ts(63,17): error TS1127: Invalid character.
+src/modules/auth/auth.service.ts(63,18): error TS1434: Unexpected keyword or identifier.
+src/modules/auth/auth.service.ts(63,50): error TS1127: Invalid character.
+src/modules/auth/auth.service.ts(63,52): error TS1127: Invalid character.
+src/modules/auth/auth.service.ts(63,60): error TS1005: ',' expected.
+src/modules/auth/auth.service.ts(63,79): error TS1127: Invalid character.
+src/modules/auth/auth.service.ts(63,81): error TS1127: Invalid character.
+src/modules/auth/auth.service.ts(63,89): error TS1005: ',' expected.
+src/modules/auth/auth.service.ts(63,110): error TS1127: Invalid character.
+src/modules/auth/auth.service.ts(63,112): error TS1127: Invalid character.
+src/modules/auth/auth.service.ts(63,120): error TS1005: ',' expected.
+src/modules/auth/auth.service.ts(63,138): error TS1127: Invalid character.
+src/modules/auth/auth.service.ts(63,140): error TS1127: Invalid character.
+src/modules/auth/auth.service.ts(63,148): error TS1005: ',' expected.
+src/modules/auth/auth.service.ts(63,209): error TS1127: Invalid character.
+src/modules/auth/auth.service.ts(63,211): error TS1127: Invalid character.
+src/modules/auth/auth.service.ts(63,220): error TS1127: Invalid character.
+src/modules/auth/auth.service.ts(63,222): error TS1127: Invalid character.
+src/modules/auth/auth.service.ts(63,224): error TS1127: Invalid character.
+src/modules/auth/auth.service.ts(63,226): error TS1127: Invalid character.
+src/modules/auth/auth.service.ts(63,227): error TS1434: Unexpected keyword or identifier.
+src/modules/auth/auth.service.ts(70,16): error TS1127: Invalid character.
+src/modules/auth/auth.service.ts(70,18): error TS1127: Invalid character.
+src/modules/auth/auth.service.ts(70,19): error TS1434: Unexpected keyword or identifier.
+src/modules/auth/auth.service.ts(70,51): error TS1127: Invalid character.
+src/modules/auth/auth.service.ts(70,53): error TS1127: Invalid character.
+src/modules/auth/auth.service.ts(70,61): error TS1005: ',' expected.
+src/modules/auth/auth.service.ts(70,77): error TS1127: Invalid character.
+src/modules/auth/auth.service.ts(70,79): error TS1127: Invalid character.
+src/modules/auth/auth.service.ts(70,87): error TS1005: ',' expected.
+src/modules/auth/auth.service.ts(70,105): error TS1127: Invalid character.
+src/modules/auth/auth.service.ts(70,107): error TS1127: Invalid character.
+src/modules/auth/auth.service.ts(70,115): error TS1005: ',' expected.
+src/modules/auth/auth.service.ts(70,136): error TS1127: Invalid character.
+src/modules/auth/auth.service.ts(70,138): error TS1127: Invalid character.
+src/modules/auth/auth.service.ts(70,146): error TS1005: ',' expected.
+src/modules/auth/auth.service.ts(70,164): error TS1127: Invalid character.
+src/modules/auth/auth.service.ts(70,166): error TS1127: Invalid character.
+src/modules/auth/auth.service.ts(70,174): error TS1005: ',' expected.
+src/modules/auth/auth.service.ts(70,238): error TS1127: Invalid character.
+src/modules/auth/auth.service.ts(70,240): error TS1127: Invalid character.
+src/modules/auth/auth.service.ts(70,249): error TS1127: Invalid character.
+src/modules/auth/auth.service.ts(70,251): error TS1127: Invalid character.
+src/modules/auth/auth.service.ts(70,253): error TS1127: Invalid character.
+src/modules/auth/auth.service.ts(70,255): error TS1127: Invalid character.
+src/modules/auth/auth.service.ts(70,256): error TS1434: Unexpected keyword or identifier.
+
+[INFO] 13:41:01 Restarting: c:\Users\hansk\OneDrive\Documentos\ERP\backend\src\modules\auth\auth.service.ts has been modified
+[ERROR] 13:41:02 ⨯ Unable to compile TypeScript:
+src/modules/auth/auth.service.ts(11,31): error TS1127: Invalid character.
+src/modules/auth/auth.service.ts(11,35): error TS1005: ',' expected.
+src/modules/auth/auth.service.ts(11,54): error TS1127: Invalid character.
+src/modules/auth/auth.service.ts(63,15): error TS1127: Invalid character.
+src/modules/auth/auth.service.ts(63,17): error TS1127: Invalid character.
+src/modules/auth/auth.service.ts(63,18): error TS1434: Unexpected keyword or identifier.
+src/modules/auth/auth.service.ts(63,50): error TS1127: Invalid character.
+src/modules/auth/auth.service.ts(63,52): error TS1127: Invalid character.
+src/modules/auth/auth.service.ts(63,60): error TS1005: ',' expected.
+src/modules/auth/auth.service.ts(63,79): error TS1127: Invalid character.
+src/modules/auth/auth.service.ts(63,81): error TS1127: Invalid character.
+src/modules/auth/auth.service.ts(63,89): error TS1005: ',' expected.
+src/modules/auth/auth.service.ts(63,110): error TS1127: Invalid character.
+src/modules/auth/auth.service.ts(63,112): error TS1127: Invalid character.
+src/modules/auth/auth.service.ts(63,120): error TS1005: ',' expected.
+src/modules/auth/auth.service.ts(63,138): error TS1127: Invalid character.
+src/modules/auth/auth.service.ts(63,140): error TS1127: Invalid character.
+src/modules/auth/auth.service.ts(63,148): error TS1005: ',' expected.
+src/modules/auth/auth.service.ts(63,209): error TS1127: Invalid character.
+src/modules/auth/auth.service.ts(63,211): error TS1127: Invalid character.
+src/modules/auth/auth.service.ts(63,220): error TS1127: Invalid character.
+src/modules/auth/auth.service.ts(63,222): error TS1127: Invalid character.
+src/modules/auth/auth.service.ts(63,224): error TS1127: Invalid character.
+src/modules/auth/auth.service.ts(63,226): error TS1127: Invalid character.
+src/modules/auth/auth.service.ts(63,227): error TS1434: Unexpected keyword or identifier.
+src/modules/auth/auth.service.ts(70,16): error TS1127: Invalid character.
+src/modules/auth/auth.service.ts(70,18): error TS1127: Invalid character.
+src/modules/auth/auth.service.ts(70,19): error TS1434: Unexpected keyword or identifier.
+src/modules/auth/auth.service.ts(70,51): error TS1127: Invalid character.
+src/modules/auth/auth.service.ts(70,53): error TS1127: Invalid character.
+src/modules/auth/auth.service.ts(70,61): error TS1005: ',' expected.
+src/modules/auth/auth.service.ts(70,77): error TS1127: Invalid character.
+src/modules/auth/auth.service.ts(70,79): error TS1127: Invalid character.
+src/modules/auth/auth.service.ts(70,87): error TS1005: ',' expected.
+src/modules/auth/auth.service.ts(70,105): error TS1127: Invalid character.
+src/modules/auth/auth.service.ts(70,107): error TS1127: Invalid character.
+src/modules/auth/auth.service.ts(70,115): error TS1005: ',' expected.
+src/modules/auth/auth.service.ts(70,136): error TS1127: Invalid character.
+src/modules/auth/auth.service.ts(70,138): error TS1127: Invalid character.
+src/modules/auth/auth.service.ts(70,146): error TS1005: ',' expected.
+src/modules/auth/auth.service.ts(70,164): error TS1127: Invalid character.
+src/modules/auth/auth.service.ts(70,166): error TS1127: Invalid character.
+src/modules/auth/auth.service.ts(70,174): error TS1005: ',' expected.
+src/modules/auth/auth.service.ts(70,238): error TS1127: Invalid character.
+src/modules/auth/auth.service.ts(70,240): error TS1127: Invalid character.
+src/modules/auth/auth.service.ts(70,249): error TS1127: Invalid character.
+src/modules/auth/auth.service.ts(70,251): error TS1127: Invalid character.
+src/modules/auth/auth.service.ts(70,253): error TS1127: Invalid character.
+src/modules/auth/auth.service.ts(70,255): error TS1127: Invalid character.
+src/modules/auth/auth.service.ts(70,256): error TS1434: Unexpected keyword or identifier.
+
+[INFO] 13:41:26 Restarting: c:\Users\hansk\OneDrive\Documentos\ERP\backend\src\modules\auth\auth.service.ts has been modified
+Compilation error in c:\Users\hansk\OneDrive\Documentos\ERP\backend\src\modules\auth\auth.service.ts
+[ERROR] 13:41:27 ⨯ Unable to compile TypeScript:
+src/modules/auth/auth.service.ts(11,31): error TS1127: Invalid character.
+src/modules/auth/auth.service.ts(11,33): error TS1127: Invalid character.
+src/modules/auth/auth.service.ts(11,37): error TS1005: ',' expected.
+src/modules/auth/auth.service.ts(11,56): error TS1127: Invalid character.
+src/modules/auth/auth.service.ts(11,58): error TS1127: Invalid character.
+src/modules/auth/auth.service.ts(63,15): error TS1127: Invalid character.
+src/modules/auth/auth.service.ts(63,17): error TS1127: Invalid character.
+src/modules/auth/auth.service.ts(63,18): error TS1434: Unexpected keyword or identifier.
+src/modules/auth/auth.service.ts(63,50): error TS1127: Invalid character.
+src/modules/auth/auth.service.ts(63,52): error TS1127: Invalid character.
+src/modules/auth/auth.service.ts(63,60): error TS1005: ',' expected.
+src/modules/auth/auth.service.ts(63,79): error TS1127: Invalid character.
+src/modules/auth/auth.service.ts(63,81): error TS1127: Invalid character.
+src/modules/auth/auth.service.ts(63,89): error TS1005: ',' expected.
+src/modules/auth/auth.service.ts(63,110): error TS1127: Invalid character.
+src/modules/auth/auth.service.ts(63,112): error TS1127: Invalid character.
+src/modules/auth/auth.service.ts(63,120): error TS1005: ',' expected.
+src/modules/auth/auth.service.ts(63,138): error TS1127: Invalid character.
+src/modules/auth/auth.service.ts(63,140): error TS1127: Invalid character.
+src/modules/auth/auth.service.ts(63,148): error TS1005: ',' expected.
+src/modules/auth/auth.service.ts(63,209): error TS1127: Invalid character.
+src/modules/auth/auth.service.ts(63,211): error TS1127: Invalid character.
+src/modules/auth/auth.service.ts(63,220): error TS1127: Invalid character.
+src/modules/auth/auth.service.ts(63,222): error TS1127: Invalid character.
+src/modules/auth/auth.service.ts(63,224): error TS1127: Invalid character.
+src/modules/auth/auth.service.ts(63,226): error TS1127: Invalid character.
+src/modules/auth/auth.service.ts(63,227): error TS1434: Unexpected keyword or identifier.
+src/modules/auth/auth.service.ts(70,16): error TS1127: Invalid character.
+src/modules/auth/auth.service.ts(70,18): error TS1127: Invalid character.
+src/modules/auth/auth.service.ts(70,19): error TS1434: Unexpected keyword or identifier.
+src/modules/auth/auth.service.ts(70,51): error TS1127: Invalid character.
+src/modules/auth/auth.service.ts(70,53): error TS1127: Invalid character.
+src/modules/auth/auth.service.ts(70,61): error TS1005: ',' expected.
+src/modules/auth/auth.service.ts(70,77): error TS1127: Invalid character.
+src/modules/auth/auth.service.ts(70,79): error TS1127: Invalid character.
+src/modules/auth/auth.service.ts(70,87): error TS1005: ',' expected.
+src/modules/auth/auth.service.ts(70,105): error TS1127: Invalid character.
+src/modules/auth/auth.service.ts(70,107): error TS1127: Invalid character.
+src/modules/auth/auth.service.ts(70,115): error TS1005: ',' expected.
+src/modules/auth/auth.service.ts(70,136): error TS1127: Invalid character.
+src/modules/auth/auth.service.ts(70,138): error TS1127: Invalid character.
+src/modules/auth/auth.service.ts(70,146): error TS1005: ',' expected.
+src/modules/auth/auth.service.ts(70,164): error TS1127: Invalid character.
+src/modules/auth/auth.service.ts(70,166): error TS1127: Invalid character.
+src/modules/auth/auth.service.ts(70,174): error TS1005: ',' expected.
+src/modules/auth/auth.service.ts(70,238): error TS1127: Invalid character.
+src/modules/auth/auth.service.ts(70,240): error TS1127: Invalid character.
+src/modules/auth/auth.service.ts(70,249): error TS1127: Invalid character.
+src/modules/auth/auth.service.ts(70,251): error TS1127: Invalid character.
+src/modules/auth/auth.service.ts(70,253): error TS1127: Invalid character.
+src/modules/auth/auth.service.ts(70,255): error TS1127: Invalid character.
+src/modules/auth/auth.service.ts(70,256): error TS1434: Unexpected keyword or identifier.
+
+[INFO] 13:42:13 Restarting: c:\Users\hansk\OneDrive\Documentos\ERP\backend\src\modules\auth\auth.service.ts has been modified
+Compilation error in c:\Users\hansk\OneDrive\Documentos\ERP\backend\src\modules\auth\auth.service.ts
+[ERROR] 13:42:14 ⨯ Unable to compile TypeScript:
+src/modules/auth/auth.service.ts(7,9): error TS1127: Invalid character.
+src/modules/auth/auth.service.ts(7,11): error TS1127: Invalid character.
+src/modules/auth/auth.service.ts(7,15): error TS1005: ',' expected.
+src/modules/auth/auth.service.ts(7,33): error TS1127: Invalid character.
+src/modules/auth/auth.service.ts(7,35): error TS1127: Invalid character.
+src/modules/auth/auth.service.ts(7,39): error TS1005: ',' expected.
+src/modules/auth/auth.service.ts(7,68): error TS1127: Invalid character.
+src/modules/auth/auth.service.ts(7,70): error TS1127: Invalid character.
+src/modules/auth/auth.service.ts(7,74): error TS1005: ',' expected.
+src/modules/auth/auth.service.ts(7,102): error TS1127: Invalid character.
+src/modules/auth/auth.service.ts(7,104): error TS1127: Invalid character.
+src/modules/auth/auth.service.ts(7,108): error TS1005: ',' expected.
+src/modules/auth/auth.service.ts(7,127): error TS1127: Invalid character.
+src/modules/auth/auth.service.ts(7,129): error TS1127: Invalid character.
+src/modules/auth/auth.service.ts(59,15): error TS1127: Invalid character.
+src/modules/auth/auth.service.ts(59,17): error TS1127: Invalid character.
+src/modules/auth/auth.service.ts(59,18): error TS1434: Unexpected keyword or identifier.
+src/modules/auth/auth.service.ts(59,50): error TS1127: Invalid character.
+src/modules/auth/auth.service.ts(59,52): error TS1127: Invalid character.
+src/modules/auth/auth.service.ts(59,60): error TS1005: ',' expected.
+src/modules/auth/auth.service.ts(59,79): error TS1127: Invalid character.
+src/modules/auth/auth.service.ts(59,81): error TS1127: Invalid character.
+src/modules/auth/auth.service.ts(59,89): error TS1005: ',' expected.
+src/modules/auth/auth.service.ts(59,110): error TS1127: Invalid character.
+src/modules/auth/auth.service.ts(59,112): error TS1127: Invalid character.
+src/modules/auth/auth.service.ts(59,120): error TS1005: ',' expected.
+src/modules/auth/auth.service.ts(59,138): error TS1127: Invalid character.
+src/modules/auth/auth.service.ts(59,140): error TS1127: Invalid character.
+src/modules/auth/auth.service.ts(59,148): error TS1005: ',' expected.
+src/modules/auth/auth.service.ts(59,209): error TS1127: Invalid character.
+src/modules/auth/auth.service.ts(59,211): error TS1127: Invalid character.
+src/modules/auth/auth.service.ts(59,220): error TS1127: Invalid character.
+src/modules/auth/auth.service.ts(59,222): error TS1127: Invalid character.
+src/modules/auth/auth.service.ts(59,224): error TS1127: Invalid character.
+src/modules/auth/auth.service.ts(59,226): error TS1127: Invalid character.
+src/modules/auth/auth.service.ts(59,227): error TS1434: Unexpected keyword or identifier.
+src/modules/auth/auth.service.ts(66,16): error TS1127: Invalid character.
+src/modules/auth/auth.service.ts(66,18): error TS1127: Invalid character.
+src/modules/auth/auth.service.ts(66,19): error TS1434: Unexpected keyword or identifier.
+src/modules/auth/auth.service.ts(66,51): error TS1127: Invalid character.
+src/modules/auth/auth.service.ts(66,53): error TS1127: Invalid character.
+src/modules/auth/auth.service.ts(66,61): error TS1005: ',' expected.
+src/modules/auth/auth.service.ts(66,77): error TS1127: Invalid character.
+src/modules/auth/auth.service.ts(66,79): error TS1127: Invalid character.
+src/modules/auth/auth.service.ts(66,87): error TS1005: ',' expected.
+src/modules/auth/auth.service.ts(66,105): error TS1127: Invalid character.
+src/modules/auth/auth.service.ts(66,107): error TS1127: Invalid character.
+src/modules/auth/auth.service.ts(66,115): error TS1005: ',' expected.
+src/modules/auth/auth.service.ts(66,136): error TS1127: Invalid character.
+src/modules/auth/auth.service.ts(66,138): error TS1127: Invalid character.
+src/modules/auth/auth.service.ts(66,146): error TS1005: ',' expected.
+src/modules/auth/auth.service.ts(66,164): error TS1127: Invalid character.
+src/modules/auth/auth.service.ts(66,166): error TS1127: Invalid character.
+src/modules/auth/auth.service.ts(66,174): error TS1005: ',' expected.
+src/modules/auth/auth.service.ts(66,238): error TS1127: Invalid character.
+src/modules/auth/auth.service.ts(66,240): error TS1127: Invalid character.
+src/modules/auth/auth.service.ts(66,249): error TS1127: Invalid character.
+src/modules/auth/auth.service.ts(66,251): error TS1127: Invalid character.
+src/modules/auth/auth.service.ts(66,253): error TS1127: Invalid character.
+src/modules/auth/auth.service.ts(66,255): error TS1127: Invalid character.
+src/modules/auth/auth.service.ts(66,256): error TS1434: Unexpected keyword or identifier.
+
+[INFO] 13:42:56 Restarting: c:\Users\hansk\OneDrive\Documentos\ERP\backend\src\modules\auth\auth.service.ts has been modified
+Compilation error in c:\Users\hansk\OneDrive\Documentos\ERP\backend\src\modules\auth\auth.service.ts
+[ERROR] 13:42:57 ⨯ Unable to compile TypeScript:
+src/modules/auth/auth.service.ts(64,15): error TS1127: Invalid character.
+src/modules/auth/auth.service.ts(64,17): error TS1127: Invalid character.
+src/modules/auth/auth.service.ts(64,18): error TS1434: Unexpected keyword or identifier.
+src/modules/auth/auth.service.ts(64,50): error TS1127: Invalid character.
+src/modules/auth/auth.service.ts(64,52): error TS1127: Invalid character.
+src/modules/auth/auth.service.ts(64,60): error TS1005: ',' expected.
+src/modules/auth/auth.service.ts(64,79): error TS1127: Invalid character.
+src/modules/auth/auth.service.ts(64,81): error TS1127: Invalid character.
+src/modules/auth/auth.service.ts(64,89): error TS1005: ',' expected.
+src/modules/auth/auth.service.ts(64,110): error TS1127: Invalid character.
+src/modules/auth/auth.service.ts(64,112): error TS1127: Invalid character.
+src/modules/auth/auth.service.ts(64,120): error TS1005: ',' expected.
+src/modules/auth/auth.service.ts(64,138): error TS1127: Invalid character.
+src/modules/auth/auth.service.ts(64,140): error TS1127: Invalid character.
+src/modules/auth/auth.service.ts(64,148): error TS1005: ',' expected.
+src/modules/auth/auth.service.ts(64,209): error TS1127: Invalid character.
+src/modules/auth/auth.service.ts(64,211): error TS1127: Invalid character.
+src/modules/auth/auth.service.ts(64,220): error TS1127: Invalid character.
+src/modules/auth/auth.service.ts(64,222): error TS1127: Invalid character.
+src/modules/auth/auth.service.ts(64,224): error TS1127: Invalid character.
+src/modules/auth/auth.service.ts(64,226): error TS1127: Invalid character.
+src/modules/auth/auth.service.ts(64,227): error TS1434: Unexpected keyword or identifier.
+src/modules/auth/auth.service.ts(71,16): error TS1127: Invalid character.
+src/modules/auth/auth.service.ts(71,18): error TS1127: Invalid character.
+src/modules/auth/auth.service.ts(71,19): error TS1434: Unexpected keyword or identifier.
+src/modules/auth/auth.service.ts(71,51): error TS1127: Invalid character.
+src/modules/auth/auth.service.ts(71,53): error TS1127: Invalid character.
+src/modules/auth/auth.service.ts(71,61): error TS1005: ',' expected.
+src/modules/auth/auth.service.ts(71,77): error TS1127: Invalid character.
+src/modules/auth/auth.service.ts(71,79): error TS1127: Invalid character.
+src/modules/auth/auth.service.ts(71,87): error TS1005: ',' expected.
+src/modules/auth/auth.service.ts(71,105): error TS1127: Invalid character.
+src/modules/auth/auth.service.ts(71,107): error TS1127: Invalid character.
+src/modules/auth/auth.service.ts(71,115): error TS1005: ',' expected.
+src/modules/auth/auth.service.ts(71,136): error TS1127: Invalid character.
+src/modules/auth/auth.service.ts(71,138): error TS1127: Invalid character.
+src/modules/auth/auth.service.ts(71,146): error TS1005: ',' expected.
+src/modules/auth/auth.service.ts(71,164): error TS1127: Invalid character.
+src/modules/auth/auth.service.ts(71,166): error TS1127: Invalid character.
+src/modules/auth/auth.service.ts(71,174): error TS1005: ',' expected.
+src/modules/auth/auth.service.ts(71,238): error TS1127: Invalid character.
+src/modules/auth/auth.service.ts(71,240): error TS1127: Invalid character.
+src/modules/auth/auth.service.ts(71,249): error TS1127: Invalid character.
+src/modules/auth/auth.service.ts(71,251): error TS1127: Invalid character.
+src/modules/auth/auth.service.ts(71,253): error TS1127: Invalid character.
+src/modules/auth/auth.service.ts(71,255): error TS1127: Invalid character.
+src/modules/auth/auth.service.ts(71,256): error TS1434: Unexpected keyword or identifier.
+
+[INFO] 13:43:21 Restarting: c:\Users\hansk\OneDrive\Documentos\ERP\backend\src\modules\auth\auth.service.ts has been modified
+Compilation error in c:\Users\hansk\OneDrive\Documentos\ERP\backend\src\modules\auth\auth.service.ts
+[ERROR] 13:43:22 ⨯ Unable to compile TypeScript:
+src/modules/auth/auth.service.ts(65,15): error TS1127: Invalid character.
+src/modules/auth/auth.service.ts(65,17): error TS1127: Invalid character.
+src/modules/auth/auth.service.ts(65,18): error TS1434: Unexpected keyword or identifier.
+src/modules/auth/auth.service.ts(65,50): error TS1127: Invalid character.
+src/modules/auth/auth.service.ts(65,52): error TS1127: Invalid character.
+src/modules/auth/auth.service.ts(65,60): error TS1005: ',' expected.
+src/modules/auth/auth.service.ts(65,79): error TS1127: Invalid character.
+src/modules/auth/auth.service.ts(65,81): error TS1127: Invalid character.
+src/modules/auth/auth.service.ts(65,89): error TS1005: ',' expected.
+src/modules/auth/auth.service.ts(65,110): error TS1127: Invalid character.
+src/modules/auth/auth.service.ts(65,112): error TS1127: Invalid character.
+src/modules/auth/auth.service.ts(65,120): error TS1005: ',' expected.
+src/modules/auth/auth.service.ts(65,138): error TS1127: Invalid character.
+src/modules/auth/auth.service.ts(65,140): error TS1127: Invalid character.
+src/modules/auth/auth.service.ts(65,148): error TS1005: ',' expected.
+src/modules/auth/auth.service.ts(65,209): error TS1127: Invalid character.
+src/modules/auth/auth.service.ts(65,211): error TS1127: Invalid character.
+src/modules/auth/auth.service.ts(65,220): error TS1127: Invalid character.
+src/modules/auth/auth.service.ts(65,222): error TS1127: Invalid character.
+src/modules/auth/auth.service.ts(65,224): error TS1127: Invalid character.
+src/modules/auth/auth.service.ts(65,226): error TS1127: Invalid character.
+src/modules/auth/auth.service.ts(65,227): error TS1434: Unexpected keyword or identifier.
+src/modules/auth/auth.service.ts(72,16): error TS1127: Invalid character.
+src/modules/auth/auth.service.ts(72,18): error TS1127: Invalid character.
+src/modules/auth/auth.service.ts(72,19): error TS1434: Unexpected keyword or identifier.
+src/modules/auth/auth.service.ts(72,51): error TS1127: Invalid character.
+src/modules/auth/auth.service.ts(72,53): error TS1127: Invalid character.
+src/modules/auth/auth.service.ts(72,61): error TS1005: ',' expected.
+src/modules/auth/auth.service.ts(72,77): error TS1127: Invalid character.
+src/modules/auth/auth.service.ts(72,79): error TS1127: Invalid character.
+src/modules/auth/auth.service.ts(72,87): error TS1005: ',' expected.
+src/modules/auth/auth.service.ts(72,105): error TS1127: Invalid character.
+src/modules/auth/auth.service.ts(72,107): error TS1127: Invalid character.
+src/modules/auth/auth.service.ts(72,115): error TS1005: ',' expected.
+src/modules/auth/auth.service.ts(72,136): error TS1127: Invalid character.
+src/modules/auth/auth.service.ts(72,138): error TS1127: Invalid character.
+src/modules/auth/auth.service.ts(72,146): error TS1005: ',' expected.
+src/modules/auth/auth.service.ts(72,164): error TS1127: Invalid character.
+src/modules/auth/auth.service.ts(72,166): error TS1127: Invalid character.
+src/modules/auth/auth.service.ts(72,174): error TS1005: ',' expected.
+src/modules/auth/auth.service.ts(72,238): error TS1127: Invalid character.
+src/modules/auth/auth.service.ts(72,240): error TS1127: Invalid character.
+src/modules/auth/auth.service.ts(72,249): error TS1127: Invalid character.
+src/modules/auth/auth.service.ts(72,251): error TS1127: Invalid character.
+src/modules/auth/auth.service.ts(72,253): error TS1127: Invalid character.
+src/modules/auth/auth.service.ts(72,255): error TS1127: Invalid character.
+src/modules/auth/auth.service.ts(72,256): error TS1434: Unexpected keyword or identifier.
+
+[INFO] 13:44:42 Restarting: c:\Users\hansk\OneDrive\Documentos\ERP\backend\src\modules\auth\auth.service.ts has been modified
+Error: listen EADDRINUSE: address already in use :::3000
+    at Server.setupListenHandle [as _listen2] (node:net:1904:16)
+    at listenInCluster (node:net:1961:12)
+    at Server.listen (node:net:2063:7)
+    at Function.listen (c:\Users\hansk\OneDrive\Documentos\ERP\backend\node_modules\express\lib\application.js:635:24)
+    at start (c:\Users\hansk\OneDrive\Documentos\ERP\backend\src\server.ts:12:9)
+[ERROR] 13:44:43 Error: listen EADDRINUSE: address already in use :::3000

@@ -1,0 +1,105 @@
+﻿<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name='app_name'>Lector ERP</string>
+    <string name='scan_button'>Escanear codigo</string>
+    <string name='last_scan'>Ultimo codigo:</string>
+    <string name='send_button'>Enviar al ERP</string>
+    <string name='torch_toggle'>Linterna</string>
+    <string name='beep_toggle'>Sonido (beep)</string>
+    <string name='vibrate_toggle'>Vibracion</string>
+    <string name='invalid_code'>Codigo invalido. Verifica la lectura.</string>
+    <string name='current_user'>Usuario:</string>
+    <string name='logout_button'>Cerrar sesion</string>
+    <string name='login_title'>Acceso lector</string>
+    <string name='email_hint'>Correo corporativo</string>
+    <string name='password_hint'>Contrasena</string>
+    <string name='login_button'>Iniciar sesion</string>
+    <string name='login_error'>Credenciales invalidas. Intenta de nuevo.</string>
+    <string name='base_url_label'>URL del ERP</string>
+    <string name='login_mode_label'>Destino</string>
+    <string name='login_mode_erp'>ERP</string>
+    <string name='login_mode_pos'>POS</string>
+    <string name='no_session'>(sin sesion)</string>
+    <string name='main_title'>Lector de codigos ERP</string>
+    <string name='main_title_pos'>Lector de codigos POS</string>
+    <string name='product_details_title'>Detalles del producto</string>
+    <string name='product_name_hint'>Nombre del producto</string>
+    <string name='product_price_hint'>Precio unitario</string>
+    <string name='update_product_button'>Actualizar producto</string>
+    <string name='product_found_title'>Producto encontrado</string>
+    <string name='product_found_message'>El producto ya existe. Deseas modificar el nombre o precio antes de continuar?</string>
+    <string name='product_modify_positive'>Modificar</string>
+    <string name='product_modify_negative'>Continuar</string>
+    <string name='product_create_missing_name'>Ingresa un nombre para crear el producto.</string>
+    <string name='product_create_missing_price'>Ingresa un precio valido.</string>
+    <string name='product_update_missing_data'>Completa nombre y precio para actualizar el producto.</string>
+    <string name='product_update_prompt'>Actualiza los campos y pulsa &quot;Actualizar producto&quot;.</string>
+    <string name='product_update_error'>No se pudo actualizar el producto (%1$d).</string>
+    <string name='add_to_invoice_button'>Agregar a factura</string>
+    <string name='invoice_section_title'>Generar factura / orden de venta</string>
+    <string name='customer_hint'>Selecciona un cliente</string>
+    <string name='invoice_items_label'>Productos agregados</string>
+    <string name='invoice_total_label'>Total: $%1$.2f</string>
+    <string name='clear_invoice_button'>Vaciar lista</string>
+    <string name='generate_invoice_button'>Generar factura</string>
+    <string name='invoice_customer_required'>Selecciona un cliente antes de generar la factura.</string>
+    <string name='invoice_items_required'>Agrega al menos un producto a la factura.</string>
+    <string name='invoice_creation_success'>Factura generada correctamente.</string>
+    <string name='invoice_creation_error'>No se pudo generar la factura (%1$d).</string>
+    <string name='invoice_creation_network_error'>Fallo de red al generar la factura.</string>
+    <string name='invoice_clear_confirm'>Se borraron los productos pendientes.</string>
+    <string name='remove_item_button'>Eliminar</string>
+    <string name='invoice_quantity_prompt'>Cantidad</string>
+    <string name='invoice_quantity_invalid'>Ingresa una cantidad valida.</string>
+    <string name='invoice_item_removed'>Producto eliminado de la factura.</string>
+    <string name='invoice_fetch_customers_error'>No fue posible obtener los clientes (%1$d).</string>
+    <string name='invoice_fetch_customers_network'>Fallo de red al obtener clientes.</string>
+    <string name='invoice_generating'>Generando factura...</string>
+    <string name='invoice_item_added'>Producto agregado a la factura.</string>
+    <string name='section_product'>Registrar producto</string>
+    <string name='section_movement'>Movimiento de inventario</string>
+    <string name='section_invoice'>Generar factura</string>
+    <string name='section_pos'>Venta POS</string>
+    <string name='pos_section_title'>Generar pre-venta POS</string>
+    <string name='add_to_pos_button'>Agregar a venta POS</string>
+    <string name='clear_pos_button'>Vaciar venta POS</string>
+    <string name='generate_pos_button'>Generar pre-venta</string>
+    <string name='pos_total_label'>Total POS: $%1$.2f</string>
+    <string name='pos_items_required'>Agrega al menos un producto a la venta POS.</string>
+    <string name='pos_customer_required'>Selecciona un cliente para la venta POS.</string>
+    <string name='pos_generating'>Generando pre-venta...</string>
+    <string name='pos_creation_success'>Pre-venta lista para cobrar.</string>
+    <string name='pos_creation_success_with_number'>Pre-venta lista para cobrar (%1$s).</string>
+    <string name='pos_creation_error'>No se pudo preparar la venta POS (%1$d).</string>
+    <string name='pos_creation_network_error'>Fallo de red al enviar la venta al POS.</string>
+    <string name='pos_customer_walkin'>Consumidor final (sin cliente)</string>
+    <string name='pos_customer_walkin_short'>Consumidor final</string>
+
+    <string name='movement_section_title'>Registrar movimiento</string>
+    <string name='movement_warehouse_hint'>ID de almacen</string>
+    <string name='movement_type_hint'>Tipo de movimiento</string>
+    <string name='movement_quantity_hint'>Cantidad</string>
+    <string name='movement_quantity_invalid'>Ingresa una cantidad valida.</string>
+    <string name='movement_type_required'>Selecciona el tipo de movimiento.</string>
+    <string name='movement_warehouse_required'>Ingresa el ID de almacen.</string>
+    <string name='register_movement_button'>Registrar movimiento</string>
+    <string name='movement_success'>Movimiento registrado correctamente.</string>
+    <string name='movement_error'>No se pudo registrar el movimiento (%1$d).</string>
+    <string name='movement_network_error'>Fallo de red al registrar el movimiento.</string>
+    <string name='movement_product_id_hint'>Codigo de producto</string>
+    <string name='movement_product_name_label'>Nombre del producto:</string>
+    <string name='movement_product_name_placeholder'>(sin consultar)</string>
+    <string name='movement_product_loading'>Consultando producto...</string>
+    <string name='movement_product_not_found'>Producto no encontrado</string>
+    <string name='movement_product_required'>Consulta un producto valido antes de registrar.</string>
+    <string name='product_lookup_failed'>No fue posible obtener el producto desde el ERP.</string>
+    <string name='movement_fetch_warehouses_error'>No fue posible obtener los almacenes (%1$d).</string>
+    <string name='movement_fetch_warehouses_network'>Fallo de red al obtener almacenes.</string>
+
+    <string-array name="movement_type_options">
+        <item>INBOUND</item>
+        <item>OUTBOUND</item>
+        <item>ADJUSTMENT</item>
+    </string-array>
+</resources>
+

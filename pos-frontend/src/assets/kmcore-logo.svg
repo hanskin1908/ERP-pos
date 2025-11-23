@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="256" height="96" viewBox="0 0 256 96" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <g transform="translate(16 16)">
+    <g transform="translate(0 0)">
+      <circle cx="32" cy="32" r="20" fill="#FFFFFF"/>
+      <g fill="#2B7CE0">
+        <rect x="30" y="0" width="4" height="10" rx="2"/>
+        <rect x="30" y="54" width="4" height="10" rx="2"/>
+        <rect x="0" y="30" width="10" height="4" rx="2"/>
+        <rect x="54" y="30" width="10" height="4" rx="2"/>
+        <rect x="12.8076" y="12.8076" width="4" height="10" rx="2" transform="rotate(-45 12.8076 12.8076)"/>
+        <rect x="47.1924" y="47.1924" width="4" height="10" rx="2" transform="rotate(-45 47.1924 47.1924)"/>
+        <rect x="12.8076" y="51.1924" width="4" height="10" rx="2" transform="rotate(-135 12.8076 51.1924)"/>
+        <rect x="47.1924" y="16.8076" width="4" height="10" rx="2" transform="rotate(-135 47.1924 16.8076)"/>
+      </g>
+      <circle cx="32" cy="32" r="18" fill="#64C896"/>
+      <rect x="24" y="24" width="24" height="24" rx="6" transform="rotate(-15 24 24)" fill="#36A67D"/>
+      <rect x="24" y="24" width="24" height="24" rx="6" fill="#4FC48F"/>
+    </g>
+    <text x="72" y="38" font-family="Inter, 'Segoe UI', sans-serif" font-size="26" font-weight="600" fill="#2B7CE0">
+      Km<tspan fill="#2B7CE0" font-weight="400">Core</tspan>
+    </text>
+  </g>
+</svg>

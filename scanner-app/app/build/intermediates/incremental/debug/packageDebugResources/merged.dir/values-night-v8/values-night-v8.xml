@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="km_brand_green">#4AAF7C</color>
+    <color name="km_button_text_light">#FFFFFFFF</color>
+    <color name="km_nav_bar">#1A1F24</color>
+    <color name="km_outline_light">#3A424B</color>
+    <color name="km_status_bar_tint">#408C66</color>
+    <color name="km_surface_light">#1C2127</color>
+    <color name="km_surface_muted">#242B32</color>
+    <color name="km_text_dark">#ECEFF4</color>
+    <color name="km_toolbar_title">#FFFFFFFF</color>
+    <color name="km_white">#FF111418</color>
+    <color name="kmcore_primary">#2B7CE0</color>
+    <color name="kmpoint_primary">#FF9254</color>
+    <color name="launcher_background">#4AAF7C</color>
+    <style name="Theme.KmSoft" parent="Theme.MaterialComponents.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/km_brand_green</item>
+        <item name="colorPrimaryVariant">@color/km_status_bar_tint</item>
+        <item name="colorSecondary">@color/kmcore_primary</item>
+        <item name="android:colorBackground">@color/km_surface_light</item>
+        <item name="colorSurface">@color/km_surface_light</item>
+        <item name="colorOnPrimary">@color/km_button_text_light</item>
+        <item name="colorOnSurface">@color/km_text_dark</item>
+        <item name="android:textColorPrimary">@color/km_text_dark</item>
+        <item name="android:textColorSecondary">@color/km_text_dark</item>
+        <item name="android:navigationBarColor">@color/km_nav_bar</item>
+        <item name="android:statusBarColor">@color/km_status_bar_tint</item>
+        <item name="materialButtonStyle">@style/Widget.KmSoft.Button</item>
+        <item name="materialCardViewStyle">@style/Widget.KmSoft.Card</item>
+        <item name="android:windowBackground">@drawable/kmperp_gradient</item>
+    </style>
+    <style name="Theme.KmSoft.KmCore" parent="Theme.KmSoft">
+        <item name="colorPrimary">@color/kmcore_primary</item>
+        <item name="colorPrimaryVariant">@color/kmcore_primary</item>
+        <item name="colorSecondary">@color/km_brand_green</item>
+        <item name="android:statusBarColor">@color/kmcore_primary</item>
+    </style>
+    <style name="Theme.KmSoft.KmPoint" parent="Theme.KmSoft">
+        <item name="colorPrimary">@color/kmpoint_primary</item>
+        <item name="colorPrimaryVariant">@color/kmpoint_primary</item>
+        <item name="colorSecondary">@color/km_brand_green</item>
+        <item name="android:statusBarColor">@color/kmpoint_primary</item>
+    </style>
+    <style name="Theme.KmSoft.Splash" parent="Theme.MaterialComponents.DayNight.NoActionBar">
+        <item name="android:windowBackground">@drawable/kmperp_gradient</item>
+        <item name="android:windowFullscreen">true</item>
+        <item name="android:windowLightStatusBar">false</item>
+    </style>
+</resources>

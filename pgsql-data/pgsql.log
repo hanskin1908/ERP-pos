@@ -1,0 +1,839 @@
+2025-11-02 00:34:16.960 -05 [39048] LOG:  iniciando PostgreSQL 16.4, compiled by Visual C++ build 1940, 64-bit
+2025-11-02 00:34:16.967 -05 [39048] LOG:  escuchando en la dirección IPv6 «::1», port 5432
+2025-11-02 00:34:16.967 -05 [39048] LOG:  escuchando en la dirección IPv4 «127.0.0.1», port 5432
+2025-11-02 00:34:17.052 -05 [33480] LOG:  el sistema de bases de datos fue interrumpido; última vez en funcionamiento en 2025-10-22 14:03:13 -05
+2025-11-02 00:34:23.511 -05 [33480] LOG:  no se pudo abrir el archivo «./pgsql.log»: infracción de uso compartido (sharing violation)
+2025-11-02 00:34:23.511 -05 [33480] DETALLE:  Reintentando durante 30 segundos.
+2025-11-02 00:34:23.511 -05 [33480] HINT:  Es posible que tenga antivirus, sistema de respaldos, o software similar interfiriendo con el sistema de bases de datos.
+2025-11-02 00:34:50.549 -05 [33480] LOG:  sincronizando el directorio de datos (fsync), transcurrido: 33.49 s, ruta actual: ./pg_commit_ts
+2025-11-02 00:34:50.595 -05 [33480] LOG:  el sistema de bases de datos no fue apagado apropiadamente; se está efectuando la recuperación automática
+2025-11-02 00:34:50.627 -05 [33480] LOG:  redo comienza en 0/6D7ABE0
+2025-11-02 00:34:50.628 -05 [33480] LOG:  largo de registro no válido en 0/6D7ACC8: se esperaba al menos 24, se obtuvo 0
+2025-11-02 00:34:50.628 -05 [33480] LOG:  redo listo en 0/6D7AC90 utilización del sistema: CPU: usuario: 0.00 s, sistema: 0.00 s, transcurrido: 0.00 s
+2025-11-02 00:34:50.657 -05 [34780] LOG:  empezando checkpoint: end-of-recovery immediate wait
+2025-11-02 00:34:50.691 -05 [34780] LOG:  checkpoint completo: escritos 3 búfers (0.0%); 0 archivos WAL añadidos, 0 eliminados, 0 reciclados; write=0.011 s, sync=0.004 s, total=0.042 s; archivos sincronizados=2, más largo=0.002 s, promedio=0.002 s; distancia=0 kB, estimación=0 kB; lsn=0/6D7ACC8, lsn de redo=0/6D7ACC8
+2025-11-02 00:34:50.743 -05 [39048] LOG:  el sistema de bases de datos está listo para aceptar conexiones
+2025-11-02 01:04:51.095 -05 [34780] LOG:  empezando checkpoint: time
+2025-11-02 01:04:51.663 -05 [34780] LOG:  checkpoint completo: escritos 6 búfers (0.0%); 0 archivos WAL añadidos, 0 eliminados, 0 reciclados; write=0.555 s, sync=0.004 s, total=0.569 s; archivos sincronizados=4, más largo=0.002 s, promedio=0.001 s; distancia=11 kB, estimación=11 kB; lsn=0/6D7DA80, lsn de redo=0/6D7DA48
+2025-11-02 01:12:29.772 -05 [18012] LOG:  no se pudo recibir datos del cliente: An existing connection was forcibly closed by the remote host.
+	
+2025-11-02 01:14:51.759 -05 [34780] LOG:  empezando checkpoint: time
+2025-11-02 01:14:52.242 -05 [34780] LOG:  checkpoint completo: escritos 5 búfers (0.0%); 0 archivos WAL añadidos, 0 eliminados, 0 reciclados; write=0.445 s, sync=0.008 s, total=0.483 s; archivos sincronizados=3, más largo=0.004 s, promedio=0.003 s; distancia=14 kB, estimación=14 kB; lsn=0/6D81348, lsn de redo=0/6D81310
+2025-11-02 01:54:56.280 -05 [42356] ERROR:  un identificador entre comillas está inconcluso en o cerca de «" public\.\User\;» en carácter 25
+2025-11-02 01:54:56.280 -05 [42356] SENTENCIA:  SELECT email, role FROM " public\.\User\;
+2025-11-02 01:55:00.532 -05 [26660] ERROR:  no existe la relación «public.user» en carácter 25
+2025-11-02 01:55:00.532 -05 [26660] SENTENCIA:  SELECT email, role FROM public.User;
+2025-11-02 01:55:05.183 -05 [36668] ERROR:  un identificador entre comillas está inconcluso en o cerca de «" public\.\User\;» en carácter 25
+2025-11-02 01:55:05.183 -05 [36668] SENTENCIA:  SELECT email, role FROM " public\.\User\;
+2025-11-02 01:55:22.571 -05 [34780] LOG:  empezando checkpoint: time
+2025-11-02 01:55:23.137 -05 [34780] LOG:  checkpoint completo: escritos 6 búfers (0.0%); 0 archivos WAL añadidos, 0 eliminados, 0 reciclados; write=0.550 s, sync=0.006 s, total=0.567 s; archivos sincronizados=6, más largo=0.003 s, promedio=0.001 s; distancia=4 kB, estimación=13 kB; lsn=0/6D82720, lsn de redo=0/6D826E8
+2025-11-02 02:15:03.113 -05 [43832] LOG:  no se pudo recibir datos del cliente: An existing connection was forcibly closed by the remote host.
+	
+2025-11-02 02:15:03.113 -05 [27836] LOG:  no se pudo recibir datos del cliente: An existing connection was forcibly closed by the remote host.
+	
+2025-11-02 02:15:03.113 -05 [45652] LOG:  no se pudo recibir datos del cliente: An existing connection was forcibly closed by the remote host.
+	
+2025-11-02 02:15:03.113 -05 [17460] LOG:  no se pudo recibir datos del cliente: An existing connection was forcibly closed by the remote host.
+	
+2025-11-02 02:15:03.113 -05 [2580] LOG:  no se pudo recibir datos del cliente: An existing connection was forcibly closed by the remote host.
+	
+2025-11-02 02:15:03.113 -05 [37176] LOG:  no se pudo recibir datos del cliente: An existing connection was forcibly closed by the remote host.
+	
+2025-11-02 02:15:04.440 -05 [19012] LOG:  no se pudo recibir datos del cliente: An existing connection was forcibly closed by the remote host.
+	
+2025-11-02 02:15:04.475 -05 [40372] LOG:  no se pudo recibir datos del cliente: An existing connection was forcibly closed by the remote host.
+	
+2025-11-02 02:15:04.505 -05 [36496] LOG:  no se pudo recibir datos del cliente: An existing connection was forcibly closed by the remote host.
+	
+2025-11-02 02:15:22.166 -05 [34780] LOG:  empezando checkpoint: time
+2025-11-02 02:15:22.627 -05 [34780] LOG:  checkpoint completo: escritos 5 búfers (0.0%); 0 archivos WAL añadidos, 0 eliminados, 0 reciclados; write=0.438 s, sync=0.005 s, total=0.462 s; archivos sincronizados=3, más largo=0.003 s, promedio=0.002 s; distancia=17 kB, estimación=17 kB; lsn=0/6D86BE0, lsn de redo=0/6D86BA8
+2025-11-02 02:15:57.968 -05 [28376] LOG:  no se pudo recibir datos del cliente: An existing connection was forcibly closed by the remote host.
+	
+2025-11-02 02:15:59.194 -05 [34780] LOG:  empezando checkpoint: immediate force wait
+2025-11-02 02:15:59.220 -05 [34780] LOG:  checkpoint completo: escritos 12 búfers (0.1%); 0 archivos WAL añadidos, 0 eliminados, 1 reciclados; write=0.009 s, sync=0.005 s, total=0.026 s; archivos sincronizados=10, más largo=0.001 s, promedio=0.001 s; distancia=5373 kB, estimación=5373 kB; lsn=0/72C6158, lsn de redo=0/72C6120
+2025-11-02 02:16:00.134 -05 [34780] LOG:  empezando checkpoint: immediate force wait
+2025-11-02 02:16:00.146 -05 [34780] LOG:  checkpoint completo: escritos 4 búfers (0.0%); 0 archivos WAL añadidos, 0 eliminados, 0 reciclados; write=0.003 s, sync=0.003 s, total=0.012 s; archivos sincronizados=4, más largo=0.001 s, promedio=0.001 s; distancia=5350 kB, estimación=5371 kB; lsn=0/77FFAE0, lsn de redo=0/77FFAA8
+2025-11-02 02:16:01.068 -05 [34780] LOG:  empezando checkpoint: immediate force wait
+2025-11-02 02:16:01.078 -05 [34780] LOG:  checkpoint completo: escritos 4 búfers (0.0%); 0 archivos WAL añadidos, 0 eliminados, 0 reciclados; write=0.003 s, sync=0.002 s, total=0.011 s; archivos sincronizados=4, más largo=0.001 s, promedio=0.001 s; distancia=5350 kB, estimación=5369 kB; lsn=0/7D395A8, lsn de redo=0/7D39570
+2025-11-02 02:16:02.044 -05 [34780] LOG:  empezando checkpoint: immediate force wait
+2025-11-02 02:16:02.070 -05 [34780] LOG:  checkpoint completo: escritos 4 búfers (0.0%); 0 archivos WAL añadidos, 0 eliminados, 1 reciclados; write=0.005 s, sync=0.003 s, total=0.027 s; archivos sincronizados=4, más largo=0.002 s, promedio=0.001 s; distancia=5350 kB, estimación=5367 kB; lsn=0/8273188, lsn de redo=0/8273150
+2025-11-02 02:16:02.348 -05 [38640] LOG:  no se pudo recibir datos del cliente: An existing connection was forcibly closed by the remote host.
+	
+2025-11-02 02:16:46.808 -05 [27584] LOG:  no se pudo recibir datos del cliente: An existing connection was forcibly closed by the remote host.
+	
+2025-11-02 02:21:02.090 -05 [34780] LOG:  empezando checkpoint: time
+2025-11-02 02:21:07.136 -05 [34780] LOG:  checkpoint completo: escritos 47 búfers (0.3%); 0 archivos WAL añadidos, 0 eliminados, 0 reciclados; write=5.014 s, sync=0.019 s, total=5.047 s; archivos sincronizados=43, más largo=0.001 s, promedio=0.001 s; distancia=218 kB, estimación=4852 kB; lsn=0/82A9C20, lsn de redo=0/82A9BE8
+2025-11-03 13:03:05.121 -05 [45084] LOG:  no se pudo recibir datos del cliente: An existing connection was forcibly closed by the remote host.
+	
+2025-11-03 13:03:05.448 -05 [14988] LOG:  no se pudo recibir datos del cliente: An existing connection was forcibly closed by the remote host.
+	
+2025-11-03 13:07:54.475 -05 [35836] LOG:  no se pudo recibir datos del cliente: An existing connection was forcibly closed by the remote host.
+	
+2025-11-03 13:08:33.509 -05 [37936] LOG:  no se pudo recibir datos del cliente: An existing connection was forcibly closed by the remote host.
+	
+2025-11-03 13:10:08.210 -05 [34780] LOG:  empezando checkpoint: time
+2025-11-03 13:10:09.547 -05 [34780] LOG:  checkpoint completo: escritos 13 búfers (0.1%); 0 archivos WAL añadidos, 0 eliminados, 0 reciclados; write=1.313 s, sync=0.013 s, total=1.339 s; archivos sincronizados=11, más largo=0.002 s, promedio=0.002 s; distancia=29 kB, estimación=4370 kB; lsn=0/82B13D8, lsn de redo=0/82B13A0
+2025-11-03 13:39:03.163 -05 [10764] LOG:  no se pudo recibir datos del cliente: An existing connection was forcibly closed by the remote host.
+	
+2025-11-03 13:39:03.211 -05 [31500] LOG:  no se pudo recibir datos del cliente: An existing connection was forcibly closed by the remote host.
+	
+2025-11-03 13:39:03.240 -05 [3612] LOG:  no se pudo recibir datos del cliente: An existing connection was forcibly closed by the remote host.
+	
+2025-11-03 13:39:03.281 -05 [22768] LOG:  no se pudo recibir datos del cliente: An existing connection was forcibly closed by the remote host.
+	
+2025-11-03 13:39:03.315 -05 [39500] LOG:  no se pudo recibir datos del cliente: An existing connection was forcibly closed by the remote host.
+	
+2025-11-03 13:39:03.351 -05 [36152] LOG:  no se pudo recibir datos del cliente: An existing connection was forcibly closed by the remote host.
+	
+2025-11-03 13:39:08.465 -05 [23760] LOG:  no se pudo recibir datos del cliente: An existing connection was forcibly closed by the remote host.
+	
+2025-11-03 13:39:08.524 -05 [30168] LOG:  no se pudo recibir datos del cliente: An existing connection was forcibly closed by the remote host.
+	
+2025-11-03 13:39:08.581 -05 [46564] LOG:  no se pudo recibir datos del cliente: An existing connection was forcibly closed by the remote host.
+	
+2025-11-03 13:39:08.623 -05 [19464] LOG:  no se pudo recibir datos del cliente: An existing connection was forcibly closed by the remote host.
+	
+2025-11-03 13:39:08.669 -05 [22168] LOG:  no se pudo recibir datos del cliente: An existing connection was forcibly closed by the remote host.
+	
+2025-11-03 13:39:08.728 -05 [40964] LOG:  no se pudo recibir datos del cliente: An existing connection was forcibly closed by the remote host.
+	
+2025-11-03 13:39:37.785 -05 [25160] LOG:  no se pudo recibir datos del cliente: An existing connection was forcibly closed by the remote host.
+	
+2025-11-03 13:40:08.651 -05 [34780] LOG:  empezando checkpoint: time
+2025-11-03 13:40:09.871 -05 [34780] LOG:  checkpoint completo: escritos 12 búfers (0.1%); 0 archivos WAL añadidos, 0 eliminados, 0 reciclados; write=1.198 s, sync=0.009 s, total=1.221 s; archivos sincronizados=7, más largo=0.004 s, promedio=0.002 s; distancia=79 kB, estimación=3941 kB; lsn=0/82C5308, lsn de redo=0/82C52D0
+2025-11-03 13:45:08.884 -05 [34780] LOG:  empezando checkpoint: time
+2025-11-03 13:45:10.102 -05 [34780] LOG:  checkpoint completo: escritos 12 búfers (0.1%); 0 archivos WAL añadidos, 0 eliminados, 0 reciclados; write=1.201 s, sync=0.006 s, total=1.219 s; archivos sincronizados=8, más largo=0.002 s, promedio=0.001 s; distancia=33 kB, estimación=3550 kB; lsn=0/82CDA10, lsn de redo=0/82CD9D8
+2025-11-03 14:03:27.938 -05 [19668] LOG:  no se pudo recibir datos del cliente: An existing connection was forcibly closed by the remote host.
+	
+2025-11-03 14:20:40.452 -05 [29484] ERROR:  no existe la relación «public.user» en carácter 27
+2025-11-03 14:20:40.452 -05 [29484] SENTENCIA:  select id,email,role from public.User;
+2025-11-03 14:20:50.062 -05 [46784] ERROR:  no existe la relación «public.user» en carácter 27
+2025-11-03 14:20:50.062 -05 [46784] SENTENCIA:  select id,email,role from public.User;
+2025-11-03 14:21:06.481 -05 [37776] ERROR:  no existe la columna «id» en carácter 8
+2025-11-03 14:21:06.481 -05 [37776] SENTENCIA:  select id,email,role from User;
+2025-11-03 14:23:47.610 -05 [36216] ERROR:  un identificador entre comillas está inconcluso en o cerca de «" User\;» en carácter 27
+2025-11-03 14:23:47.610 -05 [36216] SENTENCIA:  select id,email,role from " User\;
+2025-11-03 14:25:08.185 -05 [34780] LOG:  empezando checkpoint: time
+2025-11-03 14:25:09.407 -05 [34780] LOG:  checkpoint completo: escritos 12 búfers (0.1%); 0 archivos WAL añadidos, 0 eliminados, 0 reciclados; write=1.207 s, sync=0.006 s, total=1.224 s; archivos sincronizados=8, más largo=0.001 s, promedio=0.001 s; distancia=27 kB, estimación=3198 kB; lsn=0/82D49C0, lsn de redo=0/82D4988
+2025-11-03 14:30:08.417 -05 [34780] LOG:  empezando checkpoint: time
+2025-11-03 14:30:08.970 -05 [34780] LOG:  checkpoint completo: escritos 6 búfers (0.0%); 0 archivos WAL añadidos, 0 eliminados, 0 reciclados; write=0.541 s, sync=0.004 s, total=0.553 s; archivos sincronizados=4, más largo=0.002 s, promedio=0.001 s; distancia=14 kB, estimación=2879 kB; lsn=0/82D8350, lsn de redo=0/82D8318
+2025-11-03 14:35:08.983 -05 [34780] LOG:  empezando checkpoint: time
+2025-11-03 14:35:10.153 -05 [34780] LOG:  checkpoint completo: escritos 11 búfers (0.1%); 0 archivos WAL añadidos, 0 eliminados, 0 reciclados; write=1.127 s, sync=0.035 s, total=1.171 s; archivos sincronizados=11, más largo=0.007 s, promedio=0.004 s; distancia=5 kB, estimación=2592 kB; lsn=0/82D9AE0, lsn de redo=0/82D9AA8
+2025-11-03 14:43:34.058 -05 [33464] LOG:  no se pudo recibir datos del cliente: An existing connection was forcibly closed by the remote host.
+	
+2025-11-03 14:43:34.136 -05 [32724] LOG:  no se pudo recibir datos del cliente: An existing connection was forcibly closed by the remote host.
+	
+2025-11-03 14:43:34.165 -05 [27592] LOG:  no se pudo recibir datos del cliente: An existing connection was forcibly closed by the remote host.
+	
+2025-11-03 14:43:34.199 -05 [20740] LOG:  no se pudo recibir datos del cliente: An existing connection was forcibly closed by the remote host.
+	
+2025-11-03 14:43:34.227 -05 [28656] LOG:  no se pudo recibir datos del cliente: An existing connection was forcibly closed by the remote host.
+	
+2025-11-03 14:43:34.263 -05 [3612] LOG:  no se pudo recibir datos del cliente: An existing connection was forcibly closed by the remote host.
+	
+2025-11-03 14:44:53.980 -05 [28728] LOG:  no se pudo recibir datos del cliente: An existing connection was forcibly closed by the remote host.
+	
+2025-11-03 14:44:54.003 -05 [33252] LOG:  no se pudo recibir datos del cliente: An existing connection was forcibly closed by the remote host.
+	
+2025-11-03 14:44:54.025 -05 [42268] LOG:  no se pudo recibir datos del cliente: An existing connection was forcibly closed by the remote host.
+	
+2025-11-03 14:45:08.167 -05 [34780] LOG:  empezando checkpoint: time
+2025-11-03 14:45:09.505 -05 [34780] LOG:  checkpoint completo: escritos 13 búfers (0.1%); 0 archivos WAL añadidos, 0 eliminados, 0 reciclados; write=1.323 s, sync=0.007 s, total=1.338 s; archivos sincronizados=9, más largo=0.002 s, promedio=0.001 s; distancia=63 kB, estimación=2339 kB; lsn=0/82E9820, lsn de redo=0/82E97E8
+2025-11-03 14:50:08.508 -05 [34780] LOG:  empezando checkpoint: time
+2025-11-03 14:50:09.292 -05 [34780] LOG:  checkpoint completo: escritos 8 búfers (0.0%); 0 archivos WAL añadidos, 0 eliminados, 0 reciclados; write=0.766 s, sync=0.005 s, total=0.784 s; archivos sincronizados=4, más largo=0.002 s, promedio=0.002 s; distancia=12 kB, estimación=2106 kB; lsn=0/82EC938, lsn de redo=0/82EC900
+2025-11-03 15:00:08.307 -05 [34780] LOG:  empezando checkpoint: time
+2025-11-03 15:00:10.860 -05 [34780] LOG:  checkpoint completo: escritos 24 búfers (0.1%); 0 archivos WAL añadidos, 0 eliminados, 0 reciclados; write=2.526 s, sync=0.016 s, total=2.554 s; archivos sincronizados=24, más largo=0.002 s, promedio=0.001 s; distancia=28 kB, estimación=1898 kB; lsn=0/82F39E0, lsn de redo=0/82F39A8
+2025-11-03 15:05:51.884 -05 [21444] LOG:  no se pudo recibir datos del cliente: An existing connection was forcibly closed by the remote host.
+	
+2025-11-03 15:05:51.909 -05 [43972] LOG:  no se pudo recibir datos del cliente: An existing connection was forcibly closed by the remote host.
+	
+2025-11-03 15:05:51.937 -05 [6828] LOG:  no se pudo recibir datos del cliente: An existing connection was forcibly closed by the remote host.
+	
+2025-11-03 15:06:17.487 -05 [28256] LOG:  no se pudo recibir datos del cliente: An existing connection was forcibly closed by the remote host.
+	
+2025-11-03 15:06:17.514 -05 [30296] LOG:  no se pudo recibir datos del cliente: An existing connection was forcibly closed by the remote host.
+	
+2025-11-03 15:06:17.535 -05 [16824] LOG:  no se pudo recibir datos del cliente: An existing connection was forcibly closed by the remote host.
+	
+2025-11-03 15:06:40.956 -05 [23912] LOG:  no se pudo recibir datos del cliente: An existing connection was forcibly closed by the remote host.
+	
+2025-11-03 15:06:40.982 -05 [25628] LOG:  no se pudo recibir datos del cliente: An existing connection was forcibly closed by the remote host.
+	
+2025-11-03 15:06:41.004 -05 [41716] LOG:  no se pudo recibir datos del cliente: An existing connection was forcibly closed by the remote host.
+	
+2025-11-03 15:09:24.397 -05 [15480] LOG:  no se pudo recibir datos del cliente: An existing connection was forcibly closed by the remote host.
+	
+2025-11-03 15:09:24.431 -05 [26908] LOG:  no se pudo recibir datos del cliente: An existing connection was forcibly closed by the remote host.
+	
+2025-11-03 15:09:24.448 -05 [22424] LOG:  no se pudo recibir datos del cliente: An existing connection was forcibly closed by the remote host.
+	
+2025-11-03 15:10:05.951 -05 [40520] LOG:  no se pudo recibir datos del cliente: An existing connection was forcibly closed by the remote host.
+	
+2025-11-03 15:10:05.974 -05 [30636] LOG:  no se pudo recibir datos del cliente: An existing connection was forcibly closed by the remote host.
+	
+2025-11-03 15:10:05.999 -05 [13576] LOG:  no se pudo recibir datos del cliente: An existing connection was forcibly closed by the remote host.
+	
+2025-11-03 15:10:08.876 -05 [34780] LOG:  empezando checkpoint: time
+2025-11-03 15:10:09.779 -05 [34780] LOG:  checkpoint completo: escritos 9 búfers (0.1%); 0 archivos WAL añadidos, 0 eliminados, 0 reciclados; write=0.886 s, sync=0.007 s, total=0.904 s; archivos sincronizados=7, más largo=0.002 s, promedio=0.001 s; distancia=76 kB, estimación=1716 kB; lsn=0/8306D18, lsn de redo=0/8306CE0
+2025-11-03 15:10:29.127 -05 [30868] LOG:  no se pudo recibir datos del cliente: An existing connection was forcibly closed by the remote host.
+	
+2025-11-03 15:10:29.150 -05 [34180] LOG:  no se pudo recibir datos del cliente: An existing connection was forcibly closed by the remote host.
+	
+2025-11-03 15:10:29.169 -05 [36756] LOG:  no se pudo recibir datos del cliente: An existing connection was forcibly closed by the remote host.
+	
+2025-11-03 15:11:54.042 -05 [31936] LOG:  no se pudo recibir datos del cliente: An existing connection was forcibly closed by the remote host.
+	
+2025-11-03 15:11:54.071 -05 [42656] LOG:  no se pudo recibir datos del cliente: An existing connection was forcibly closed by the remote host.
+	
+2025-11-03 15:11:54.121 -05 [40232] LOG:  no se pudo recibir datos del cliente: An existing connection was forcibly closed by the remote host.
+	
+2025-11-03 15:12:30.308 -05 [38424] LOG:  no se pudo recibir datos del cliente: An existing connection was forcibly closed by the remote host.
+	
+2025-11-03 15:12:30.331 -05 [10004] LOG:  no se pudo recibir datos del cliente: An existing connection was forcibly closed by the remote host.
+	
+2025-11-03 15:15:08.792 -05 [34780] LOG:  empezando checkpoint: time
+2025-11-03 15:15:09.794 -05 [34780] LOG:  checkpoint completo: escritos 10 búfers (0.1%); 0 archivos WAL añadidos, 0 eliminados, 0 reciclados; write=0.986 s, sync=0.005 s, total=1.002 s; archivos sincronizados=6, más largo=0.002 s, promedio=0.001 s; distancia=67 kB, estimación=1551 kB; lsn=0/8317BA0, lsn de redo=0/8317B68
+2025-11-03 15:17:45.245 -05 [38816] LOG:  no se pudo recibir datos del cliente: An existing connection was forcibly closed by the remote host.
+	
+2025-11-03 15:17:45.308 -05 [29172] LOG:  no se pudo recibir datos del cliente: An existing connection was forcibly closed by the remote host.
+	
+2025-11-03 15:20:03.131 -05 [27452] LOG:  no se pudo recibir datos del cliente: An existing connection was forcibly closed by the remote host.
+	
+2025-11-03 15:20:03.186 -05 [17156] LOG:  no se pudo recibir datos del cliente: An existing connection was forcibly closed by the remote host.
+	
+2025-11-03 15:20:08.797 -05 [34780] LOG:  empezando checkpoint: time
+2025-11-03 15:20:09.585 -05 [34780] LOG:  checkpoint completo: escritos 8 búfers (0.0%); 0 archivos WAL añadidos, 0 eliminados, 0 reciclados; write=0.775 s, sync=0.005 s, total=0.788 s; archivos sincronizados=6, más largo=0.002 s, promedio=0.001 s; distancia=33 kB, estimación=1399 kB; lsn=0/8320168, lsn de redo=0/8320130
+2025-11-03 15:25:08.600 -05 [34780] LOG:  empezando checkpoint: time
+2025-11-03 15:25:09.170 -05 [34780] LOG:  checkpoint completo: escritos 6 búfers (0.0%); 0 archivos WAL añadidos, 0 eliminados, 0 reciclados; write=0.554 s, sync=0.006 s, total=0.571 s; archivos sincronizados=4, más largo=0.003 s, promedio=0.002 s; distancia=13 kB, estimación=1261 kB; lsn=0/83238C8, lsn de redo=0/8323890
+2025-11-03 18:09:36.393 -05 [46492] LOG:  no se pudo recibir datos del cliente: An existing connection was forcibly closed by the remote host.
+	
+2025-11-03 18:09:36.409 -05 [11196] LOG:  no se pudo recibir datos del cliente: An existing connection was forcibly closed by the remote host.
+	
+2025-11-03 18:09:36.434 -05 [44492] LOG:  no se pudo recibir datos del cliente: An existing connection was forcibly closed by the remote host.
+	
+2025-11-03 18:10:06.204 -05 [44580] LOG:  no se pudo recibir datos del cliente: An existing connection was forcibly closed by the remote host.
+	
+2025-11-03 18:10:06.269 -05 [22164] LOG:  no se pudo recibir datos del cliente: An existing connection was forcibly closed by the remote host.
+	
+2025-11-03 18:10:06.338 -05 [24004] LOG:  no se pudo recibir datos del cliente: An existing connection was forcibly closed by the remote host.
+	
+2025-11-03 18:10:08.413 -05 [34780] LOG:  empezando checkpoint: time
+2025-11-03 18:10:08.872 -05 [34780] LOG:  checkpoint completo: escritos 5 búfers (0.0%); 0 archivos WAL añadidos, 0 eliminados, 0 reciclados; write=0.446 s, sync=0.004 s, total=0.460 s; archivos sincronizados=3, más largo=0.002 s, promedio=0.002 s; distancia=25 kB, estimación=1137 kB; lsn=0/8329EE0, lsn de redo=0/8329EA8
+2025-11-03 18:14:13.544 -05 [1612] LOG:  no se pudo recibir datos del cliente: An existing connection was forcibly closed by the remote host.
+	
+2025-11-03 18:14:13.593 -05 [28660] LOG:  no se pudo recibir datos del cliente: An existing connection was forcibly closed by the remote host.
+	
+2025-11-03 18:14:13.667 -05 [19856] LOG:  no se pudo recibir datos del cliente: An existing connection was forcibly closed by the remote host.
+	
+2025-11-03 18:15:05.901 -05 [46236] LOG:  no se pudo recibir datos del cliente: An existing connection was forcibly closed by the remote host.
+	
+2025-11-03 18:15:05.928 -05 [45060] LOG:  no se pudo recibir datos del cliente: An existing connection was forcibly closed by the remote host.
+	
+2025-11-03 18:15:05.953 -05 [42996] LOG:  no se pudo recibir datos del cliente: An existing connection was forcibly closed by the remote host.
+	
+2025-11-03 18:15:08.874 -05 [34780] LOG:  empezando checkpoint: time
+2025-11-03 18:15:09.984 -05 [34780] LOG:  checkpoint completo: escritos 11 búfers (0.1%); 0 archivos WAL añadidos, 0 eliminados, 0 reciclados; write=1.098 s, sync=0.004 s, total=1.111 s; archivos sincronizados=7, más largo=0.001 s, promedio=0.001 s; distancia=59 kB, estimación=1029 kB; lsn=0/8338CB8, lsn de redo=0/8338C80
+2025-11-03 18:16:16.699 -05 [27268] LOG:  no se pudo recibir datos del cliente: An existing connection was forcibly closed by the remote host.
+	
+2025-11-03 18:16:16.725 -05 [41316] LOG:  no se pudo recibir datos del cliente: An existing connection was forcibly closed by the remote host.
+	
+2025-11-03 18:16:16.750 -05 [42528] LOG:  no se pudo recibir datos del cliente: An existing connection was forcibly closed by the remote host.
+	
+2025-11-03 18:16:27.899 -05 [38216] LOG:  no se pudo recibir datos del cliente: An existing connection was forcibly closed by the remote host.
+	
+2025-11-03 18:16:27.953 -05 [11024] LOG:  no se pudo recibir datos del cliente: An existing connection was forcibly closed by the remote host.
+	
+2025-11-03 18:16:28.004 -05 [18916] LOG:  no se pudo recibir datos del cliente: An existing connection was forcibly closed by the remote host.
+	
+2025-11-03 18:20:08.986 -05 [34780] LOG:  empezando checkpoint: time
+2025-11-03 18:20:09.892 -05 [34780] LOG:  checkpoint completo: escritos 9 búfers (0.1%); 0 archivos WAL añadidos, 0 eliminados, 0 reciclados; write=0.885 s, sync=0.007 s, total=0.906 s; archivos sincronizados=7, más largo=0.002 s, promedio=0.001 s; distancia=52 kB, estimación=932 kB; lsn=0/8346048, lsn de redo=0/8345FF8
+2025-11-03 18:35:37.884 -05 [42260] LOG:  no se pudo recibir datos del cliente: An existing connection was forcibly closed by the remote host.
+	
+2025-11-03 18:35:37.904 -05 [26856] LOG:  no se pudo recibir datos del cliente: An existing connection was forcibly closed by the remote host.
+	
+2025-11-03 18:35:37.933 -05 [44640] LOG:  no se pudo recibir datos del cliente: An existing connection was forcibly closed by the remote host.
+	
+2025-11-03 18:35:59.711 -05 [22480] LOG:  no se pudo recibir datos del cliente: An existing connection was forcibly closed by the remote host.
+	
+2025-11-03 18:35:59.741 -05 [40752] LOG:  no se pudo recibir datos del cliente: An existing connection was forcibly closed by the remote host.
+	
+2025-11-03 18:35:59.785 -05 [29596] LOG:  no se pudo recibir datos del cliente: An existing connection was forcibly closed by the remote host.
+	
+2025-11-03 18:37:31.744 -05 [29948] LOG:  no se pudo recibir datos del cliente: An existing connection was forcibly closed by the remote host.
+	
+2025-11-03 18:37:31.770 -05 [33840] LOG:  no se pudo recibir datos del cliente: An existing connection was forcibly closed by the remote host.
+	
+2025-11-03 18:37:31.805 -05 [10352] LOG:  no se pudo recibir datos del cliente: An existing connection was forcibly closed by the remote host.
+	
+2025-11-03 18:37:47.530 -05 [46592] LOG:  no se pudo recibir datos del cliente: An existing connection was forcibly closed by the remote host.
+	
+2025-11-03 18:37:47.554 -05 [40952] LOG:  no se pudo recibir datos del cliente: An existing connection was forcibly closed by the remote host.
+	
+2025-11-03 18:37:47.578 -05 [36348] LOG:  no se pudo recibir datos del cliente: An existing connection was forcibly closed by the remote host.
+	
+2025-11-03 18:38:02.955 -05 [39080] LOG:  no se pudo recibir datos del cliente: An existing connection was forcibly closed by the remote host.
+	
+2025-11-03 18:38:02.983 -05 [13864] LOG:  no se pudo recibir datos del cliente: An existing connection was forcibly closed by the remote host.
+	
+2025-11-03 18:38:03.023 -05 [7232] LOG:  no se pudo recibir datos del cliente: An existing connection was forcibly closed by the remote host.
+	
+2025-11-03 18:40:08.929 -05 [34780] LOG:  empezando checkpoint: time
+2025-11-03 18:40:10.055 -05 [34780] LOG:  checkpoint completo: escritos 11 búfers (0.1%); 0 archivos WAL añadidos, 0 eliminados, 0 reciclados; write=1.096 s, sync=0.015 s, total=1.127 s; archivos sincronizados=7, más largo=0.003 s, promedio=0.003 s; distancia=77 kB, estimación=846 kB; lsn=0/83596D0, lsn de redo=0/8359698
+2025-11-03 18:45:08.056 -05 [34780] LOG:  empezando checkpoint: time
+2025-11-03 18:45:08.516 -05 [34780] LOG:  checkpoint completo: escritos 4 búfers (0.0%); 0 archivos WAL añadidos, 0 eliminados, 0 reciclados; write=0.437 s, sync=0.006 s, total=0.460 s; archivos sincronizados=2, más largo=0.004 s, promedio=0.003 s; distancia=6 kB, estimación=762 kB; lsn=0/835B238, lsn de redo=0/835B200
+2025-11-03 18:49:17.966 -05 [24432] LOG:  no se pudo recibir datos del cliente: An existing connection was forcibly closed by the remote host.
+	
+2025-11-03 18:49:17.986 -05 [28676] LOG:  no se pudo recibir datos del cliente: An existing connection was forcibly closed by the remote host.
+	
+2025-11-03 18:49:18.013 -05 [41044] LOG:  no se pudo recibir datos del cliente: An existing connection was forcibly closed by the remote host.
+	
+2025-11-03 18:49:29.851 -05 [46376] LOG:  no se pudo recibir datos del cliente: An existing connection was forcibly closed by the remote host.
+	
+2025-11-03 18:49:29.899 -05 [26992] LOG:  no se pudo recibir datos del cliente: An existing connection was forcibly closed by the remote host.
+	
+2025-11-03 18:49:29.934 -05 [39424] LOG:  no se pudo recibir datos del cliente: An existing connection was forcibly closed by the remote host.
+	
+2025-11-03 18:50:00.700 -05 [32984] LOG:  no se pudo recibir datos del cliente: An existing connection was forcibly closed by the remote host.
+	
+2025-11-03 18:50:00.721 -05 [13964] LOG:  no se pudo recibir datos del cliente: An existing connection was forcibly closed by the remote host.
+	
+2025-11-03 18:50:08.534 -05 [34780] LOG:  empezando checkpoint: time
+2025-11-03 18:50:09.679 -05 [34780] LOG:  checkpoint completo: escritos 11 búfers (0.1%); 0 archivos WAL añadidos, 0 eliminados, 0 reciclados; write=1.092 s, sync=0.017 s, total=1.146 s; archivos sincronizados=7, más largo=0.003 s, promedio=0.003 s; distancia=69 kB, estimación=693 kB; lsn=0/836C9D0, lsn de redo=0/836C998
+2025-11-03 18:51:22.828 -05 [44560] LOG:  no se pudo recibir datos del cliente: An existing connection was forcibly closed by the remote host.
+	
+2025-11-03 18:51:22.855 -05 [39840] LOG:  no se pudo recibir datos del cliente: An existing connection was forcibly closed by the remote host.
+	
+2025-11-03 18:51:22.878 -05 [45276] LOG:  no se pudo recibir datos del cliente: An existing connection was forcibly closed by the remote host.
+	
+2025-11-03 18:53:35.221 -05 [32496] LOG:  no se pudo recibir datos del cliente: An existing connection was forcibly closed by the remote host.
+	
+2025-11-03 18:53:35.250 -05 [38220] LOG:  no se pudo recibir datos del cliente: An existing connection was forcibly closed by the remote host.
+	
+2025-11-03 18:53:35.282 -05 [33504] LOG:  no se pudo recibir datos del cliente: An existing connection was forcibly closed by the remote host.
+	
+2025-11-03 18:54:41.043 -05 [41540] LOG:  no se pudo recibir datos del cliente: An existing connection was forcibly closed by the remote host.
+	
+2025-11-03 18:54:41.098 -05 [25936] LOG:  no se pudo recibir datos del cliente: An existing connection was forcibly closed by the remote host.
+	
+2025-11-03 18:54:41.171 -05 [37592] LOG:  no se pudo recibir datos del cliente: An existing connection was forcibly closed by the remote host.
+	
+2025-11-03 18:54:58.208 -05 [29276] LOG:  no se pudo recibir datos del cliente: An existing connection was forcibly closed by the remote host.
+	
+2025-11-03 18:54:58.248 -05 [38320] LOG:  no se pudo recibir datos del cliente: An existing connection was forcibly closed by the remote host.
+	
+2025-11-03 18:54:58.308 -05 [25636] LOG:  no se pudo recibir datos del cliente: An existing connection was forcibly closed by the remote host.
+	
+2025-11-03 18:55:08.695 -05 [34780] LOG:  empezando checkpoint: time
+2025-11-03 18:55:11.953 -05 [34780] LOG:  checkpoint completo: escritos 30 búfers (0.2%); 0 archivos WAL añadidos, 0 eliminados, 0 reciclados; write=3.177 s, sync=0.064 s, total=3.259 s; archivos sincronizados=28, más largo=0.012 s, promedio=0.003 s; distancia=90 kB, estimación=633 kB; lsn=0/8383390, lsn de redo=0/8383358
+2025-11-03 18:55:13.595 -05 [42864] LOG:  no se pudo recibir datos del cliente: An existing connection was forcibly closed by the remote host.
+	
+2025-11-03 18:55:13.653 -05 [5040] LOG:  no se pudo recibir datos del cliente: An existing connection was forcibly closed by the remote host.
+	
+2025-11-03 18:55:13.696 -05 [15028] LOG:  no se pudo recibir datos del cliente: An existing connection was forcibly closed by the remote host.
+	
+2025-11-03 18:55:31.145 -05 [21672] LOG:  no se pudo recibir datos del cliente: An existing connection was forcibly closed by the remote host.
+	
+2025-11-03 18:55:31.193 -05 [27748] LOG:  no se pudo recibir datos del cliente: An existing connection was forcibly closed by the remote host.
+	
+2025-11-03 18:55:31.228 -05 [32632] LOG:  no se pudo recibir datos del cliente: An existing connection was forcibly closed by the remote host.
+	
+2025-11-03 18:57:15.341 -05 [35268] LOG:  no se pudo recibir datos del cliente: An existing connection was forcibly closed by the remote host.
+	
+2025-11-03 18:57:15.375 -05 [45384] LOG:  no se pudo recibir datos del cliente: An existing connection was forcibly closed by the remote host.
+	
+2025-11-03 18:57:15.421 -05 [43104] LOG:  no se pudo recibir datos del cliente: An existing connection was forcibly closed by the remote host.
+	
+2025-11-03 18:57:52.134 -05 [31908] LOG:  no se pudo recibir datos del cliente: An existing connection was forcibly closed by the remote host.
+	
+2025-11-03 18:57:52.185 -05 [30056] LOG:  no se pudo recibir datos del cliente: An existing connection was forcibly closed by the remote host.
+	
+2025-11-03 18:57:52.226 -05 [28444] LOG:  no se pudo recibir datos del cliente: An existing connection was forcibly closed by the remote host.
+	
+2025-11-03 18:58:11.112 -05 [35220] LOG:  no se pudo recibir datos del cliente: An existing connection was forcibly closed by the remote host.
+	
+2025-11-03 18:58:11.158 -05 [19044] LOG:  no se pudo recibir datos del cliente: An existing connection was forcibly closed by the remote host.
+	
+2025-11-03 18:58:11.201 -05 [35248] LOG:  no se pudo recibir datos del cliente: An existing connection was forcibly closed by the remote host.
+	
+2025-11-03 18:58:22.603 -05 [43884] LOG:  no se pudo recibir datos del cliente: An existing connection was forcibly closed by the remote host.
+	
+2025-11-03 18:58:22.664 -05 [39784] LOG:  no se pudo recibir datos del cliente: An existing connection was forcibly closed by the remote host.
+	
+2025-11-03 18:58:22.714 -05 [15412] LOG:  no se pudo recibir datos del cliente: An existing connection was forcibly closed by the remote host.
+	
+2025-11-03 18:58:36.508 -05 [15496] LOG:  no se pudo recibir datos del cliente: An existing connection was forcibly closed by the remote host.
+	
+2025-11-03 18:58:36.574 -05 [38480] LOG:  no se pudo recibir datos del cliente: An existing connection was forcibly closed by the remote host.
+	
+2025-11-03 18:58:36.608 -05 [32052] LOG:  no se pudo recibir datos del cliente: An existing connection was forcibly closed by the remote host.
+	
+2025-11-03 19:00:08.954 -05 [34780] LOG:  empezando checkpoint: time
+2025-11-03 19:00:10.915 -05 [34780] LOG:  checkpoint completo: escritos 18 búfers (0.1%); 0 archivos WAL añadidos, 0 eliminados, 0 reciclados; write=1.914 s, sync=0.026 s, total=1.962 s; archivos sincronizados=11, más largo=0.004 s, promedio=0.003 s; distancia=125 kB, estimación=582 kB; lsn=0/83A2810, lsn de redo=0/83A27D8
+2025-11-03 19:05:08.928 -05 [34780] LOG:  empezando checkpoint: time
+2025-11-03 19:05:10.055 -05 [34780] LOG:  checkpoint completo: escritos 11 búfers (0.1%); 0 archivos WAL añadidos, 0 eliminados, 0 reciclados; write=1.092 s, sync=0.019 s, total=1.128 s; archivos sincronizados=9, más largo=0.004 s, promedio=0.003 s; distancia=12 kB, estimación=525 kB; lsn=0/83A59D8, lsn de redo=0/83A59A0
+2025-11-03 19:22:01.920 -05 [29908] LOG:  no se pudo recibir datos del cliente: An existing connection was forcibly closed by the remote host.
+	
+2025-11-03 19:22:01.942 -05 [40540] LOG:  no se pudo recibir datos del cliente: An existing connection was forcibly closed by the remote host.
+	
+2025-11-03 19:22:01.990 -05 [28072] LOG:  no se pudo recibir datos del cliente: An existing connection was forcibly closed by the remote host.
+	
+2025-11-03 19:22:09.190 -05 [44084] LOG:  no se pudo recibir datos del cliente: An existing connection was forcibly closed by the remote host.
+	
+2025-11-03 19:22:09.238 -05 [44148] LOG:  no se pudo recibir datos del cliente: An existing connection was forcibly closed by the remote host.
+	
+2025-11-03 19:22:09.284 -05 [29972] LOG:  no se pudo recibir datos del cliente: An existing connection was forcibly closed by the remote host.
+	
+2025-11-03 19:22:23.999 -05 [21912] LOG:  no se pudo recibir datos del cliente: An existing connection was forcibly closed by the remote host.
+	
+2025-11-03 19:22:24.067 -05 [25176] LOG:  no se pudo recibir datos del cliente: An existing connection was forcibly closed by the remote host.
+	
+2025-11-03 19:22:24.125 -05 [28448] LOG:  no se pudo recibir datos del cliente: An existing connection was forcibly closed by the remote host.
+	
+2025-11-03 19:22:30.498 -05 [46220] LOG:  no se pudo recibir datos del cliente: An existing connection was forcibly closed by the remote host.
+	
+2025-11-03 19:22:30.825 -05 [31420] ERROR:  error de sintaxis en o cerca de «\» en carácter 13
+2025-11-03 19:22:30.825 -05 [31420] SENTENCIA:  ALTER TABLE \"pos\".\"PosSession\" ADD COLUMN \"closedById\" TEXT;
+	ALTER TABLE \"pos\".\"PosSession\" ADD COLUMN \"closingCashMovements\" JSONB;
+	ALTER TABLE \"pos\".\"PosSession\" ADD COLUMN \"paymentsBreakdown\" JSONB;
+	ALTER TABLE \"pos\".\"PosSession\" ADD COLUMN \"netSales\" DECIMAL(14,2);
+	ALTER TABLE \"pos\".\"PosSession\" ADD COLUMN \"taxTotal\" DECIMAL(14,2);
+	ALTER TABLE \"pos\".\"PosSession\" ADD COLUMN \"refundTotal\" DECIMAL(14,2);
+	ALTER TABLE \"pos\".\"PosSession\" ADD COLUMN \"forceClosedReason\" TEXT;
+	
+	ALTER TABLE \"pos\".\"PosSession\"
+	  ADD CONSTRAINT \"PosSession_closedById_fkey\"
+	  FOREIGN KEY (\"closedById\") REFERENCES \"public\".\"User\"(\"id\") ON DELETE SET NULL ON UPDATE CASCADE;
+	
+	CREATE INDEX \"PosSession_openedAt_idx\" ON \"pos\".\"PosSession\" (\"openedAt\");
+	
+2025-11-03 19:22:30.841 -05 [31420] LOG:  no se pudo recibir datos del cliente: An existing connection was forcibly closed by the remote host.
+	
+2025-11-03 19:22:49.497 -05 [3148] LOG:  no se pudo recibir datos del cliente: An existing connection was forcibly closed by the remote host.
+	
+2025-11-03 19:22:49.683 -05 [32996] LOG:  no se pudo recibir datos del cliente: An existing connection was forcibly closed by the remote host.
+	
+2025-11-03 19:22:56.829 -05 [11152] LOG:  no se pudo recibir datos del cliente: An existing connection was forcibly closed by the remote host.
+	
+2025-11-03 19:23:04.272 -05 [46152] LOG:  no se pudo recibir datos del cliente: An established connection was aborted by the software in your host machine.
+	
+2025-11-03 19:23:04.449 -05 [25852] ERROR:  error de sintaxis en o cerca de «\» en carácter 13
+2025-11-03 19:23:04.449 -05 [25852] SENTENCIA:  ALTER TABLE \"pos\".\"PosSession\" ADD COLUMN \"closedById\" TEXT;
+	ALTER TABLE \"pos\".\"PosSession\" ADD COLUMN \"closingCashMovements\" JSONB;
+	ALTER TABLE \"pos\".\"PosSession\" ADD COLUMN \"paymentsBreakdown\" JSONB;
+	ALTER TABLE \"pos\".\"PosSession\" ADD COLUMN \"netSales\" DECIMAL(14,2);
+	ALTER TABLE \"pos\".\"PosSession\" ADD COLUMN \"taxTotal\" DECIMAL(14,2);
+	ALTER TABLE \"pos\".\"PosSession\" ADD COLUMN \"refundTotal\" DECIMAL(14,2);
+	ALTER TABLE \"pos\".\"PosSession\" ADD COLUMN \"forceClosedReason\" TEXT;
+	
+	ALTER TABLE \"pos\".\"PosSession\"
+	  ADD CONSTRAINT \"PosSession_closedById_fkey\"
+	  FOREIGN KEY (\"closedById\") REFERENCES \"public\".\"User\"(\"id\") ON DELETE SET NULL ON UPDATE CASCADE;
+	
+	CREATE INDEX \"PosSession_openedAt_idx\" ON \"pos\".\"PosSession\" (\"openedAt\");
+	
+	
+2025-11-03 19:23:04.456 -05 [25852] LOG:  no se pudo recibir datos del cliente: An existing connection was forcibly closed by the remote host.
+	
+2025-11-03 19:23:29.958 -05 [27420] LOG:  no se pudo recibir datos del cliente: An established connection was aborted by the software in your host machine.
+	
+2025-11-03 19:23:30.122 -05 [35928] LOG:  no se pudo recibir datos del cliente: An existing connection was forcibly closed by the remote host.
+	
+2025-11-03 19:23:37.942 -05 [32300] LOG:  no se pudo recibir datos del cliente: An existing connection was forcibly closed by the remote host.
+	
+2025-11-03 19:23:38.188 -05 [45004] LOG:  no se pudo recibir datos del cliente: An existing connection was forcibly closed by the remote host.
+	
+2025-11-03 19:25:08.085 -05 [34780] LOG:  empezando checkpoint: time
+2025-11-03 19:25:13.517 -05 [34780] LOG:  checkpoint completo: escritos 50 búfers (0.3%); 0 archivos WAL añadidos, 0 eliminados, 0 reciclados; write=5.347 s, sync=0.066 s, total=5.432 s; archivos sincronizados=33, más largo=0.004 s, promedio=0.002 s; distancia=212 kB, estimación=494 kB; lsn=0/83DACF0, lsn de redo=0/83DACB8
+2025-11-03 19:30:08.528 -05 [34780] LOG:  empezando checkpoint: time
+2025-11-03 19:30:09.326 -05 [34780] LOG:  checkpoint completo: escritos 7 búfers (0.0%); 0 archivos WAL añadidos, 0 eliminados, 0 reciclados; write=0.767 s, sync=0.015 s, total=0.799 s; archivos sincronizados=7, más largo=0.003 s, promedio=0.003 s; distancia=4 kB, estimación=445 kB; lsn=0/83DBEB0, lsn de redo=0/83DBE78
+2025-11-03 19:50:08.357 -05 [34780] LOG:  empezando checkpoint: time
+2025-11-03 19:50:11.922 -05 [34780] LOG:  checkpoint completo: escritos 33 búfers (0.2%); 0 archivos WAL añadidos, 0 eliminados, 0 reciclados; write=3.483 s, sync=0.064 s, total=3.567 s; archivos sincronizados=33, más largo=0.003 s, promedio=0.002 s; distancia=38 kB, estimación=404 kB; lsn=0/83E56D0, lsn de redo=0/83E5698
+2025-11-03 19:55:08.933 -05 [34780] LOG:  empezando checkpoint: time
+2025-11-03 19:55:12.424 -05 [34780] LOG:  checkpoint completo: escritos 32 búfers (0.2%); 0 archivos WAL añadidos, 0 eliminados, 0 reciclados; write=3.392 s, sync=0.066 s, total=3.491 s; archivos sincronizados=32, más largo=0.004 s, promedio=0.003 s; distancia=40 kB, estimación=368 kB; lsn=0/83EFAC0, lsn de redo=0/83EFA88
+2025-11-03 20:10:08.446 -05 [34780] LOG:  empezando checkpoint: time
+2025-11-03 20:10:11.912 -05 [34780] LOG:  checkpoint completo: escritos 32 búfers (0.2%); 0 archivos WAL añadidos, 0 eliminados, 0 reciclados; write=3.386 s, sync=0.064 s, total=3.466 s; archivos sincronizados=32, más largo=0.005 s, promedio=0.002 s; distancia=46 kB, estimación=335 kB; lsn=0/83FB400, lsn de redo=0/83FB3C8
+2025-11-03 20:45:08.971 -05 [34780] LOG:  empezando checkpoint: time
+2025-11-03 20:45:09.654 -05 [34780] LOG:  checkpoint completo: escritos 7 búfers (0.0%); 0 archivos WAL añadidos, 0 eliminados, 0 reciclados; write=0.667 s, sync=0.005 s, total=0.683 s; archivos sincronizados=7, más largo=0.002 s, promedio=0.001 s; distancia=11 kB, estimación=303 kB; lsn=0/83FE030, lsn de redo=0/83FDFE0
+2025-11-03 20:47:08.869 -05 [36576] LOG:  no se pudo recibir datos del cliente: An existing connection was forcibly closed by the remote host.
+	
+2025-11-03 20:47:08.869 -05 [10516] LOG:  no se pudo recibir datos del cliente: An existing connection was forcibly closed by the remote host.
+	
+2025-11-03 20:47:08.869 -05 [31372] LOG:  no se pudo recibir datos del cliente: An existing connection was forcibly closed by the remote host.
+	
+2025-11-03 20:47:08.869 -05 [12224] LOG:  no se pudo recibir datos del cliente: An existing connection was forcibly closed by the remote host.
+	
+2025-11-03 20:47:08.870 -05 [6624] LOG:  no se pudo recibir datos del cliente: An existing connection was forcibly closed by the remote host.
+	
+2025-11-03 20:48:47.015 -05 [32816] LOG:  no se pudo recibir datos del cliente: An existing connection was forcibly closed by the remote host.
+	
+2025-11-03 20:50:08.685 -05 [34780] LOG:  empezando checkpoint: time
+2025-11-03 20:50:10.130 -05 [34780] LOG:  checkpoint completo: escritos 14 búfers (0.1%); 0 archivos WAL añadidos, 0 eliminados, 0 reciclados; write=1.426 s, sync=0.009 s, total=1.445 s; archivos sincronizados=12, más largo=0.002 s, promedio=0.001 s; distancia=12 kB, estimación=274 kB; lsn=0/84013B8, lsn de redo=0/8401380
+2025-11-03 21:12:34.682 -05 [20420] LOG:  no se pudo recibir datos del cliente: An existing connection was forcibly closed by the remote host.
+	
+2025-11-03 21:15:08.244 -05 [34780] LOG:  empezando checkpoint: time
+2025-11-03 21:15:09.472 -05 [34780] LOG:  checkpoint completo: escritos 12 búfers (0.1%); 0 archivos WAL añadidos, 0 eliminados, 0 reciclados; write=1.212 s, sync=0.008 s, total=1.228 s; archivos sincronizados=9, más largo=0.003 s, promedio=0.001 s; distancia=30 kB, estimación=249 kB; lsn=0/8408C80, lsn de redo=0/8408C48
+2025-11-03 21:15:26.317 -05 [10432] LOG:  no se pudo recibir datos del cliente: An existing connection was forcibly closed by the remote host.
+	
+2025-11-03 21:16:42.072 -05 [25716] LOG:  no se pudo recibir datos del cliente: An existing connection was forcibly closed by the remote host.
+	
+2025-11-03 21:16:42.072 -05 [26140] LOG:  no se pudo recibir datos del cliente: An existing connection was forcibly closed by the remote host.
+	
+2025-11-03 21:16:42.072 -05 [22020] LOG:  no se pudo recibir datos del cliente: An existing connection was forcibly closed by the remote host.
+	
+2025-11-03 21:16:42.072 -05 [26696] LOG:  no se pudo recibir datos del cliente: An existing connection was forcibly closed by the remote host.
+	
+2025-11-03 21:20:08.494 -05 [34780] LOG:  empezando checkpoint: time
+2025-11-03 21:20:09.925 -05 [34780] LOG:  checkpoint completo: escritos 14 búfers (0.1%); 0 archivos WAL añadidos, 0 eliminados, 0 reciclados; write=1.417 s, sync=0.008 s, total=1.432 s; archivos sincronizados=10, más largo=0.002 s, promedio=0.001 s; distancia=43 kB, estimación=229 kB; lsn=0/8413C00, lsn de redo=0/8413BC8
+2025-11-03 21:25:08.944 -05 [34780] LOG:  empezando checkpoint: time
+2025-11-03 21:25:09.610 -05 [34780] LOG:  checkpoint completo: escritos 7 búfers (0.0%); 0 archivos WAL añadidos, 0 eliminados, 0 reciclados; write=0.654 s, sync=0.004 s, total=0.666 s; archivos sincronizados=5, más largo=0.002 s, promedio=0.001 s; distancia=24 kB, estimación=208 kB; lsn=0/8419EE0, lsn de redo=0/8419EA8
+2025-11-03 21:30:08.626 -05 [34780] LOG:  empezando checkpoint: time
+2025-11-03 21:30:09.307 -05 [34780] LOG:  checkpoint completo: escritos 7 búfers (0.0%); 0 archivos WAL añadidos, 0 eliminados, 0 reciclados; write=0.663 s, sync=0.006 s, total=0.681 s; archivos sincronizados=7, más largo=0.002 s, promedio=0.001 s; distancia=11 kB, estimación=189 kB; lsn=0/841CB70, lsn de redo=0/841CB38
+2025-11-03 21:30:21.773 -05 [34572] LOG:  no se pudo recibir datos del cliente: An existing connection was forcibly closed by the remote host.
+	
+2025-11-03 21:30:35.774 -05 [34772] LOG:  no se pudo recibir datos del cliente: An existing connection was forcibly closed by the remote host.
+	
+2025-11-03 21:30:35.777 -05 [26736] LOG:  no se pudo recibir datos del cliente: An existing connection was forcibly closed by the remote host.
+	
+2025-11-03 21:30:35.780 -05 [38116] LOG:  no se pudo recibir datos del cliente: An existing connection was forcibly closed by the remote host.
+	
+2025-11-03 21:30:35.780 -05 [46332] LOG:  no se pudo recibir datos del cliente: An existing connection was forcibly closed by the remote host.
+	
+2025-11-03 21:30:35.780 -05 [29628] LOG:  no se pudo recibir datos del cliente: An existing connection was forcibly closed by the remote host.
+	
+2025-11-03 21:33:01.801 -05 [6988] LOG:  no se pudo recibir datos del cliente: An existing connection was forcibly closed by the remote host.
+	
+2025-11-03 21:33:30.712 -05 [23688] LOG:  no se pudo recibir datos del cliente: An existing connection was forcibly closed by the remote host.
+	
+2025-11-03 21:35:08.328 -05 [34780] LOG:  empezando checkpoint: time
+2025-11-03 21:35:09.469 -05 [34780] LOG:  checkpoint completo: escritos 11 búfers (0.1%); 0 archivos WAL añadidos, 0 eliminados, 0 reciclados; write=1.100 s, sync=0.021 s, total=1.142 s; archivos sincronizados=9, más largo=0.004 s, promedio=0.003 s; distancia=56 kB, estimación=175 kB; lsn=0/842ABE0, lsn de redo=0/842ABA8
+2025-11-03 21:50:08.533 -05 [34780] LOG:  empezando checkpoint: time
+2025-11-03 21:50:09.436 -05 [34780] LOG:  checkpoint completo: escritos 9 búfers (0.1%); 0 archivos WAL añadidos, 0 eliminados, 0 reciclados; write=0.888 s, sync=0.007 s, total=0.903 s; archivos sincronizados=9, más largo=0.002 s, promedio=0.001 s; distancia=15 kB, estimación=159 kB; lsn=0/842EB88, lsn de redo=0/842EB50
+2025-11-03 22:40:08.543 -05 [34780] LOG:  empezando checkpoint: time
+2025-11-03 22:40:09.216 -05 [34780] LOG:  checkpoint completo: escritos 7 búfers (0.0%); 0 archivos WAL añadidos, 0 eliminados, 0 reciclados; write=0.651 s, sync=0.006 s, total=0.676 s; archivos sincronizados=7, más largo=0.002 s, promedio=0.001 s; distancia=16 kB, estimación=145 kB; lsn=0/8432C68, lsn de redo=0/8432C30
+2025-11-03 23:05:08.265 -05 [34780] LOG:  empezando checkpoint: time
+2025-11-03 23:05:11.235 -05 [34780] LOG:  checkpoint completo: escritos 28 búfers (0.2%); 0 archivos WAL añadidos, 0 eliminados, 0 reciclados; write=2.944 s, sync=0.015 s, total=2.971 s; archivos sincronizados=28, más largo=0.003 s, promedio=0.001 s; distancia=41 kB, estimación=135 kB; lsn=0/843D350, lsn de redo=0/843D318
+2025-11-03 23:08:53.407 -05 [26608] LOG:  no se pudo recibir datos del cliente: An existing connection was forcibly closed by the remote host.
+	
+2025-11-03 23:08:53.433 -05 [38008] LOG:  no se pudo recibir datos del cliente: An existing connection was forcibly closed by the remote host.
+	
+2025-11-03 23:08:53.553 -05 [39204] LOG:  no se pudo recibir datos del cliente: An existing connection was forcibly closed by the remote host.
+	
+2025-11-03 23:09:01.378 -05 [30272] LOG:  no se pudo recibir datos del cliente: An existing connection was forcibly closed by the remote host.
+	
+2025-11-03 23:09:01.396 -05 [46776] LOG:  no se pudo recibir datos del cliente: An existing connection was forcibly closed by the remote host.
+	
+2025-11-03 23:09:01.430 -05 [20412] LOG:  no se pudo recibir datos del cliente: An existing connection was forcibly closed by the remote host.
+	
+2025-11-03 23:10:08.252 -05 [34780] LOG:  empezando checkpoint: time
+2025-11-03 23:10:09.369 -05 [34780] LOG:  checkpoint completo: escritos 11 búfers (0.1%); 0 archivos WAL añadidos, 0 eliminados, 0 reciclados; write=1.102 s, sync=0.006 s, total=1.118 s; archivos sincronizados=7, más largo=0.002 s, promedio=0.001 s; distancia=58 kB, estimación=127 kB; lsn=0/844BE18, lsn de redo=0/844BDE0
+2025-11-03 23:12:00.803 -05 [31768] LOG:  no se pudo recibir datos del cliente: An existing connection was forcibly closed by the remote host.
+	
+2025-11-03 23:12:00.803 -05 [36744] LOG:  no se pudo recibir datos del cliente: An existing connection was forcibly closed by the remote host.
+	
+2025-11-03 23:12:00.803 -05 [45424] LOG:  no se pudo recibir datos del cliente: An existing connection was forcibly closed by the remote host.
+	
+2025-11-03 23:12:00.803 -05 [38932] LOG:  no se pudo recibir datos del cliente: An existing connection was forcibly closed by the remote host.
+	
+2025-11-03 23:15:08.380 -05 [34780] LOG:  empezando checkpoint: time
+2025-11-03 23:15:09.344 -05 [34780] LOG:  checkpoint completo: escritos 9 búfers (0.1%); 0 archivos WAL añadidos, 0 eliminados, 0 reciclados; write=0.946 s, sync=0.006 s, total=0.964 s; archivos sincronizados=5, más largo=0.003 s, promedio=0.002 s; distancia=19 kB, estimación=116 kB; lsn=0/8450C50, lsn de redo=0/8450C18
+2025-11-03 23:15:32.842 -05 [47008] LOG:  no se pudo recibir datos del cliente: An existing connection was forcibly closed by the remote host.
+	
+2025-11-03 23:15:32.866 -05 [36984] LOG:  no se pudo recibir datos del cliente: An existing connection was forcibly closed by the remote host.
+	
+2025-11-03 23:15:32.888 -05 [14812] LOG:  no se pudo recibir datos del cliente: An existing connection was forcibly closed by the remote host.
+	
+2025-11-03 23:18:23.421 -05 [26340] LOG:  no se pudo recibir datos del cliente: An existing connection was forcibly closed by the remote host.
+	
+2025-11-03 23:18:23.422 -05 [4728] LOG:  no se pudo recibir datos del cliente: An existing connection was forcibly closed by the remote host.
+	
+2025-11-03 23:18:23.422 -05 [26496] LOG:  no se pudo recibir datos del cliente: An existing connection was forcibly closed by the remote host.
+	
+2025-11-03 23:18:23.422 -05 [24912] LOG:  no se pudo recibir datos del cliente: An existing connection was forcibly closed by the remote host.
+	
+2025-11-03 23:20:08.355 -05 [34780] LOG:  empezando checkpoint: time
+2025-11-03 23:20:09.016 -05 [34780] LOG:  checkpoint completo: escritos 7 búfers (0.0%); 0 archivos WAL añadidos, 0 eliminados, 0 reciclados; write=0.650 s, sync=0.004 s, total=0.661 s; archivos sincronizados=5, más largo=0.002 s, promedio=0.001 s; distancia=30 kB, estimación=108 kB; lsn=0/8458760, lsn de redo=0/8458728
+2025-11-03 23:21:53.886 -05 [29500] LOG:  no se pudo recibir datos del cliente: An existing connection was forcibly closed by the remote host.
+	
+2025-11-03 23:21:53.886 -05 [16344] LOG:  no se pudo recibir datos del cliente: An existing connection was forcibly closed by the remote host.
+	
+2025-11-03 23:21:53.886 -05 [17244] LOG:  no se pudo recibir datos del cliente: An existing connection was forcibly closed by the remote host.
+	
+2025-11-03 23:25:08.020 -05 [34780] LOG:  empezando checkpoint: time
+2025-11-03 23:25:08.804 -05 [34780] LOG:  checkpoint completo: escritos 8 búfers (0.0%); 0 archivos WAL añadidos, 0 eliminados, 0 reciclados; write=0.772 s, sync=0.004 s, total=0.784 s; archivos sincronizados=6, más largo=0.001 s, promedio=0.001 s; distancia=33 kB, estimación=100 kB; lsn=0/8460C58, lsn de redo=0/8460C20
+2025-11-03 23:59:48.335 -05 [16184] LOG:  no se pudo recibir datos del cliente: An existing connection was forcibly closed by the remote host.
+	
+2025-11-03 23:59:48.367 -05 [44192] LOG:  no se pudo recibir datos del cliente: An existing connection was forcibly closed by the remote host.
+	
+2025-11-03 23:59:48.388 -05 [44600] LOG:  no se pudo recibir datos del cliente: An existing connection was forcibly closed by the remote host.
+	
+2025-11-04 00:00:08.165 -05 [17336] LOG:  no se pudo recibir datos del cliente: An existing connection was forcibly closed by the remote host.
+	
+2025-11-04 00:00:08.209 -05 [16052] LOG:  no se pudo recibir datos del cliente: An existing connection was forcibly closed by the remote host.
+	
+2025-11-04 00:00:08.374 -05 [9796] LOG:  no se pudo recibir datos del cliente: An existing connection was forcibly closed by the remote host.
+	
+2025-11-04 00:00:08.860 -05 [34780] LOG:  empezando checkpoint: time
+2025-11-04 00:00:09.461 -05 [34780] LOG:  checkpoint completo: escritos 6 búfers (0.0%); 0 archivos WAL añadidos, 0 eliminados, 0 reciclados; write=0.584 s, sync=0.005 s, total=0.602 s; archivos sincronizados=4, más largo=0.002 s, promedio=0.001 s; distancia=25 kB, estimación=93 kB; lsn=0/84670C0, lsn de redo=0/8467088
+2025-11-04 00:00:25.233 -05 [42544] LOG:  no se pudo recibir datos del cliente: An existing connection was forcibly closed by the remote host.
+	
+2025-11-04 00:00:25.263 -05 [19360] LOG:  no se pudo recibir datos del cliente: An existing connection was forcibly closed by the remote host.
+	
+2025-11-04 00:00:25.290 -05 [10760] LOG:  no se pudo recibir datos del cliente: An existing connection was forcibly closed by the remote host.
+	
+2025-11-04 00:00:36.328 -05 [14604] LOG:  no se pudo recibir datos del cliente: An existing connection was forcibly closed by the remote host.
+	
+2025-11-04 00:00:36.358 -05 [35848] LOG:  no se pudo recibir datos del cliente: An existing connection was forcibly closed by the remote host.
+	
+2025-11-04 00:00:36.419 -05 [18688] LOG:  no se pudo recibir datos del cliente: An existing connection was forcibly closed by the remote host.
+	
+2025-11-04 00:00:57.967 -05 [29980] LOG:  no se pudo recibir datos del cliente: An existing connection was forcibly closed by the remote host.
+	
+2025-11-04 00:00:57.996 -05 [21752] LOG:  no se pudo recibir datos del cliente: An existing connection was forcibly closed by the remote host.
+	
+2025-11-04 00:00:58.030 -05 [31700] LOG:  no se pudo recibir datos del cliente: An existing connection was forcibly closed by the remote host.
+	
+2025-11-04 00:01:12.592 -05 [3556] LOG:  no se pudo recibir datos del cliente: An existing connection was forcibly closed by the remote host.
+	
+2025-11-04 00:01:12.626 -05 [26912] LOG:  no se pudo recibir datos del cliente: An existing connection was forcibly closed by the remote host.
+	
+2025-11-04 00:01:12.645 -05 [28668] LOG:  no se pudo recibir datos del cliente: An existing connection was forcibly closed by the remote host.
+	
+2025-11-04 00:05:08.473 -05 [34780] LOG:  empezando checkpoint: time
+2025-11-04 00:05:09.477 -05 [34780] LOG:  checkpoint completo: escritos 10 búfers (0.1%); 0 archivos WAL añadidos, 0 eliminados, 0 reciclados; write=0.988 s, sync=0.006 s, total=1.004 s; archivos sincronizados=6, más largo=0.002 s, promedio=0.001 s; distancia=81 kB, estimación=91 kB; lsn=0/847B738, lsn de redo=0/847B700
+2025-11-04 00:22:55.115 -05 [21856] LOG:  no se pudo recibir datos del cliente: An existing connection was forcibly closed by the remote host.
+	
+2025-11-04 00:22:55.359 -05 [19292] LOG:  no se pudo recibir datos del cliente: An existing connection was forcibly closed by the remote host.
+	
+2025-11-04 00:25:08.526 -05 [34780] LOG:  empezando checkpoint: time
+2025-11-04 00:25:09.987 -05 [34780] LOG:  checkpoint completo: escritos 14 búfers (0.1%); 0 archivos WAL añadidos, 0 eliminados, 0 reciclados; write=1.436 s, sync=0.012 s, total=1.462 s; archivos sincronizados=13, más largo=0.005 s, promedio=0.001 s; distancia=61 kB, estimación=88 kB; lsn=0/848AF00, lsn de redo=0/848AEC8
+2025-11-04 00:40:25.912 -05 [43184] LOG:  no se pudo recibir datos del cliente: An existing connection was forcibly closed by the remote host.
+	
+2025-11-04 00:40:27.612 -05 [29112] ERROR:  no existe el esquema «pos»
+2025-11-04 00:40:27.612 -05 [29112] SENTENCIA:  ALTER TABLE "pos"."PosSession" ADD COLUMN "closedById" TEXT;
+	ALTER TABLE "pos"."PosSession" ADD COLUMN "closingCashMovements" JSONB;
+	ALTER TABLE "pos"."PosSession" ADD COLUMN "paymentsBreakdown" JSONB;
+	ALTER TABLE "pos"."PosSession" ADD COLUMN "netSales" DECIMAL(14,2);
+	ALTER TABLE "pos"."PosSession" ADD COLUMN "taxTotal" DECIMAL(14,2);
+	ALTER TABLE "pos"."PosSession" ADD COLUMN "refundTotal" DECIMAL(14,2);
+	ALTER TABLE "pos"."PosSession" ADD COLUMN "forceClosedReason" TEXT;
+	
+	ALTER TABLE "pos"."PosSession"
+	  ADD CONSTRAINT "PosSession_closedById_fkey"
+	  FOREIGN KEY ("closedById") REFERENCES "public"."User"("id") ON DELETE SET NULL ON UPDATE CASCADE;
+	
+	CREATE INDEX "PosSession_openedAt_idx" ON "pos"."PosSession" ("openedAt");
+	
+	
+	
+2025-11-04 00:40:27.618 -05 [34780] LOG:  empezando checkpoint: immediate force wait
+2025-11-04 00:40:27.650 -05 [34780] LOG:  checkpoint completo: escritos 7 búfers (0.0%); 0 archivos WAL añadidos, 0 eliminados, 0 reciclados; write=0.010 s, sync=0.006 s, total=0.033 s; archivos sincronizados=7, más largo=0.002 s, promedio=0.001 s; distancia=4605 kB, estimación=4605 kB; lsn=0/890A390, lsn de redo=0/890A358
+2025-11-04 00:40:27.943 -05 [39832] LOG:  no se pudo recibir datos del cliente: An existing connection was forcibly closed by the remote host.
+	
+2025-11-04 00:41:05.308 -05 [41288] LOG:  no se pudo recibir datos del cliente: An established connection was aborted by the software in your host machine.
+	
+2025-11-04 00:41:05.487 -05 [35904] ERROR:  no existe el tipo «pos.PaymentMethod» en carácter 334
+2025-11-04 00:41:05.487 -05 [35904] SENTENCIA:  -- Add refunds breakdown column to POS sessions
+	ALTER TABLE "pos"."PosSession"
+	  ADD COLUMN "refundsBreakdown" JSONB;
+	
+	-- Create table for POS returns
+	CREATE TABLE "pos"."PosReturn" (
+	  "id" UUID NOT NULL DEFAULT gen_random_uuid(),
+	  "sessionId" UUID NOT NULL,
+	  "saleId" UUID NOT NULL,
+	  "cashierId" UUID NOT NULL,
+	  "refundMethod" "pos"."PaymentMethod" NOT NULL,
+	  "refundAmount" NUMERIC(14, 2) NOT NULL,
+	  "netAmount" NUMERIC(14, 2) NOT NULL,
+	  "taxAmount" NUMERIC(14, 2) NOT NULL,
+	  "note" TEXT,
+	  "reference" TEXT,
+	  "createdAt" TIMESTAMPTZ NOT NULL DEFAULT CURRENT_TIMESTAMP,
+	  CONSTRAINT "PosReturn_pkey" PRIMARY KEY ("id")
+	);
+	
+	CREATE INDEX "PosReturn_sessionId_idx" ON "pos"."PosReturn" ("sessionId");
+	CREATE INDEX "PosReturn_saleId_idx" ON "pos"."PosReturn" ("saleId");
+	CREATE INDEX "PosReturn_cashierId_idx" ON "pos"."PosReturn" ("cashierId");
+	
+	ALTER TABLE "pos"."PosReturn"
+	  ADD CONSTRAINT "PosReturn_sessionId_fkey" FOREIGN KEY ("sessionId") REFERENCES "pos"."PosSession"("id") ON UPDATE CASCADE ON DELETE RESTRICT;
+	ALTER TABLE "pos"."PosReturn"
+	  ADD CONSTRAINT "PosReturn_saleId_fkey" FOREIGN KEY ("saleId") REFERENCES "pos"."PosSale"("id") ON UPDATE CASCADE ON DELETE RESTRICT;
+	ALTER TABLE "pos"."PosReturn"
+	  ADD CONSTRAINT "PosReturn_cashierId_fkey" FOREIGN KEY ("cashierId") REFERENCES "public"."User"("id") ON UPDATE CASCADE ON DELETE RESTRICT;
+	
+	-- Create table for POS return items
+	CREATE TABLE "pos"."PosReturnItem" (
+	  "id" UUID NOT NULL DEFAULT gen_random_uuid(),
+	  "returnId" UUID NOT NULL,
+	  "saleItemId" UUID NOT NULL,
+	  "quantity" INTEGER NOT NULL,
+	  "unitNet" NUMERIC(12, 4) NOT NULL,
+	  "lineNet" NUMERIC(14, 2) NOT NULL,
+	  "lineTax" NUMERIC(14, 2) NOT NULL,
+	  "lineTotal" NUMERIC(14, 2) NOT NULL,
+	  CONSTRAINT "PosReturnItem_pkey" PRIMARY KEY ("id")
+	);
+	
+	CREATE INDEX "PosReturnItem_returnId_idx" ON "pos"."PosReturnItem" ("returnId");
+	CREATE INDEX "PosReturnItem_saleItemId_idx" ON "pos"."PosReturnItem" ("saleItemId");
+	
+	ALTER TABLE "pos"."PosReturnItem"
+	  ADD CONSTRAINT "PosReturnItem_returnId_fkey" FOREIGN KEY ("returnId") REFERENCES "pos"."PosReturn"("id") ON UPDATE CASCADE ON DELETE CASCADE;
+	ALTER TABLE "pos"."PosReturnItem"
+	  ADD CONSTRAINT "PosReturnItem_saleItemId_fkey" FOREIGN KEY ("saleItemId") REFERENCES "pos"."PosSaleItem"("id") ON UPDATE CASCADE ON DELETE RESTRICT;
+	
+2025-11-04 00:41:05.492 -05 [35904] LOG:  no se pudo recibir datos del cliente: An existing connection was forcibly closed by the remote host.
+	
+2025-11-04 00:41:34.204 -05 [37452] LOG:  no se pudo recibir datos del cliente: An existing connection was forcibly closed by the remote host.
+	
+2025-11-04 00:41:34.507 -05 [20980] LOG:  no se pudo recibir datos del cliente: An existing connection was forcibly closed by the remote host.
+	
+2025-11-04 00:41:45.261 -05 [31708] LOG:  no se pudo recibir datos del cliente: An existing connection was forcibly closed by the remote host.
+	
+2025-11-04 00:41:45.535 -05 [27032] LOG:  no se pudo recibir datos del cliente: An existing connection was forcibly closed by the remote host.
+	
+2025-11-04 00:41:56.623 -05 [22360] LOG:  no se pudo recibir datos del cliente: An existing connection was forcibly closed by the remote host.
+	
+2025-11-04 00:41:56.891 -05 [13272] ERROR:  error de sintaxis en o cerca de «NOT» en carácter 979
+2025-11-04 00:41:56.891 -05 [13272] SENTENCIA:  -- Add refunds breakdown column to POS sessions
+	ALTER TABLE "pos"."PosSession"
+	  ADD COLUMN IF NOT EXISTS "refundsBreakdown" JSONB;
+	
+	-- Create table for POS returns
+	CREATE TABLE IF NOT EXISTS "pos"."PosReturn" (
+	  "id" UUID NOT NULL DEFAULT gen_random_uuid(),
+	  "sessionId" UUID NOT NULL,
+	  "saleId" UUID NOT NULL,
+	  "cashierId" UUID NOT NULL,
+	  "refundMethod" "public"."PaymentMethod" NOT NULL,
+	  "refundAmount" NUMERIC(14, 2) NOT NULL,
+	  "netAmount" NUMERIC(14, 2) NOT NULL,
+	  "taxAmount" NUMERIC(14, 2) NOT NULL,
+	  "note" TEXT,
+	  "reference" TEXT,
+	  "createdAt" TIMESTAMPTZ NOT NULL DEFAULT CURRENT_TIMESTAMP,
+	  CONSTRAINT "PosReturn_pkey" PRIMARY KEY ("id")
+	);
+	
+	CREATE INDEX IF NOT EXISTS "PosReturn_sessionId_idx" ON "pos"."PosReturn" ("sessionId");
+	CREATE INDEX IF NOT EXISTS "PosReturn_saleId_idx" ON "pos"."PosReturn" ("saleId");
+	CREATE INDEX IF NOT EXISTS "PosReturn_cashierId_idx" ON "pos"."PosReturn" ("cashierId");
+	
+	ALTER TABLE "pos"."PosReturn"
+	  ADD CONSTRAINT IF NOT EXISTS "PosReturn_sessionId_fkey" FOREIGN KEY ("sessionId") REFERENCES "pos"."PosSession"("id") ON UPDATE CASCADE ON DELETE RESTRICT;
+	ALTER TABLE "pos"."PosReturn"
+	  ADD CONSTRAINT IF NOT EXISTS "PosReturn_saleId_fkey" FOREIGN KEY ("saleId") REFERENCES "pos"."PosSale"("id") ON UPDATE CASCADE ON DELETE RESTRICT;
+	ALTER TABLE "pos"."PosReturn"
+	  ADD CONSTRAINT IF NOT EXISTS "PosReturn_cashierId_fkey" FOREIGN KEY ("cashierId") REFERENCES "public"."User"("id") ON UPDATE CASCADE ON DELETE RESTRICT;
+	
+	-- Create table for POS return items
+	CREATE TABLE IF NOT EXISTS "pos"."PosReturnItem" (
+	  "id" UUID NOT NULL DEFAULT gen_random_uuid(),
+	  "returnId" UUID NOT NULL,
+	  "saleItemId" UUID NOT NULL,
+	  "quantity" INTEGER NOT NULL,
+	  "unitNet" NUMERIC(12, 4) NOT NULL,
+	  "lineNet" NUMERIC(14, 2) NOT NULL,
+	  "lineTax" NUMERIC(14, 2) NOT NULL,
+	  "lineTotal" NUMERIC(14, 2) NOT NULL,
+	  CONSTRAINT "PosReturnItem_pkey" PRIMARY KEY ("id")
+	);
+	
+	CREATE INDEX IF NOT EXISTS "PosReturnItem_returnId_idx" ON "pos"."PosReturnItem" ("returnId");
+	CREATE INDEX IF NOT EXISTS "PosReturnItem_saleItemId_idx" ON "pos"."PosReturnItem" ("saleItemId");
+	
+	ALTER TABLE "pos"."PosReturnItem"
+	  ADD CONSTRAINT IF NOT EXISTS "PosReturnItem_returnId_fkey" FOREIGN KEY ("returnId") REFERENCES "pos"."PosReturn"("id") ON UPDATE CASCADE ON DELETE CASCADE;
+	ALTER TABLE "pos"."PosReturnItem"
+	  ADD CONSTRAINT IF NOT EXISTS "PosReturnItem_saleItemId_fkey" FOREIGN KEY ("saleItemId") REFERENCES "pos"."PosSaleItem"("id") ON UPDATE CASCADE ON DELETE RESTRICT;
+	
+2025-11-04 00:41:56.905 -05 [13272] LOG:  no se pudo recibir datos del cliente: An existing connection was forcibly closed by the remote host.
+	
+2025-11-04 00:42:28.079 -05 [10432] LOG:  no se pudo recibir datos del cliente: An existing connection was forcibly closed by the remote host.
+	
+2025-11-04 00:42:28.349 -05 [46292] LOG:  no se pudo recibir datos del cliente: An existing connection was forcibly closed by the remote host.
+	
+2025-11-04 00:42:39.815 -05 [33732] LOG:  no se pudo recibir datos del cliente: An existing connection was forcibly closed by the remote host.
+	
+2025-11-04 00:42:40.122 -05 [30424] ERROR:  la restricción de llave foránea «PosReturn_sessionId_fkey» no puede ser implementada
+2025-11-04 00:42:40.122 -05 [30424] DETALLE:  Las columnas llave «sessionId» y «id» son de tipos incompatibles: uuid y text
+2025-11-04 00:42:40.122 -05 [30424] SENTENCIA:  -- Add refunds breakdown column to POS sessions
+	ALTER TABLE "pos"."PosSession"
+	  ADD COLUMN IF NOT EXISTS "refundsBreakdown" JSONB;
+	
+	-- Ensure fresh state if previous attempts partially succeeded
+	DROP TABLE IF EXISTS "pos"."PosReturnItem" CASCADE;
+	DROP TABLE IF EXISTS "pos"."PosReturn" CASCADE;
+	
+	-- Create table for POS returns
+	CREATE TABLE "pos"."PosReturn" (
+	  "id" UUID NOT NULL DEFAULT gen_random_uuid(),
+	  "sessionId" UUID NOT NULL,
+	  "saleId" UUID NOT NULL,
+	  "cashierId" UUID NOT NULL,
+	  "refundMethod" "public"."PaymentMethod" NOT NULL,
+	  "refundAmount" NUMERIC(14, 2) NOT NULL,
+	  "netAmount" NUMERIC(14, 2) NOT NULL,
+	  "taxAmount" NUMERIC(14, 2) NOT NULL,
+	  "note" TEXT,
+	  "reference" TEXT,
+	  "createdAt" TIMESTAMPTZ NOT NULL DEFAULT CURRENT_TIMESTAMP,
+	  CONSTRAINT "PosReturn_pkey" PRIMARY KEY ("id"),
+	  CONSTRAINT "PosReturn_sessionId_fkey" FOREIGN KEY ("sessionId") REFERENCES "pos"."PosSession"("id") ON UPDATE CASCADE ON DELETE RESTRICT,
+	  CONSTRAINT "PosReturn_saleId_fkey" FOREIGN KEY ("saleId") REFERENCES "pos"."PosSale"("id") ON UPDATE CASCADE ON DELETE RESTRICT,
+	  CONSTRAINT "PosReturn_cashierId_fkey" FOREIGN KEY ("cashierId") REFERENCES "public"."User"("id") ON UPDATE CASCADE ON DELETE RESTRICT
+	);
+	
+	CREATE INDEX "PosReturn_sessionId_idx" ON "pos"."PosReturn" ("sessionId");
+	CREATE INDEX "PosReturn_saleId_idx" ON "pos"."PosReturn" ("saleId");
+	CREATE INDEX "PosReturn_cashierId_idx" ON "pos"."PosReturn" ("cashierId");
+	
+	-- Create table for POS return items
+	CREATE TABLE "pos"."PosReturnItem" (
+	  "id" UUID NOT NULL DEFAULT gen_random_uuid(),
+	  "returnId" UUID NOT NULL,
+	  "saleItemId" UUID NOT NULL,
+	  "quantity" INTEGER NOT NULL,
+	  "unitNet" NUMERIC(12, 4) NOT NULL,
+	  "lineNet" NUMERIC(14, 2) NOT NULL,
+	  "lineTax" NUMERIC(14, 2) NOT NULL,
+	  "lineTotal" NUMERIC(14, 2) NOT NULL,
+	  CONSTRAINT "PosReturnItem_pkey" PRIMARY KEY ("id"),
+	  CONSTRAINT "PosReturnItem_returnId_fkey" FOREIGN KEY ("returnId") REFERENCES "pos"."PosReturn"("id") ON UPDATE CASCADE ON DELETE CASCADE,
+	  CONSTRAINT "PosReturnItem_saleItemId_fkey" FOREIGN KEY ("saleItemId") REFERENCES "pos"."PosSaleItem"("id") ON UPDATE CASCADE ON DELETE RESTRICT
+	);
+	
+	CREATE INDEX "PosReturnItem_returnId_idx" ON "pos"."PosReturnItem" ("returnId");
+	CREATE INDEX "PosReturnItem_saleItemId_idx" ON "pos"."PosReturnItem" ("saleItemId");
+	
+2025-11-04 00:42:40.135 -05 [30424] LOG:  no se pudo recibir datos del cliente: An existing connection was forcibly closed by the remote host.
+	
+2025-11-04 00:43:11.541 -05 [21440] LOG:  no se pudo recibir datos del cliente: An existing connection was forcibly closed by the remote host.
+	
+2025-11-04 00:43:11.820 -05 [37220] LOG:  no se pudo recibir datos del cliente: An existing connection was forcibly closed by the remote host.
+	
+2025-11-04 00:43:23.009 -05 [27136] LOG:  no se pudo recibir datos del cliente: An existing connection was forcibly closed by the remote host.
+	
+2025-11-04 00:43:23.347 -05 [33200] LOG:  no se pudo recibir datos del cliente: An existing connection was forcibly closed by the remote host.
+	
+2025-11-04 00:45:27.670 -05 [34780] LOG:  empezando checkpoint: time
+2025-11-04 00:45:35.040 -05 [34780] LOG:  checkpoint completo: escritos 68 búfers (0.4%); 0 archivos WAL añadidos, 0 eliminados, 0 reciclados; write=7.312 s, sync=0.042 s, total=7.371 s; archivos sincronizados=73, más largo=0.004 s, promedio=0.001 s; distancia=318 kB, estimación=4176 kB; lsn=0/8959BB8, lsn de redo=0/8959B80
+2025-11-09 00:54:22.600 -05 [34780] LOG:  empezando checkpoint: time
+2025-11-09 00:54:23.007 -05 [34780] LOG:  checkpoint completo: escritos 2 búfers (0.0%); 0 archivos WAL añadidos, 0 eliminados, 0 reciclados; write=0.287 s, sync=0.055 s, total=0.409 s; archivos sincronizados=2, más largo=0.029 s, promedio=0.028 s; distancia=7 kB, estimación=3759 kB; lsn=0/895BB20, lsn de redo=0/895BAE8
+2025-11-09 01:22:50.700 -05 [22540] LOG:  no se pudo recibir datos del cliente: An existing connection was forcibly closed by the remote host.
+	
+2025-11-09 01:22:50.700 -05 [16268] LOG:  no se pudo recibir datos del cliente: An existing connection was forcibly closed by the remote host.
+	
+2025-11-09 01:22:50.700 -05 [41084] LOG:  no se pudo recibir datos del cliente: An existing connection was forcibly closed by the remote host.
+	
+2025-11-09 01:22:50.700 -05 [42448] LOG:  no se pudo recibir datos del cliente: An existing connection was forcibly closed by the remote host.
+	
+2025-11-09 01:27:53.675 -05 [39048] LOG:  se recibió petición de apagado rápido
+2025-11-09 01:27:53.679 -05 [39048] LOG:  abortando transacciones activas
+2025-11-09 01:27:53.694 -05 [39048] LOG:  proceso ayudante «logical replication launcher» (PID 22176) terminó con código de salida 1
+2025-11-09 01:27:53.696 -05 [34780] LOG:  apagando
+2025-11-09 01:27:53.698 -05 [34780] LOG:  empezando checkpoint: shutdown immediate
+2025-11-09 01:27:53.711 -05 [34780] LOG:  checkpoint completo: escritos 0 búfers (0.0%); 0 archivos WAL añadidos, 0 eliminados, 0 reciclados; write=0.004 s, sync=0.001 s, total=0.015 s; archivos sincronizados=0, más largo=0.000 s, promedio=0.000 s; distancia=0 kB, estimación=3383 kB; lsn=0/895BBD0, lsn de redo=0/895BBD0
+2025-11-09 01:27:53.726 -05 [39048] LOG:  el sistema de bases de datos está apagado

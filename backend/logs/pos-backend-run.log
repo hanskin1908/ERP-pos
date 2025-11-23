@@ -1,0 +1,1480 @@
+
+> erp-backend@0.1.0 dev
+> ts-node-dev --respawn --transpile-only src/server.ts
+
+[INFO] 12:22:14 ts-node-dev ver. 2.0.0 (using ts-node ver. 10.9.2, typescript ver. 5.9.3)
+[2025-10-19 12:22:15.380 -0500] [32mINFO[39m (27132): [36mDatabase connection established[39m
+[2025-10-19 12:22:15.383 -0500] [32mINFO[39m (27132): [36mERP backend running on port 3000[39m
+[2025-10-19 12:22:47.407 -0500] [34mDEBUG[39m (27132): [36mIncoming request[39m
+    method: "GET"
+    url: "/health"
+[2025-10-19 12:23:56.817 -0500] [34mDEBUG[39m (27132): [36mIncoming request[39m
+    method: "GET"
+    url: "/api/auth/me"
+[2025-10-19 12:23:56.976 -0500] [34mDEBUG[39m (27132): [36mIncoming request[39m
+    method: "GET"
+    url: "/api/auth/me"
+[2025-10-19 12:23:58.411 -0500] [34mDEBUG[39m (27132): [36mIncoming request[39m
+    method: "POST"
+    url: "/api/auth/login"
+[2025-10-19 12:23:58.879 -0500] [34mDEBUG[39m (27132): [36mIncoming request[39m
+    method: "GET"
+    url: "/api/auth/me"
+[2025-10-19 12:23:58.894 -0500] [34mDEBUG[39m (27132): [36mIncoming request[39m
+    method: "GET"
+    url: "/api/reporting/dashboard"
+prisma:error 
+Invalid `prisma.posSession.findMany()` invocation in
+c:\Users\hansk\OneDrive\Documentos\ERP\backend\src\modules\pos\pos.service.ts:217:28
+
+  214 export const listSessions = async (params: ListSessionsQuery) => {
+  215   const filters = params ?? {};
+  216 
+→ 217   return prisma.posSession.findMany(
+Error occurred during query execution:
+ConnectorError(ConnectorError { user_facing_error: None, kind: QueryError(PostgresError { code: "42704", message: "no existe el tipo «pos.PosSessionStatus»", severity: "ERROR", detail: None, column: None, hint: None }), transient: false })
+[2025-10-19 12:24:21.133 -0500] [34mDEBUG[39m (27132): [36mIncoming request[39m
+    method: "POST"
+    url: "/api/auth/login"
+[2025-10-19 12:24:21.294 -0500] [34mDEBUG[39m (27132): [36mIncoming request[39m
+    method: "GET"
+    url: "/api/auth/me"
+[2025-10-19 12:24:21.309 -0500] [34mDEBUG[39m (27132): [36mIncoming request[39m
+    method: "GET"
+    url: "/api/pos/terminals"
+[2025-10-19 12:24:21.314 -0500] [34mDEBUG[39m (27132): [36mIncoming request[39m
+    method: "GET"
+    url: "/api/pos/sessions?onlyOpen=true"
+[2025-10-19 12:24:21.319 -0500] [34mDEBUG[39m (27132): [36mIncoming request[39m
+    method: "GET"
+    url: "/api/inventory/products"
+[2025-10-19 12:24:21.323 -0500] [34mDEBUG[39m (27132): [36mIncoming request[39m
+    method: "GET"
+    url: "/api/crm/customers"
+[2025-10-19 12:24:21.325 -0500] [34mDEBUG[39m (27132): [36mIncoming request[39m
+    method: "GET"
+    url: "/api/pos/sales?limit=20"
+[2025-10-19 12:24:21.355 -0500] [31mERROR[39m (27132): [36mRequest failed[39m
+    err: {
+      "type": "PrismaClientUnknownRequestError",
+      "message": "\nInvalid `prisma.posSession.findMany()` invocation in\nc:\\Users\\hansk\\OneDrive\\Documentos\\ERP\\backend\\src\\modules\\pos\\pos.service.ts:217:28\n\n  214 export const listSessions = async (params: ListSessionsQuery) => {\n  215   const filters = params ?? {};\n  216 \n→ 217   return prisma.posSession.findMany(\nError occurred during query execution:\nConnectorError(ConnectorError { user_facing_error: None, kind: QueryError(PostgresError { code: \"42704\", message: \"no existe el tipo «pos.PosSessionStatus»\", severity: \"ERROR\", detail: None, column: None, hint: None }), transient: false })",
+      "stack":
+          PrismaClientUnknownRequestError: 
+          Invalid `prisma.posSession.findMany()` invocation in
+          c:\Users\hansk\OneDrive\Documentos\ERP\backend\src\modules\pos\pos.service.ts:217:28
+          
+            214 export const listSessions = async (params: ListSessionsQuery) => {
+            215   const filters = params ?? {};
+            216 
+          → 217   return prisma.posSession.findMany(
+          Error occurred during query execution:
+          ConnectorError(ConnectorError { user_facing_error: None, kind: QueryError(PostgresError { code: "42704", message: "no existe el tipo «pos.PosSessionStatus»", severity: "ERROR", detail: None, column: None, hint: None }), transient: false })
+              at $n.handleRequestError (c:\Users\hansk\OneDrive\Documentos\ERP\backend\node_modules\@prisma\client\runtime\library.js:121:7505)
+              at $n.handleAndLogRequestError (c:\Users\hansk\OneDrive\Documentos\ERP\backend\node_modules\@prisma\client\runtime\library.js:121:6623)
+              at $n.request (c:\Users\hansk\OneDrive\Documentos\ERP\backend\node_modules\@prisma\client\runtime\library.js:121:6307)
+              at l (c:\Users\hansk\OneDrive\Documentos\ERP\backend\node_modules\@prisma\client\runtime\library.js:130:9633)
+              at c:\Users\hansk\OneDrive\Documentos\ERP\backend\src\modules\pos\pos.routes.ts:69:24
+      "name": "PrismaClientUnknownRequestError",
+      "clientVersion": "5.22.0"
+    }
+prisma:error 
+Invalid `prisma.posSession.findMany()` invocation in
+c:\Users\hansk\OneDrive\Documentos\ERP\backend\src\modules\pos\pos.service.ts:217:28
+
+  214 export const listSessions = async (params: ListSessionsQuery) => {
+  215   const filters = params ?? {};
+  216 
+→ 217   return prisma.posSession.findMany(
+Error occurred during query execution:
+ConnectorError(ConnectorError { user_facing_error: None, kind: QueryError(PostgresError { code: "42704", message: "no existe el tipo «pos.PosSessionStatus»", severity: "ERROR", detail: None, column: None, hint: None }), transient: false })
+[2025-10-19 12:24:36.407 -0500] [34mDEBUG[39m (27132): [36mIncoming request[39m
+    method: "GET"
+    url: "/api/pos/terminals"
+[2025-10-19 12:24:36.409 -0500] [34mDEBUG[39m (27132): [36mIncoming request[39m
+    method: "GET"
+    url: "/api/pos/sessions?onlyOpen=true"
+[2025-10-19 12:24:36.411 -0500] [34mDEBUG[39m (27132): [36mIncoming request[39m
+    method: "GET"
+    url: "/api/inventory/products"
+[2025-10-19 12:24:36.413 -0500] [34mDEBUG[39m (27132): [36mIncoming request[39m
+    method: "GET"
+    url: "/api/crm/customers"
+[2025-10-19 12:24:36.416 -0500] [34mDEBUG[39m (27132): [36mIncoming request[39m
+    method: "GET"
+    url: "/api/pos/sales?limit=20"
+[2025-10-19 12:24:36.424 -0500] [31mERROR[39m (27132): [36mRequest failed[39m
+    err: {
+      "type": "PrismaClientUnknownRequestError",
+      "message": "\nInvalid `prisma.posSession.findMany()` invocation in\nc:\\Users\\hansk\\OneDrive\\Documentos\\ERP\\backend\\src\\modules\\pos\\pos.service.ts:217:28\n\n  214 export const listSessions = async (params: ListSessionsQuery) => {\n  215   const filters = params ?? {};\n  216 \n→ 217   return prisma.posSession.findMany(\nError occurred during query execution:\nConnectorError(ConnectorError { user_facing_error: None, kind: QueryError(PostgresError { code: \"42704\", message: \"no existe el tipo «pos.PosSessionStatus»\", severity: \"ERROR\", detail: None, column: None, hint: None }), transient: false })",
+      "stack":
+          PrismaClientUnknownRequestError: 
+          Invalid `prisma.posSession.findMany()` invocation in
+          c:\Users\hansk\OneDrive\Documentos\ERP\backend\src\modules\pos\pos.service.ts:217:28
+          
+            214 export const listSessions = async (params: ListSessionsQuery) => {
+            215   const filters = params ?? {};
+            216 
+          → 217   return prisma.posSession.findMany(
+          Error occurred during query execution:
+          ConnectorError(ConnectorError { user_facing_error: None, kind: QueryError(PostgresError { code: "42704", message: "no existe el tipo «pos.PosSessionStatus»", severity: "ERROR", detail: None, column: None, hint: None }), transient: false })
+              at $n.handleRequestError (c:\Users\hansk\OneDrive\Documentos\ERP\backend\node_modules\@prisma\client\runtime\library.js:121:7505)
+              at $n.handleAndLogRequestError (c:\Users\hansk\OneDrive\Documentos\ERP\backend\node_modules\@prisma\client\runtime\library.js:121:6623)
+              at $n.request (c:\Users\hansk\OneDrive\Documentos\ERP\backend\node_modules\@prisma\client\runtime\library.js:121:6307)
+              at l (c:\Users\hansk\OneDrive\Documentos\ERP\backend\node_modules\@prisma\client\runtime\library.js:130:9633)
+              at c:\Users\hansk\OneDrive\Documentos\ERP\backend\src\modules\pos\pos.routes.ts:69:24
+      "name": "PrismaClientUnknownRequestError",
+      "clientVersion": "5.22.0"
+    }
+[INFO] 13:37:38 Restarting: c:\Users\hansk\OneDrive\Documentos\ERP\backend\src\modules\pos\pos.schema.ts has been modified
+Error: listen EADDRINUSE: address already in use :::3000
+    at Server.setupListenHandle [as _listen2] (node:net:1904:16)
+    at listenInCluster (node:net:1961:12)
+    at Server.listen (node:net:2063:7)
+    at Function.listen (c:\Users\hansk\OneDrive\Documentos\ERP\backend\node_modules\express\lib\application.js:635:24)
+    at start (c:\Users\hansk\OneDrive\Documentos\ERP\backend\src\server.ts:10:9)
+[ERROR] 13:37:41 Error: listen EADDRINUSE: address already in use :::3000
+[INFO] 13:38:49 Restarting: c:\Users\hansk\OneDrive\Documentos\ERP\backend\src\modules\pos\pos.service.ts has been modified
+[2025-10-19 13:38:51.963 -0500] [32mINFO[39m (63536): [36mDatabase connection established[39m
+[2025-10-19 13:38:51.970 -0500] [32mINFO[39m (63536): [36mERP backend running on port 3000[39m
+[INFO] 13:38:58 Restarting: c:\Users\hansk\OneDrive\Documentos\ERP\backend\src\modules\pos\pos.service.ts has been modified
+Error: listen EADDRINUSE: address already in use :::3000
+    at Server.setupListenHandle [as _listen2] (node:net:1904:16)
+    at listenInCluster (node:net:1961:12)
+    at Server.listen (node:net:2063:7)
+    at Function.listen (c:\Users\hansk\OneDrive\Documentos\ERP\backend\node_modules\express\lib\application.js:635:24)
+    at start (c:\Users\hansk\OneDrive\Documentos\ERP\backend\src\server.ts:10:9)
+[ERROR] 13:39:01 Error: listen EADDRINUSE: address already in use :::3000
+[INFO] 13:39:09 Restarting: c:\Users\hansk\OneDrive\Documentos\ERP\backend\src\modules\pos\pos.service.ts has been modified
+Compilation error in c:\Users\hansk\OneDrive\Documentos\ERP\backend\src\modules\pos\pos.service.ts
+[ERROR] 13:39:11 ⨯ Unable to compile TypeScript:
+src/modules/pos/pos.service.ts(17,30): error TS1127: Invalid character.
+src/modules/pos/pos.service.ts(17,31): error TS1435: Unknown keyword or identifier. Did you mean 'const'?
+src/modules/pos/pos.service.ts(20,4): error TS1109: Expression expected.
+
+[INFO] 13:39:39 Restarting: c:\Users\hansk\OneDrive\Documentos\ERP\backend\src\modules\pos\pos.service.ts has been modified
+Error: EBUSY: resource busy or locked, open 'c:\Users\hansk\OneDrive\Documentos\ERP\backend\src\modules\pos\pos.service.ts'
+    at Object.readFileSync (node:fs:448:20)
+    at Object.compileChanged (c:\Users\hansk\OneDrive\Documentos\ERP\backend\node_modules\ts-node-dev\lib\compiler.js:210:41)
+    at FSWatcher.restart (c:\Users\hansk\OneDrive\Documentos\ERP\backend\node_modules\ts-node-dev\lib\index.js:226:18)
+    at FSWatcher.emit (node:events:519:28)
+    at FSWatcher.emit (node:domain:488:12)
+    at FSWatcher.emitWithAll (c:\Users\hansk\OneDrive\Documentos\ERP\backend\node_modules\chokidar\index.js:540:8)
+    at FSWatcher._emit (c:\Users\hansk\OneDrive\Documentos\ERP\backend\node_modules\chokidar\index.js:632:8)
+    at listener (c:\Users\hansk\OneDrive\Documentos\ERP\backend\node_modules\chokidar\lib\nodefs-handler.js:370:20) {
+  errno: -4082,
+  code: 'EBUSY',
+  syscall: 'open',
+  path: 'c:\\Users\\hansk\\OneDrive\\Documentos\\ERP\\backend\\src\\modules\\pos\\pos.service.ts'
+}
+Compilation error in c:\Users\hansk\OneDrive\Documentos\ERP\backend\src\modules\pos\pos.service.ts
+[ERROR] 13:39:45 ⨯ Unable to compile TypeScript:
+src/modules/pos/pos.service.ts(17,30): error TS1127: Invalid character.
+src/modules/pos/pos.service.ts(17,31): error TS1435: Unknown keyword or identifier. Did you mean 'const'?
+src/modules/pos/pos.service.ts(20,4): error TS1109: Expression expected.
+src/modules/pos/pos.service.ts(27,45): error TS1127: Invalid character.
+src/modules/pos/pos.service.ts(27,47): error TS1127: Invalid character.
+src/modules/pos/pos.service.ts(27,48): error TS1435: Unknown keyword or identifier. Did you mean 'export'?
+src/modules/pos/pos.service.ts(71,17): error TS1003: Identifier expected.
+src/modules/pos/pos.service.ts(93,43): error TS1005: ',' expected.
+src/modules/pos/pos.service.ts(93,46): error TS1005: ',' expected.
+src/modules/pos/pos.service.ts(101,36): error TS1005: ',' expected.
+src/modules/pos/pos.service.ts(101,46): error TS1005: ',' expected.
+src/modules/pos/pos.service.ts(101,52): error TS1005: ',' expected.
+src/modules/pos/pos.service.ts(101,55): error TS1005: ',' expected.
+
+[INFO] 13:44:07 Restarting: c:\Users\hansk\OneDrive\Documentos\ERP\backend\src\modules\pos\pos.service.ts has been modified
+Error: listen EADDRINUSE: address already in use :::3000
+    at Server.setupListenHandle [as _listen2] (node:net:1904:16)
+    at listenInCluster (node:net:1961:12)
+    at Server.listen (node:net:2063:7)
+    at Function.listen (c:\Users\hansk\OneDrive\Documentos\ERP\backend\node_modules\express\lib\application.js:635:24)
+    at start (c:\Users\hansk\OneDrive\Documentos\ERP\backend\src\server.ts:10:9)
+[ERROR] 13:44:12 Error: listen EADDRINUSE: address already in use :::3000
+[INFO] 13:44:32 Restarting: c:\Users\hansk\OneDrive\Documentos\ERP\backend\src\modules\pos\pos.routes.ts has been modified
+Compilation error in c:\Users\hansk\OneDrive\Documentos\ERP\backend\src\modules\pos\pos.routes.ts
+[ERROR] 13:44:34 ⨯ Unable to compile TypeScript:
+src/modules/pos/pos.routes.ts(6,21): error TS1127: Invalid character.
+src/modules/pos/pos.routes.ts(6,25): error TS1005: ',' expected.
+src/modules/pos/pos.routes.ts(6,42): error TS1127: Invalid character.
+src/modules/pos/pos.routes.ts(6,46): error TS1005: ',' expected.
+src/modules/pos/pos.routes.ts(6,67): error TS1127: Invalid character.
+src/modules/pos/pos.routes.ts(6,71): error TS1005: ',' expected.
+src/modules/pos/pos.routes.ts(6,93): error TS1127: Invalid character.
+src/modules/pos/pos.routes.ts(6,97): error TS1005: ',' expected.
+src/modules/pos/pos.routes.ts(6,118): error TS1127: Invalid character.
+src/modules/pos/pos.routes.ts(6,122): error TS1005: ',' expected.
+src/modules/pos/pos.routes.ts(6,146): error TS1127: Invalid character.
+src/modules/pos/pos.routes.ts(6,150): error TS1005: ',' expected.
+src/modules/pos/pos.routes.ts(6,168): error TS1127: Invalid character.
+src/modules/pos/pos.routes.ts(6,172): error TS1005: ',' expected.
+src/modules/pos/pos.routes.ts(9,16): error TS1127: Invalid character.
+src/modules/pos/pos.routes.ts(9,20): error TS1005: ',' expected.
+src/modules/pos/pos.routes.ts(9,32): error TS1127: Invalid character.
+src/modules/pos/pos.routes.ts(9,36): error TS1005: ',' expected.
+src/modules/pos/pos.routes.ts(9,47): error TS1127: Invalid character.
+src/modules/pos/pos.routes.ts(9,51): error TS1005: ',' expected.
+src/modules/pos/pos.routes.ts(9,66): error TS1127: Invalid character.
+src/modules/pos/pos.routes.ts(9,70): error TS1005: ',' expected.
+src/modules/pos/pos.routes.ts(9,83): error TS1127: Invalid character.
+src/modules/pos/pos.routes.ts(9,87): error TS1005: ',' expected.
+src/modules/pos/pos.routes.ts(9,98): error TS1127: Invalid character.
+src/modules/pos/pos.routes.ts(9,102): error TS1005: ',' expected.
+src/modules/pos/pos.routes.ts(9,112): error TS1127: Invalid character.
+src/modules/pos/pos.routes.ts(9,116): error TS1005: ',' expected.
+src/modules/pos/pos.routes.ts(9,129): error TS1127: Invalid character.
+src/modules/pos/pos.routes.ts(9,133): error TS1005: ',' expected.
+src/modules/pos/pos.routes.ts(9,147): error TS1127: Invalid character.
+src/modules/pos/pos.routes.ts(9,151): error TS1005: ',' expected.
+src/modules/pos/pos.routes.ts(9,163): error TS1127: Invalid character.
+src/modules/pos/pos.routes.ts(9,167): error TS1005: ',' expected.
+
+[INFO] 13:44:42 Restarting: c:\Users\hansk\OneDrive\Documentos\ERP\backend\src\modules\pos\pos.routes.ts has been modified
+TypeError: Router.use() requires a middleware function but got a Object
+    at Function.use (c:\Users\hansk\OneDrive\Documentos\ERP\backend\node_modules\express\lib\router\index.js:469:13)
+    at Object.<anonymous> (c:\Users\hansk\OneDrive\Documentos\ERP\backend\src\modules\index.ts:21:8)
+    at Module._compile (node:internal/modules/cjs/loader:1469:14)
+    at Module._compile (c:\Users\hansk\OneDrive\Documentos\ERP\backend\node_modules\source-map-support\source-map-support.js:568:25)
+    at Module.m._compile (C:\Users\hansk\AppData\Local\Temp\ts-node-dev-hook-3018986594197588.js:69:33)
+    at Module._extensions..js (node:internal/modules/cjs/loader:1548:10)
+    at require.extensions..jsx.require.extensions..js (C:\Users\hansk\AppData\Local\Temp\ts-node-dev-hook-3018986594197588.js:114:20)
+    at require.extensions.<computed> (C:\Users\hansk\AppData\Local\Temp\ts-node-dev-hook-3018986594197588.js:71:20)
+    at Object.nodeDevHook [as .ts] (c:\Users\hansk\OneDrive\Documentos\ERP\backend\node_modules\ts-node-dev\lib\hook.js:63:13)
+    at Module.load (node:internal/modules/cjs/loader:1288:32)
+[ERROR] 13:44:44 TypeError: Router.use() requires a middleware function but got a Object
+[INFO] 13:44:54 Restarting: c:\Users\hansk\OneDrive\Documentos\ERP\backend\src\modules\pos\pos.routes.ts has been modified
+TypeError: Router.use() requires a middleware function but got a Object
+    at Function.use (c:\Users\hansk\OneDrive\Documentos\ERP\backend\node_modules\express\lib\router\index.js:469:13)
+    at Object.<anonymous> (c:\Users\hansk\OneDrive\Documentos\ERP\backend\src\modules\index.ts:21:8)
+    at Module._compile (node:internal/modules/cjs/loader:1469:14)
+    at Module._compile (c:\Users\hansk\OneDrive\Documentos\ERP\backend\node_modules\source-map-support\source-map-support.js:568:25)
+    at Module.m._compile (C:\Users\hansk\AppData\Local\Temp\ts-node-dev-hook-3018986594197588.js:69:33)
+    at Module._extensions..js (node:internal/modules/cjs/loader:1548:10)
+    at require.extensions..jsx.require.extensions..js (C:\Users\hansk\AppData\Local\Temp\ts-node-dev-hook-3018986594197588.js:114:20)
+    at require.extensions.<computed> (C:\Users\hansk\AppData\Local\Temp\ts-node-dev-hook-3018986594197588.js:71:20)
+    at Object.nodeDevHook [as .ts] (c:\Users\hansk\OneDrive\Documentos\ERP\backend\node_modules\ts-node-dev\lib\hook.js:63:13)
+    at Module.load (node:internal/modules/cjs/loader:1288:32)
+[ERROR] 13:44:56 TypeError: Router.use() requires a middleware function but got a Object
+[INFO] 13:45:55 Restarting: c:\Users\hansk\OneDrive\Documentos\ERP\backend\src\modules\pos\pos.routes.ts has been modified
+[2025-10-19 13:45:57.338 -0500] [32mINFO[39m (34412): [36mDatabase connection established[39m
+[2025-10-19 13:45:57.347 -0500] [32mINFO[39m (34412): [36mERP backend running on port 3000[39m
+[INFO] 13:46:12 Restarting: c:\Users\hansk\OneDrive\Documentos\ERP\backend\src\modules\pos\pos.schema.ts has been modified
+[2025-10-19 13:46:14.397 -0500] [32mINFO[39m (2412): [36mDatabase connection established[39m
+[2025-10-19 13:46:14.408 -0500] [32mINFO[39m (2412): [36mERP backend running on port 3000[39m
+[INFO] 13:47:16 Restarting: c:\Users\hansk\OneDrive\Documentos\ERP\backend\src\modules\pos\pos.schema.ts has been modified
+Error: listen EADDRINUSE: address already in use :::3000
+    at Server.setupListenHandle [as _listen2] (node:net:1904:16)
+    at listenInCluster (node:net:1961:12)
+    at Server.listen (node:net:2063:7)
+    at Function.listen (c:\Users\hansk\OneDrive\Documentos\ERP\backend\node_modules\express\lib\application.js:635:24)
+    at start (c:\Users\hansk\OneDrive\Documentos\ERP\backend\src\server.ts:10:9)
+[ERROR] 13:47:19 Error: listen EADDRINUSE: address already in use :::3000
+[INFO] 14:29:34 Restarting: c:\Users\hansk\OneDrive\Documentos\ERP\backend\src\modules\pos\pos.service.ts has been modified
+[2025-10-19 14:29:40.896 -0500] [32mINFO[39m (54856): [36mDatabase connection established[39m
+[2025-10-19 14:29:40.911 -0500] [32mINFO[39m (54856): [36mERP backend running on port 3000[39m
+[INFO] 14:30:32 Restarting: c:\Users\hansk\OneDrive\Documentos\ERP\backend\src\modules\pos\pos.routes.ts has been modified
+[2025-10-19 14:30:38.413 -0500] [32mINFO[39m (44232): [36mDatabase connection established[39m
+[2025-10-19 14:30:38.429 -0500] [32mINFO[39m (44232): [36mERP backend running on port 3000[39m
+[INFO] 14:43:44 Restarting: c:\Users\hansk\OneDrive\Documentos\ERP\backend\src\modules\pos\pos.service.ts has been modified
+Error: listen EADDRINUSE: address already in use :::3000
+    at Server.setupListenHandle [as _listen2] (node:net:1904:16)
+    at listenInCluster (node:net:1961:12)
+    at Server.listen (node:net:2063:7)
+    at Function.listen (c:\Users\hansk\OneDrive\Documentos\ERP\backend\node_modules\express\lib\application.js:635:24)
+    at start (c:\Users\hansk\OneDrive\Documentos\ERP\backend\src\server.ts:10:9)
+[ERROR] 14:43:48 Error: listen EADDRINUSE: address already in use :::3000
+[INFO] 14:43:50 Restarting: c:\Users\hansk\OneDrive\Documentos\ERP\backend\src\modules\pos\pos.service.ts has been modified
+[2025-10-19 14:43:52.512 -0500] [32mINFO[39m (66076): [36mDatabase connection established[39m
+[2025-10-19 14:43:52.522 -0500] [32mINFO[39m (66076): [36mERP backend running on port 3000[39m
+[INFO] 14:43:56 Restarting: c:\Users\hansk\OneDrive\Documentos\ERP\backend\src\modules\pos\pos.service.ts has been modified
+Error: listen EADDRINUSE: address already in use :::3000
+    at Server.setupListenHandle [as _listen2] (node:net:1904:16)
+    at listenInCluster (node:net:1961:12)
+    at Server.listen (node:net:2063:7)
+    at Function.listen (c:\Users\hansk\OneDrive\Documentos\ERP\backend\node_modules\express\lib\application.js:635:24)
+    at start (c:\Users\hansk\OneDrive\Documentos\ERP\backend\src\server.ts:10:9)
+[ERROR] 14:43:59 Error: listen EADDRINUSE: address already in use :::3000
+[INFO] 14:44:03 Restarting: c:\Users\hansk\OneDrive\Documentos\ERP\backend\src\modules\pos\pos.service.ts has been modified
+[2025-10-19 14:44:04.880 -0500] [32mINFO[39m (50204): [36mDatabase connection established[39m
+[2025-10-19 14:44:04.896 -0500] [32mINFO[39m (50204): [36mERP backend running on port 3000[39m
+[INFO] 14:44:10 Restarting: c:\Users\hansk\OneDrive\Documentos\ERP\backend\src\modules\pos\pos.service.ts has been modified
+Error: listen EADDRINUSE: address already in use :::3000
+    at Server.setupListenHandle [as _listen2] (node:net:1904:16)
+    at listenInCluster (node:net:1961:12)
+    at Server.listen (node:net:2063:7)
+    at Function.listen (c:\Users\hansk\OneDrive\Documentos\ERP\backend\node_modules\express\lib\application.js:635:24)
+    at start (c:\Users\hansk\OneDrive\Documentos\ERP\backend\src\server.ts:10:9)
+[ERROR] 14:44:12 Error: listen EADDRINUSE: address already in use :::3000
+[INFO] 14:44:18 Restarting: c:\Users\hansk\OneDrive\Documentos\ERP\backend\src\modules\pos\pos.service.ts has been modified
+Error: listen EADDRINUSE: address already in use :::3000
+    at Server.setupListenHandle [as _listen2] (node:net:1904:16)
+    at listenInCluster (node:net:1961:12)
+    at Server.listen (node:net:2063:7)
+    at Function.listen (c:\Users\hansk\OneDrive\Documentos\ERP\backend\node_modules\express\lib\application.js:635:24)
+    at start (c:\Users\hansk\OneDrive\Documentos\ERP\backend\src\server.ts:10:9)
+[ERROR] 14:44:22 Error: listen EADDRINUSE: address already in use :::3000
+[INFO] 15:17:49 Restarting: c:\Users\hansk\OneDrive\Documentos\ERP\backend\src\modules\pos\pos.service.ts has been modified
+Error: listen EADDRINUSE: address already in use :::3000
+    at Server.setupListenHandle [as _listen2] (node:net:1904:16)
+    at listenInCluster (node:net:1961:12)
+    at Server.listen (node:net:2063:7)
+    at Function.listen (c:\Users\hansk\OneDrive\Documentos\ERP\backend\node_modules\express\lib\application.js:635:24)
+    at start (c:\Users\hansk\OneDrive\Documentos\ERP\backend\src\server.ts:10:9)
+[ERROR] 15:17:55 Error: listen EADDRINUSE: address already in use :::3000
+[INFO] 15:33:31 Restarting: c:\Users\hansk\OneDrive\Documentos\ERP\backend\src\modules\pos\pos.schema.ts has been modified
+Error: listen EADDRINUSE: address already in use :::3000
+    at Server.setupListenHandle [as _listen2] (node:net:1904:16)
+    at listenInCluster (node:net:1961:12)
+    at Server.listen (node:net:2063:7)
+    at Function.listen (c:\Users\hansk\OneDrive\Documentos\ERP\backend\node_modules\express\lib\application.js:635:24)
+    at start (c:\Users\hansk\OneDrive\Documentos\ERP\backend\src\server.ts:10:9)
+[ERROR] 15:33:33 Error: listen EADDRINUSE: address already in use :::3000
+[INFO] 15:34:02 Restarting: c:\Users\hansk\OneDrive\Documentos\ERP\backend\src\modules\pos\pos.service.ts has been modified
+Error: listen EADDRINUSE: address already in use :::3000
+    at Server.setupListenHandle [as _listen2] (node:net:1904:16)
+    at listenInCluster (node:net:1961:12)
+    at Server.listen (node:net:2063:7)
+    at Function.listen (c:\Users\hansk\OneDrive\Documentos\ERP\backend\node_modules\express\lib\application.js:635:24)
+    at start (c:\Users\hansk\OneDrive\Documentos\ERP\backend\src\server.ts:10:9)
+[ERROR] 15:34:06 Error: listen EADDRINUSE: address already in use :::3000
+[INFO] 15:34:24 Restarting: c:\Users\hansk\OneDrive\Documentos\ERP\backend\src\modules\pos\pos.service.ts has been modified
+Error: listen EADDRINUSE: address already in use :::3000
+    at Server.setupListenHandle [as _listen2] (node:net:1904:16)
+    at listenInCluster (node:net:1961:12)
+    at Server.listen (node:net:2063:7)
+    at Function.listen (c:\Users\hansk\OneDrive\Documentos\ERP\backend\node_modules\express\lib\application.js:635:24)
+    at start (c:\Users\hansk\OneDrive\Documentos\ERP\backend\src\server.ts:10:9)
+[ERROR] 15:34:28 Error: listen EADDRINUSE: address already in use :::3000
+[INFO] 15:34:33 Restarting: c:\Users\hansk\OneDrive\Documentos\ERP\backend\src\modules\pos\pos.service.ts has been modified
+Error: listen EADDRINUSE: address already in use :::3000
+    at Server.setupListenHandle [as _listen2] (node:net:1904:16)
+    at listenInCluster (node:net:1961:12)
+    at Server.listen (node:net:2063:7)
+    at Function.listen (c:\Users\hansk\OneDrive\Documentos\ERP\backend\node_modules\express\lib\application.js:635:24)
+    at start (c:\Users\hansk\OneDrive\Documentos\ERP\backend\src\server.ts:10:9)
+[ERROR] 15:34:40 Error: listen EADDRINUSE: address already in use :::3000
+[INFO] 15:34:45 Restarting: c:\Users\hansk\OneDrive\Documentos\ERP\backend\src\modules\pos\pos.routes.ts has been modified
+[2025-10-19 15:34:51.508 -0500] [32mINFO[39m (60504): [36mDatabase connection established[39m
+[2025-10-19 15:34:51.523 -0500] [32mINFO[39m (60504): [36mERP backend running on port 3000[39m
+[2025-10-19 21:40:30.348 -0500] [34mDEBUG[39m (60504): [36mIncoming request[39m
+    method: "GET"
+    url: "/api/inventory/products"
+[2025-10-19 21:40:30.462 -0500] [34mDEBUG[39m (60504): [36mIncoming request[39m
+    method: "GET"
+    url: "/api/inventory/warehouses"
+[2025-10-19 21:40:30.468 -0500] [34mDEBUG[39m (60504): [36mIncoming request[39m
+    method: "GET"
+    url: "/api/procurement/suppliers"
+[2025-10-19 21:40:30.476 -0500] [34mDEBUG[39m (60504): [36mIncoming request[39m
+    method: "GET"
+    url: "/api/inventory/stock"
+[2025-10-19 21:40:34.812 -0500] [34mDEBUG[39m (60504): [36mIncoming request[39m
+    method: "GET"
+    url: "/api/crm/customers"
+[2025-10-19 21:40:34.845 -0500] [34mDEBUG[39m (60504): [36mIncoming request[39m
+    method: "GET"
+    url: "/api/inventory/warehouses"
+[2025-10-19 21:40:37.069 -0500] [34mDEBUG[39m (60504): [36mIncoming request[39m
+    method: "POST"
+    url: "/api/auth/login"
+[2025-10-19 21:40:37.288 -0500] [31mERROR[39m (60504): [36mRequest failed[39m
+    err: {
+      "type": "Error",
+      "message": "Invalid credentials",
+      "stack":
+          Error: Invalid credentials
+              at login (c:\Users\hansk\OneDrive\Documentos\ERP\backend\src\modules\auth\auth.service.ts:59:19)
+              at c:\Users\hansk\OneDrive\Documentos\ERP\backend\src\modules\auth\auth.routes.ts:38:20
+      "status": 401
+    }
+[2025-10-19 21:40:38.913 -0500] [34mDEBUG[39m (60504): [36mIncoming request[39m
+    method: "POST"
+    url: "/api/auth/login"
+[2025-10-19 21:40:39.038 -0500] [31mERROR[39m (60504): [36mRequest failed[39m
+    err: {
+      "type": "Error",
+      "message": "Invalid credentials",
+      "stack":
+          Error: Invalid credentials
+              at login (c:\Users\hansk\OneDrive\Documentos\ERP\backend\src\modules\auth\auth.service.ts:59:19)
+              at c:\Users\hansk\OneDrive\Documentos\ERP\backend\src\modules\auth\auth.routes.ts:38:20
+      "status": 401
+    }
+[2025-10-19 21:40:39.918 -0500] [34mDEBUG[39m (60504): [36mIncoming request[39m
+    method: "POST"
+    url: "/api/auth/login"
+[2025-10-19 21:40:40.034 -0500] [31mERROR[39m (60504): [36mRequest failed[39m
+    err: {
+      "type": "Error",
+      "message": "Invalid credentials",
+      "stack":
+          Error: Invalid credentials
+              at login (c:\Users\hansk\OneDrive\Documentos\ERP\backend\src\modules\auth\auth.service.ts:59:19)
+              at c:\Users\hansk\OneDrive\Documentos\ERP\backend\src\modules\auth\auth.routes.ts:38:20
+      "status": 401
+    }
+[2025-10-19 21:40:41.525 -0500] [34mDEBUG[39m (60504): [36mIncoming request[39m
+    method: "POST"
+    url: "/api/auth/login"
+[2025-10-19 21:40:41.637 -0500] [31mERROR[39m (60504): [36mRequest failed[39m
+    err: {
+      "type": "Error",
+      "message": "Invalid credentials",
+      "stack":
+          Error: Invalid credentials
+              at login (c:\Users\hansk\OneDrive\Documentos\ERP\backend\src\modules\auth\auth.service.ts:59:19)
+              at c:\Users\hansk\OneDrive\Documentos\ERP\backend\src\modules\auth\auth.routes.ts:38:20
+      "status": 401
+    }
+[2025-10-19 21:40:43.630 -0500] [34mDEBUG[39m (60504): [36mIncoming request[39m
+    method: "POST"
+    url: "/api/auth/login"
+[2025-10-19 21:40:43.734 -0500] [31mERROR[39m (60504): [36mRequest failed[39m
+    err: {
+      "type": "Error",
+      "message": "Invalid credentials",
+      "stack":
+          Error: Invalid credentials
+              at login (c:\Users\hansk\OneDrive\Documentos\ERP\backend\src\modules\auth\auth.service.ts:59:19)
+              at c:\Users\hansk\OneDrive\Documentos\ERP\backend\src\modules\auth\auth.routes.ts:38:20
+      "status": 401
+    }
+[2025-10-19 21:40:44.397 -0500] [34mDEBUG[39m (60504): [36mIncoming request[39m
+    method: "POST"
+    url: "/api/auth/login"
+[2025-10-19 21:40:44.503 -0500] [31mERROR[39m (60504): [36mRequest failed[39m
+    err: {
+      "type": "Error",
+      "message": "Invalid credentials",
+      "stack":
+          Error: Invalid credentials
+              at login (c:\Users\hansk\OneDrive\Documentos\ERP\backend\src\modules\auth\auth.service.ts:59:19)
+              at c:\Users\hansk\OneDrive\Documentos\ERP\backend\src\modules\auth\auth.routes.ts:38:20
+      "status": 401
+    }
+[2025-10-19 21:40:45.017 -0500] [34mDEBUG[39m (60504): [36mIncoming request[39m
+    method: "POST"
+    url: "/api/auth/login"
+[2025-10-19 21:40:45.140 -0500] [31mERROR[39m (60504): [36mRequest failed[39m
+    err: {
+      "type": "Error",
+      "message": "Invalid credentials",
+      "stack":
+          Error: Invalid credentials
+              at login (c:\Users\hansk\OneDrive\Documentos\ERP\backend\src\modules\auth\auth.service.ts:59:19)
+              at c:\Users\hansk\OneDrive\Documentos\ERP\backend\src\modules\auth\auth.routes.ts:38:20
+      "status": 401
+    }
+[2025-10-19 21:40:45.458 -0500] [34mDEBUG[39m (60504): [36mIncoming request[39m
+    method: "POST"
+    url: "/api/auth/login"
+[2025-10-19 21:40:45.577 -0500] [31mERROR[39m (60504): [36mRequest failed[39m
+    err: {
+      "type": "Error",
+      "message": "Invalid credentials",
+      "stack":
+          Error: Invalid credentials
+              at login (c:\Users\hansk\OneDrive\Documentos\ERP\backend\src\modules\auth\auth.service.ts:59:19)
+              at c:\Users\hansk\OneDrive\Documentos\ERP\backend\src\modules\auth\auth.routes.ts:38:20
+      "status": 401
+    }
+[2025-10-19 21:40:45.887 -0500] [34mDEBUG[39m (60504): [36mIncoming request[39m
+    method: "POST"
+    url: "/api/auth/login"
+[2025-10-19 21:40:46.001 -0500] [31mERROR[39m (60504): [36mRequest failed[39m
+    err: {
+      "type": "Error",
+      "message": "Invalid credentials",
+      "stack":
+          Error: Invalid credentials
+              at login (c:\Users\hansk\OneDrive\Documentos\ERP\backend\src\modules\auth\auth.service.ts:59:19)
+              at c:\Users\hansk\OneDrive\Documentos\ERP\backend\src\modules\auth\auth.routes.ts:38:20
+      "status": 401
+    }
+[2025-10-19 21:40:46.315 -0500] [34mDEBUG[39m (60504): [36mIncoming request[39m
+    method: "POST"
+    url: "/api/auth/login"
+[2025-10-19 21:40:46.432 -0500] [31mERROR[39m (60504): [36mRequest failed[39m
+    err: {
+      "type": "Error",
+      "message": "Invalid credentials",
+      "stack":
+          Error: Invalid credentials
+              at login (c:\Users\hansk\OneDrive\Documentos\ERP\backend\src\modules\auth\auth.service.ts:59:19)
+              at c:\Users\hansk\OneDrive\Documentos\ERP\backend\src\modules\auth\auth.routes.ts:38:20
+      "status": 401
+    }
+[2025-10-19 21:40:47.584 -0500] [34mDEBUG[39m (60504): [36mIncoming request[39m
+    method: "POST"
+    url: "/api/auth/login"
+[2025-10-19 21:40:47.681 -0500] [31mERROR[39m (60504): [36mRequest failed[39m
+    err: {
+      "type": "Error",
+      "message": "Invalid credentials",
+      "stack":
+          Error: Invalid credentials
+              at login (c:\Users\hansk\OneDrive\Documentos\ERP\backend\src\modules\auth\auth.service.ts:59:19)
+              at c:\Users\hansk\OneDrive\Documentos\ERP\backend\src\modules\auth\auth.routes.ts:38:20
+      "status": 401
+    }
+[2025-10-19 21:40:49.814 -0500] [34mDEBUG[39m (60504): [36mIncoming request[39m
+    method: "POST"
+    url: "/api/auth/login"
+[2025-10-19 21:40:49.930 -0500] [31mERROR[39m (60504): [36mRequest failed[39m
+    err: {
+      "type": "Error",
+      "message": "Invalid credentials",
+      "stack":
+          Error: Invalid credentials
+              at login (c:\Users\hansk\OneDrive\Documentos\ERP\backend\src\modules\auth\auth.service.ts:59:19)
+              at c:\Users\hansk\OneDrive\Documentos\ERP\backend\src\modules\auth\auth.routes.ts:38:20
+      "status": 401
+    }
+[2025-10-19 21:40:50.933 -0500] [34mDEBUG[39m (60504): [36mIncoming request[39m
+    method: "POST"
+    url: "/api/auth/login"
+[2025-10-19 21:40:51.121 -0500] [31mERROR[39m (60504): [36mRequest failed[39m
+    err: {
+      "type": "Error",
+      "message": "Invalid credentials",
+      "stack":
+          Error: Invalid credentials
+              at login (c:\Users\hansk\OneDrive\Documentos\ERP\backend\src\modules\auth\auth.service.ts:59:19)
+              at c:\Users\hansk\OneDrive\Documentos\ERP\backend\src\modules\auth\auth.routes.ts:38:20
+      "status": 401
+    }
+[2025-10-19 21:40:55.938 -0500] [34mDEBUG[39m (60504): [36mIncoming request[39m
+    method: "GET"
+    url: "/api/auth/me"
+[2025-10-19 21:40:55.946 -0500] [34mDEBUG[39m (60504): [36mIncoming request[39m
+    method: "GET"
+    url: "/api/auth/me"
+[2025-10-19 21:40:55.996 -0500] [34mDEBUG[39m (60504): [36mIncoming request[39m
+    method: "GET"
+    url: "/api/inventory/products"
+[2025-10-19 21:40:55.999 -0500] [34mDEBUG[39m (60504): [36mIncoming request[39m
+    method: "GET"
+    url: "/api/inventory/warehouses"
+[2025-10-19 21:40:56.005 -0500] [34mDEBUG[39m (60504): [36mIncoming request[39m
+    method: "GET"
+    url: "/api/procurement/suppliers"
+[2025-10-19 21:40:56.014 -0500] [34mDEBUG[39m (60504): [36mIncoming request[39m
+    method: "GET"
+    url: "/api/inventory/stock"
+[2025-10-19 21:40:58.905 -0500] [34mDEBUG[39m (60504): [36mIncoming request[39m
+    method: "POST"
+    url: "/api/auth/login"
+[2025-10-19 21:40:59.067 -0500] [31mERROR[39m (60504): [36mRequest failed[39m
+    err: {
+      "type": "Error",
+      "message": "Invalid credentials",
+      "stack":
+          Error: Invalid credentials
+              at login (c:\Users\hansk\OneDrive\Documentos\ERP\backend\src\modules\auth\auth.service.ts:59:19)
+              at c:\Users\hansk\OneDrive\Documentos\ERP\backend\src\modules\auth\auth.routes.ts:38:20
+      "status": 401
+    }
+[2025-10-19 21:41:00.654 -0500] [34mDEBUG[39m (60504): [36mIncoming request[39m
+    method: "POST"
+    url: "/api/auth/login"
+[2025-10-19 21:41:00.845 -0500] [31mERROR[39m (60504): [36mRequest failed[39m
+    err: {
+      "type": "Error",
+      "message": "Invalid credentials",
+      "stack":
+          Error: Invalid credentials
+              at login (c:\Users\hansk\OneDrive\Documentos\ERP\backend\src\modules\auth\auth.service.ts:59:19)
+              at c:\Users\hansk\OneDrive\Documentos\ERP\backend\src\modules\auth\auth.routes.ts:38:20
+      "status": 401
+    }
+[2025-10-19 21:41:02.147 -0500] [34mDEBUG[39m (60504): [36mIncoming request[39m
+    method: "POST"
+    url: "/api/auth/login"
+[2025-10-19 21:41:02.292 -0500] [31mERROR[39m (60504): [36mRequest failed[39m
+    err: {
+      "type": "Error",
+      "message": "Invalid credentials",
+      "stack":
+          Error: Invalid credentials
+              at login (c:\Users\hansk\OneDrive\Documentos\ERP\backend\src\modules\auth\auth.service.ts:59:19)
+              at c:\Users\hansk\OneDrive\Documentos\ERP\backend\src\modules\auth\auth.routes.ts:38:20
+      "status": 401
+    }
+[2025-10-19 21:41:44.748 -0500] [34mDEBUG[39m (60504): [36mIncoming request[39m
+    method: "POST"
+    url: "/api/auth/login"
+[2025-10-19 21:41:44.948 -0500] [31mERROR[39m (60504): [36mRequest failed[39m
+    err: {
+      "type": "Error",
+      "message": "Invalid credentials",
+      "stack":
+          Error: Invalid credentials
+              at login (c:\Users\hansk\OneDrive\Documentos\ERP\backend\src\modules\auth\auth.service.ts:59:19)
+              at c:\Users\hansk\OneDrive\Documentos\ERP\backend\src\modules\auth\auth.routes.ts:38:20
+      "status": 401
+    }
+[2025-10-19 21:55:45.876 -0500] [34mDEBUG[39m (60504): [36mIncoming request[39m
+    method: "POST"
+    url: "/api/auth/login"
+[2025-10-19 21:55:46.194 -0500] [31mERROR[39m (60504): [36mRequest failed[39m
+    err: {
+      "type": "Error",
+      "message": "Invalid credentials",
+      "stack":
+          Error: Invalid credentials
+              at login (c:\Users\hansk\OneDrive\Documentos\ERP\backend\src\modules\auth\auth.service.ts:59:19)
+              at c:\Users\hansk\OneDrive\Documentos\ERP\backend\src\modules\auth\auth.routes.ts:38:20
+      "status": 401
+    }
+[2025-10-19 21:55:47.067 -0500] [34mDEBUG[39m (60504): [36mIncoming request[39m
+    method: "POST"
+    url: "/api/auth/login"
+[2025-10-19 21:55:47.148 -0500] [31mERROR[39m (60504): [36mRequest failed[39m
+    err: {
+      "type": "Error",
+      "message": "Invalid credentials",
+      "stack":
+          Error: Invalid credentials
+              at login (c:\Users\hansk\OneDrive\Documentos\ERP\backend\src\modules\auth\auth.service.ts:59:19)
+              at c:\Users\hansk\OneDrive\Documentos\ERP\backend\src\modules\auth\auth.routes.ts:38:20
+      "status": 401
+    }
+[2025-10-19 21:57:17.352 -0500] [34mDEBUG[39m (60504): [36mIncoming request[39m
+    method: "POST"
+    url: "/api/auth/login"
+[2025-10-19 21:57:17.434 -0500] [31mERROR[39m (60504): [36mRequest failed[39m
+    err: {
+      "type": "Error",
+      "message": "Invalid credentials",
+      "stack":
+          Error: Invalid credentials
+              at login (c:\Users\hansk\OneDrive\Documentos\ERP\backend\src\modules\auth\auth.service.ts:59:19)
+              at c:\Users\hansk\OneDrive\Documentos\ERP\backend\src\modules\auth\auth.routes.ts:38:20
+      "status": 401
+    }
+[2025-10-19 22:07:26.449 -0500] [34mDEBUG[39m (60504): [36mIncoming request[39m
+    method: "POST"
+    url: "/api/auth/login"
+[2025-10-19 22:07:26.756 -0500] [31mERROR[39m (60504): [36mRequest failed[39m
+    err: {
+      "type": "Error",
+      "message": "Invalid credentials",
+      "stack":
+          Error: Invalid credentials
+              at login (c:\Users\hansk\OneDrive\Documentos\ERP\backend\src\modules\auth\auth.service.ts:59:19)
+              at c:\Users\hansk\OneDrive\Documentos\ERP\backend\src\modules\auth\auth.routes.ts:38:20
+      "status": 401
+    }
+[2025-10-19 22:07:42.998 -0500] [34mDEBUG[39m (60504): [36mIncoming request[39m
+    method: "POST"
+    url: "/api/auth/login"
+[2025-10-19 22:07:43.129 -0500] [31mERROR[39m (60504): [36mRequest failed[39m
+    err: {
+      "type": "Error",
+      "message": "Invalid credentials",
+      "stack":
+          Error: Invalid credentials
+              at login (c:\Users\hansk\OneDrive\Documentos\ERP\backend\src\modules\auth\auth.service.ts:59:19)
+              at c:\Users\hansk\OneDrive\Documentos\ERP\backend\src\modules\auth\auth.routes.ts:38:20
+      "status": 401
+    }
+[2025-10-19 22:09:43.696 -0500] [34mDEBUG[39m (60504): [36mIncoming request[39m
+    method: "POST"
+    url: "/api/auth/login"
+[2025-10-19 22:09:43.813 -0500] [31mERROR[39m (60504): [36mRequest failed[39m
+    err: {
+      "type": "Error",
+      "message": "Invalid credentials",
+      "stack":
+          Error: Invalid credentials
+              at login (c:\Users\hansk\OneDrive\Documentos\ERP\backend\src\modules\auth\auth.service.ts:59:19)
+              at c:\Users\hansk\OneDrive\Documentos\ERP\backend\src\modules\auth\auth.routes.ts:38:20
+      "status": 401
+    }
+[2025-10-19 22:09:58.116 -0500] [34mDEBUG[39m (60504): [36mIncoming request[39m
+    method: "POST"
+    url: "/api/auth/login"
+[2025-10-19 22:09:58.272 -0500] [31mERROR[39m (60504): [36mRequest failed[39m
+    err: {
+      "type": "Error",
+      "message": "Invalid credentials",
+      "stack":
+          Error: Invalid credentials
+              at login (c:\Users\hansk\OneDrive\Documentos\ERP\backend\src\modules\auth\auth.service.ts:59:19)
+              at c:\Users\hansk\OneDrive\Documentos\ERP\backend\src\modules\auth\auth.routes.ts:38:20
+      "status": 401
+    }
+[2025-10-19 22:11:57.360 -0500] [34mDEBUG[39m (60504): [36mIncoming request[39m
+    method: "GET"
+    url: "/"
+[2025-10-19 22:12:05.711 -0500] [34mDEBUG[39m (60504): [36mIncoming request[39m
+    method: "GET"
+    url: "/swagger"
+[2025-10-19 22:16:41.318 -0500] [34mDEBUG[39m (60504): [36mIncoming request[39m
+    method: "POST"
+    url: "/api/auth/login"
+[2025-10-19 22:16:41.592 -0500] [31mERROR[39m (60504): [36mRequest failed[39m
+    err: {
+      "type": "Error",
+      "message": "Invalid credentials",
+      "stack":
+          Error: Invalid credentials
+              at login (c:\Users\hansk\OneDrive\Documentos\ERP\backend\src\modules\auth\auth.service.ts:59:19)
+              at c:\Users\hansk\OneDrive\Documentos\ERP\backend\src\modules\auth\auth.routes.ts:38:20
+      "status": 401
+    }
+[2025-10-19 22:17:03.229 -0500] [34mDEBUG[39m (60504): [36mIncoming request[39m
+    method: "POST"
+    url: "/api/auth/login"
+[2025-10-19 22:17:03.314 -0500] [31mERROR[39m (60504): [36mRequest failed[39m
+    err: {
+      "type": "Error",
+      "message": "Invalid credentials",
+      "stack":
+          Error: Invalid credentials
+              at login (c:\Users\hansk\OneDrive\Documentos\ERP\backend\src\modules\auth\auth.service.ts:59:19)
+              at c:\Users\hansk\OneDrive\Documentos\ERP\backend\src\modules\auth\auth.routes.ts:38:20
+      "status": 401
+    }
+[2025-10-19 22:17:58.878 -0500] [34mDEBUG[39m (60504): [36mIncoming request[39m
+    method: "POST"
+    url: "/api/auth/login"
+[2025-10-19 22:17:59.054 -0500] [31mERROR[39m (60504): [36mRequest failed[39m
+    err: {
+      "type": "Error",
+      "message": "Invalid credentials",
+      "stack":
+          Error: Invalid credentials
+              at login (c:\Users\hansk\OneDrive\Documentos\ERP\backend\src\modules\auth\auth.service.ts:59:19)
+              at c:\Users\hansk\OneDrive\Documentos\ERP\backend\src\modules\auth\auth.routes.ts:38:20
+      "status": 401
+    }
+[2025-10-19 22:18:12.495 -0500] [34mDEBUG[39m (60504): [36mIncoming request[39m
+    method: "POST"
+    url: "/api/auth/login"
+[2025-10-19 22:18:12.752 -0500] [34mDEBUG[39m (60504): [36mIncoming request[39m
+    method: "GET"
+    url: "/api/auth/me"
+[2025-10-19 22:18:12.758 -0500] [34mDEBUG[39m (60504): [36mIncoming request[39m
+    method: "GET"
+    url: "/api/inventory/products"
+[2025-10-19 22:18:12.766 -0500] [34mDEBUG[39m (60504): [36mIncoming request[39m
+    method: "GET"
+    url: "/api/inventory/stock"
+[2025-10-19 22:18:12.769 -0500] [34mDEBUG[39m (60504): [36mIncoming request[39m
+    method: "GET"
+    url: "/api/procurement/suppliers"
+[2025-10-19 22:18:12.772 -0500] [34mDEBUG[39m (60504): [36mIncoming request[39m
+    method: "GET"
+    url: "/api/inventory/warehouses"
+[2025-10-19 22:18:24.313 -0500] [34mDEBUG[39m (60504): [36mIncoming request[39m
+    method: "POST"
+    url: "/api/auth/login"
+[2025-10-19 22:18:24.501 -0500] [34mDEBUG[39m (60504): [36mIncoming request[39m
+    method: "GET"
+    url: "/api/inventory/warehouses"
+[2025-10-19 22:18:24.511 -0500] [34mDEBUG[39m (60504): [36mIncoming request[39m
+    method: "GET"
+    url: "/api/crm/customers"
+[2025-10-19 22:19:12.932 -0500] [34mDEBUG[39m (60504): [36mIncoming request[39m
+    method: "GET"
+    url: "/api/inventory/stock"
+[2025-10-19 22:20:12.961 -0500] [34mDEBUG[39m (60504): [36mIncoming request[39m
+    method: "GET"
+    url: "/api/inventory/stock"
+[2025-10-19 22:20:27.529 -0500] [34mDEBUG[39m (60504): [36mIncoming request[39m
+    method: "POST"
+    url: "/api/inventory/scans"
+[2025-10-19 22:32:12.995 -0500] [34mDEBUG[39m (60504): [36mIncoming request[39m
+    method: "GET"
+    url: "/api/inventory/stock"
+[2025-10-19 22:36:45.986 -0500] [34mDEBUG[39m (60504): [36mIncoming request[39m
+    method: "POST"
+    url: "/api/inventory/scans"
+[2025-10-19 22:52:21.897 -0500] [34mDEBUG[39m (60504): [36mIncoming request[39m
+    method: "GET"
+    url: "/api/inventory/warehouses"
+[2025-10-19 22:52:21.907 -0500] [34mDEBUG[39m (60504): [36mIncoming request[39m
+    method: "GET"
+    url: "/api/crm/customers"
+[2025-10-19 22:52:54.296 -0500] [34mDEBUG[39m (60504): [36mIncoming request[39m
+    method: "POST"
+    url: "/api/inventory/scans"
+[2025-10-19 22:52:59.221 -0500] [34mDEBUG[39m (60504): [36mIncoming request[39m
+    method: "POST"
+    url: "/api/sales/orders"
+[2025-10-19 22:52:59.322 -0500] [32mINFO[39m (60504): [36mSales order created[39m
+    orderId: "f9bcc8ff-d014-4f8e-9399-c76300f5f0c7"
+[2025-10-19 22:52:59.351 -0500] [34mDEBUG[39m (60504): [36mIncoming request[39m
+    method: "POST"
+    url: "/api/sales/orders/f9bcc8ff-d014-4f8e-9399-c76300f5f0c7/invoices"
+[2025-10-19 22:52:59.366 -0500] [32mINFO[39m (60504): [36mInvoice created[39m
+    invoiceId: "a388e75e-d6b1-4a2e-be71-236e2655b1f2"
+    orderId: "f9bcc8ff-d014-4f8e-9399-c76300f5f0c7"
+[2025-10-19 22:55:36.854 -0500] [34mDEBUG[39m (60504): [36mIncoming request[39m
+    method: "GET"
+    url: "/api/inventory/stock"
+[INFO] 22:56:27 Restarting: c:\Users\hansk\OneDrive\Documentos\ERP\backend\src\modules\pos\pos.schema.ts has been modified
+Error: listen EADDRINUSE: address already in use :::3000
+    at Server.setupListenHandle [as _listen2] (node:net:1904:16)
+    at listenInCluster (node:net:1961:12)
+    at Server.listen (node:net:2063:7)
+    at Function.listen (c:\Users\hansk\OneDrive\Documentos\ERP\backend\node_modules\express\lib\application.js:635:24)
+    at start (c:\Users\hansk\OneDrive\Documentos\ERP\backend\src\server.ts:10:9)
+[ERROR] 22:56:32 Error: listen EADDRINUSE: address already in use :::3000
+[INFO] 22:56:36 Restarting: c:\Users\hansk\OneDrive\Documentos\ERP\backend\src\modules\pos\pos.service.ts has been modified
+Error: listen EADDRINUSE: address already in use :::3000
+    at Server.setupListenHandle [as _listen2] (node:net:1904:16)
+    at listenInCluster (node:net:1961:12)
+    at Server.listen (node:net:2063:7)
+    at Function.listen (c:\Users\hansk\OneDrive\Documentos\ERP\backend\node_modules\express\lib\application.js:635:24)
+    at start (c:\Users\hansk\OneDrive\Documentos\ERP\backend\src\server.ts:10:9)
+[ERROR] 22:56:39 Error: listen EADDRINUSE: address already in use :::3000
+[INFO] 23:42:08 Restarting: c:\Users\hansk\OneDrive\Documentos\ERP\backend\src\modules\pos\pos.service.ts has been modified
+Error: listen EADDRINUSE: address already in use :::3000
+    at Server.setupListenHandle [as _listen2] (node:net:1904:16)
+    at listenInCluster (node:net:1961:12)
+    at Server.listen (node:net:2063:7)
+    at Function.listen (c:\Users\hansk\OneDrive\Documentos\ERP\backend\node_modules\express\lib\application.js:635:24)
+    at start (c:\Users\hansk\OneDrive\Documentos\ERP\backend\src\server.ts:10:9)
+[ERROR] 23:42:10 Error: listen EADDRINUSE: address already in use :::3000
+[INFO] 00:05:14 Restarting: c:\Users\hansk\OneDrive\Documentos\ERP\backend\src\modules\pos\pos.service.ts has been modified
+Error: listen EADDRINUSE: address already in use :::3000
+    at Server.setupListenHandle [as _listen2] (node:net:1904:16)
+    at listenInCluster (node:net:1961:12)
+    at Server.listen (node:net:2063:7)
+    at Function.listen (c:\Users\hansk\OneDrive\Documentos\ERP\backend\node_modules\express\lib\application.js:635:24)
+    at start (c:\Users\hansk\OneDrive\Documentos\ERP\backend\src\server.ts:10:9)
+[ERROR] 00:05:16 Error: listen EADDRINUSE: address already in use :::3000
+[INFO] 00:05:30 Restarting: c:\Users\hansk\OneDrive\Documentos\ERP\backend\src\modules\pos\pos.service.ts has been modified
+Error: listen EADDRINUSE: address already in use :::3000
+    at Server.setupListenHandle [as _listen2] (node:net:1904:16)
+    at listenInCluster (node:net:1961:12)
+    at Server.listen (node:net:2063:7)
+    at Function.listen (c:\Users\hansk\OneDrive\Documentos\ERP\backend\node_modules\express\lib\application.js:635:24)
+    at start (c:\Users\hansk\OneDrive\Documentos\ERP\backend\src\server.ts:10:9)
+[ERROR] 00:05:32 Error: listen EADDRINUSE: address already in use :::3000
+[INFO] 11:11:45 Restarting: c:\Users\hansk\OneDrive\Documentos\ERP\backend\src\server.ts has been modified
+[2025-10-21 11:11:52.470 -0500] [32mINFO[39m (33912): [36mDatabase connection established[39m
+[2025-10-21 11:11:52.491 -0500] [31mERROR[39m (33912): [36mFailed to start server[39m
+    error: {}
+[INFO] 11:12:11 Restarting: c:\Users\hansk\OneDrive\Documentos\ERP\backend\src\middleware\auth.ts has been modified
+[2025-10-21 11:12:14.988 -0500] [32mINFO[39m (45172): [36mDatabase connection established[39m
+[2025-10-21 11:12:15.011 -0500] [31mERROR[39m (45172): [36mFailed to start server[39m
+    error: {}
+[INFO] 11:12:48 Restarting: c:\Users\hansk\OneDrive\Documentos\ERP\backend\src\modules\auth\auth.service.ts has been modified
+[2025-10-21 11:12:53.349 -0500] [32mINFO[39m (52772): [36mDatabase connection established[39m
+[2025-10-21 11:12:53.366 -0500] [31mERROR[39m (52772): [36mFailed to start server[39m
+    error: {}
+[INFO] 11:13:03 Restarting: c:\Users\hansk\OneDrive\Documentos\ERP\backend\src\modules\auth\auth.schema.ts has been modified
+[2025-10-21 11:13:07.284 -0500] [32mINFO[39m (43812): [36mDatabase connection established[39m
+[2025-10-21 11:13:07.303 -0500] [31mERROR[39m (43812): [36mFailed to start server[39m
+    error: {}
+[INFO] 11:13:40 Restarting: c:\Users\hansk\OneDrive\Documentos\ERP\backend\src\modules\auth\auth.service.ts has been modified
+[2025-10-21 11:13:43.826 -0500] [32mINFO[39m (10864): [36mDatabase connection established[39m
+[2025-10-21 11:13:43.838 -0500] [31mERROR[39m (10864): [36mFailed to start server[39m
+    error: {}
+[INFO] 11:13:58 Restarting: c:\Users\hansk\OneDrive\Documentos\ERP\backend\src\modules\auth\auth.service.ts has been modified
+[2025-10-21 11:14:01.930 -0500] [32mINFO[39m (2716): [36mDatabase connection established[39m
+[2025-10-21 11:14:01.936 -0500] [31mERROR[39m (2716): [36mFailed to start server[39m
+    error: {}
+[INFO] 11:14:11 Restarting: c:\Users\hansk\OneDrive\Documentos\ERP\backend\src\modules\auth\auth.service.ts has been modified
+[2025-10-21 11:14:15.639 -0500] [32mINFO[39m (27892): [36mDatabase connection established[39m
+[2025-10-21 11:14:15.655 -0500] [31mERROR[39m (27892): [36mFailed to start server[39m
+    error: {}
+[INFO] 11:14:35 Restarting: c:\Users\hansk\OneDrive\Documentos\ERP\backend\src\modules\auth\auth.routes.ts has been modified
+[2025-10-21 11:14:38.460 -0500] [32mINFO[39m (7352): [36mDatabase connection established[39m
+[2025-10-21 11:14:38.469 -0500] [31mERROR[39m (7352): [36mFailed to start server[39m
+    error: {}
+[INFO] 11:15:23 Restarting: c:\Users\hansk\OneDrive\Documentos\ERP\backend\src\modules\pos\pos.routes.ts has been modified
+[2025-10-21 11:15:27.568 -0500] [32mINFO[39m (53660): [36mDatabase connection established[39m
+[2025-10-21 11:15:27.584 -0500] [31mERROR[39m (53660): [36mFailed to start server[39m
+    error: {}
+[INFO] 11:15:28 Restarting: c:\Users\hansk\OneDrive\Documentos\ERP\backend\src\modules\pos\pos.routes.ts has been modified
+[2025-10-21 11:15:32.227 -0500] [32mINFO[39m (14324): [36mDatabase connection established[39m
+[2025-10-21 11:15:32.243 -0500] [31mERROR[39m (14324): [36mFailed to start server[39m
+    error: {}
+[INFO] 11:15:39 Restarting: c:\Users\hansk\OneDrive\Documentos\ERP\backend\src\modules\pos\pos.routes.ts has been modified
+[INFO] 11:15:44 Restarting: c:\Users\hansk\OneDrive\Documentos\ERP\backend\src\modules\pos\pos.routes.ts has been modified
+[2025-10-21 11:15:47.929 -0500] [32mINFO[39m (39240): [36mDatabase connection established[39m
+[2025-10-21 11:15:47.935 -0500] [31mERROR[39m (39240): [36mFailed to start server[39m
+    error: {}
+[INFO] 11:15:52 Restarting: c:\Users\hansk\OneDrive\Documentos\ERP\backend\src\modules\pos\pos.routes.ts has been modified
+[2025-10-21 11:15:55.612 -0500] [32mINFO[39m (58260): [36mDatabase connection established[39m
+[2025-10-21 11:15:55.624 -0500] [31mERROR[39m (58260): [36mFailed to start server[39m
+    error: {}
+[INFO] 11:15:57 Restarting: c:\Users\hansk\OneDrive\Documentos\ERP\backend\src\modules\pos\pos.routes.ts has been modified
+[2025-10-21 11:16:00.850 -0500] [32mINFO[39m (30208): [36mDatabase connection established[39m
+[2025-10-21 11:16:00.859 -0500] [31mERROR[39m (30208): [36mFailed to start server[39m
+    error: {}
+[INFO] 11:16:04 Restarting: c:\Users\hansk\OneDrive\Documentos\ERP\backend\src\modules\pos\pos.routes.ts has been modified
+[2025-10-21 11:16:07.562 -0500] [32mINFO[39m (18580): [36mDatabase connection established[39m
+[2025-10-21 11:16:07.577 -0500] [31mERROR[39m (18580): [36mFailed to start server[39m
+    error: {}
+[INFO] 11:16:08 Restarting: c:\Users\hansk\OneDrive\Documentos\ERP\backend\src\modules\pos\pos.routes.ts has been modified
+[2025-10-21 11:16:12.264 -0500] [32mINFO[39m (44328): [36mDatabase connection established[39m
+[2025-10-21 11:16:12.283 -0500] [31mERROR[39m (44328): [36mFailed to start server[39m
+    error: {}
+[INFO] 11:16:15 Restarting: c:\Users\hansk\OneDrive\Documentos\ERP\backend\src\modules\pos\pos.routes.ts has been modified
+[2025-10-21 11:16:19.304 -0500] [32mINFO[39m (39168): [36mDatabase connection established[39m
+[2025-10-21 11:16:19.321 -0500] [31mERROR[39m (39168): [36mFailed to start server[39m
+    error: {}
+[INFO] 11:16:21 Restarting: c:\Users\hansk\OneDrive\Documentos\ERP\backend\src\modules\pos\pos.routes.ts has been modified
+[2025-10-21 11:16:26.412 -0500] [32mINFO[39m (34080): [36mDatabase connection established[39m
+[2025-10-21 11:16:26.432 -0500] [31mERROR[39m (34080): [36mFailed to start server[39m
+    error: {}
+[INFO] 11:16:28 Restarting: c:\Users\hansk\OneDrive\Documentos\ERP\backend\src\modules\pos\pos.routes.ts has been modified
+[2025-10-21 11:16:31.489 -0500] [32mINFO[39m (10376): [36mDatabase connection established[39m
+[2025-10-21 11:16:31.499 -0500] [31mERROR[39m (10376): [36mFailed to start server[39m
+    error: {}
+[INFO] 11:16:35 Restarting: c:\Users\hansk\OneDrive\Documentos\ERP\backend\src\modules\pos\pos.routes.ts has been modified
+[2025-10-21 11:16:38.803 -0500] [32mINFO[39m (62624): [36mDatabase connection established[39m
+[2025-10-21 11:16:38.814 -0500] [31mERROR[39m (62624): [36mFailed to start server[39m
+    error: {}
+[INFO] 11:16:42 Restarting: c:\Users\hansk\OneDrive\Documentos\ERP\backend\src\modules\pos\pos.routes.ts has been modified
+[2025-10-21 11:16:47.399 -0500] [32mINFO[39m (7808): [36mDatabase connection established[39m
+[2025-10-21 11:16:47.411 -0500] [31mERROR[39m (7808): [36mFailed to start server[39m
+    error: {}
+[INFO] 11:16:53 Restarting: c:\Users\hansk\OneDrive\Documentos\ERP\backend\src\modules\pos\pos.routes.ts has been modified
+[2025-10-21 11:16:57.371 -0500] [32mINFO[39m (54040): [36mDatabase connection established[39m
+[2025-10-21 11:16:57.384 -0500] [31mERROR[39m (54040): [36mFailed to start server[39m
+    error: {}
+[INFO] 11:16:59 Restarting: c:\Users\hansk\OneDrive\Documentos\ERP\backend\src\modules\pos\pos.routes.ts has been modified
+[2025-10-21 11:17:02.984 -0500] [32mINFO[39m (41668): [36mDatabase connection established[39m
+[2025-10-21 11:17:02.996 -0500] [31mERROR[39m (41668): [36mFailed to start server[39m
+    error: {}
+[INFO] 11:17:09 Restarting: c:\Users\hansk\OneDrive\Documentos\ERP\backend\src\modules\pos\pos.routes.ts has been modified
+[2025-10-21 11:17:12.808 -0500] [32mINFO[39m (47932): [36mDatabase connection established[39m
+[2025-10-21 11:17:12.833 -0500] [31mERROR[39m (47932): [36mFailed to start server[39m
+    error: {}
+[INFO] 12:10:11 Restarting: c:\Users\hansk\OneDrive\Documentos\ERP\backend\src\shared\permissions.ts has been modified
+[2025-10-21 12:10:13.738 -0500] [31mERROR[39m (60392): [36mFailed to connect to database[39m
+    error: {
+      "clientVersion": "5.22.0",
+      "isRetryable": false,
+      "name": "InvalidDatasourceError",
+      "code": "P6001"
+    }
+[2025-10-21 12:10:13.739 -0500] [31mERROR[39m (60392): [36mFailed to start server[39m
+    error: {
+      "clientVersion": "5.22.0",
+      "isRetryable": false,
+      "name": "InvalidDatasourceError",
+      "code": "P6001"
+    }
+[INFO] 12:33:34 Restarting: c:\Users\hansk\OneDrive\Documentos\ERP\backend\src\modules\pos\pos.schema.ts has been modified
+Compilation error in c:\Users\hansk\OneDrive\Documentos\ERP\backend\src\modules\pos\pos.schema.ts
+[ERROR] 12:33:36 ⨯ Unable to compile TypeScript:
+src/modules/pos/pos.schema.ts(22,154): error TS1127: Invalid character.
+src/modules/pos/pos.schema.ts(22,158): error TS1005: ',' expected.
+
+[INFO] 12:36:40 Restarting: c:\Users\hansk\OneDrive\Documentos\ERP\backend\src\modules\pos\pos.schema.ts has been modified
+Compilation error in c:\Users\hansk\OneDrive\Documentos\ERP\backend\src\modules\pos\pos.service.ts
+[ERROR] 12:36:41 ⨯ Unable to compile TypeScript:
+src/modules/pos/pos.service.ts(428,26): error TS1005: ',' expected.
+src/modules/pos/pos.service.ts(428,34): error TS1005: ',' expected.
+src/modules/pos/pos.service.ts(428,37): error TS1005: ',' expected.
+src/modules/pos/pos.service.ts(434,67): error TS1127: Invalid character.
+src/modules/pos/pos.service.ts(434,69): error TS1127: Invalid character.
+src/modules/pos/pos.service.ts(434,70): error TS1434: Unexpected keyword or identifier.
+src/modules/pos/pos.service.ts(434,80): error TS1127: Invalid character.
+src/modules/pos/pos.service.ts(434,81): error TS1434: Unexpected keyword or identifier.
+src/modules/pos/pos.service.ts(434,119): error TS1127: Invalid character.
+src/modules/pos/pos.service.ts(434,129): error TS1005: ',' expected.
+src/modules/pos/pos.service.ts(434,136): error TS1127: Invalid character.
+src/modules/pos/pos.service.ts(434,148): error TS1005: ',' expected.
+src/modules/pos/pos.service.ts(434,155): error TS1127: Invalid character.
+src/modules/pos/pos.service.ts(434,167): error TS1005: ',' expected.
+src/modules/pos/pos.service.ts(434,194): error TS1127: Invalid character.
+src/modules/pos/pos.service.ts(434,206): error TS1005: ',' expected.
+src/modules/pos/pos.service.ts(434,225): error TS1127: Invalid character.
+src/modules/pos/pos.service.ts(434,237): error TS1005: ',' expected.
+src/modules/pos/pos.service.ts(434,252): error TS1005: ',' expected.
+src/modules/pos/pos.service.ts(434,260): error TS1005: ',' expected.
+src/modules/pos/pos.service.ts(434,263): error TS1005: ',' expected.
+src/modules/pos/pos.service.ts(434,272): error TS1005: ',' expected.
+src/modules/pos/pos.service.ts(434,281): error TS1005: ',' expected.
+src/modules/pos/pos.service.ts(434,288): error TS1127: Invalid character.
+src/modules/pos/pos.service.ts(434,300): error TS1005: ',' expected.
+src/modules/pos/pos.service.ts(434,308): error TS1005: ',' expected.
+src/modules/pos/pos.service.ts(434,379): error TS1127: Invalid character.
+src/modules/pos/pos.service.ts(434,389): error TS1005: ',' expected.
+src/modules/pos/pos.service.ts(434,390): error TS1127: Invalid character.
+src/modules/pos/pos.service.ts(434,401): error TS1127: Invalid character.
+src/modules/pos/pos.service.ts(434,409): error TS1005: ',' expected.
+src/modules/pos/pos.service.ts(434,416): error TS1127: Invalid character.
+src/modules/pos/pos.service.ts(437,4): error TS1128: Declaration or statement expected.
+src/modules/pos/pos.service.ts(438,1): error TS1128: Declaration or statement expected.
+
+[INFO] 12:37:14 Restarting: c:\Users\hansk\OneDrive\Documentos\ERP\backend\src\modules\pos\pos.service.ts has been modified
+[2025-10-21 12:37:15.037 -0500] [32mINFO[39m (11420): [36mDatabase connection established[39m
+[2025-10-21 12:37:15.104 -0500] [32mINFO[39m (11420): [36mERP backend running on port 3000[39m
+[INFO] 13:01:28 Restarting: c:\Users\hansk\OneDrive\Documentos\ERP\backend\src\modules\pos\pos.schema.ts has been modified
+Error: listen EADDRINUSE: address already in use :::3000
+    at Server.setupListenHandle [as _listen2] (node:net:1904:16)
+    at listenInCluster (node:net:1961:12)
+    at Server.listen (node:net:2063:7)
+    at Function.listen (c:\Users\hansk\OneDrive\Documentos\ERP\backend\node_modules\express\lib\application.js:635:24)
+    at start (c:\Users\hansk\OneDrive\Documentos\ERP\backend\src\server.ts:12:9)
+[ERROR] 13:01:30 Error: listen EADDRINUSE: address already in use :::3000
+[INFO] 13:11:45 Restarting: c:\Users\hansk\OneDrive\Documentos\ERP\backend\src\modules\pos\pos.service.ts has been modified
+[2025-10-21 13:11:46.800 -0500] [32mINFO[39m (20788): [36mDatabase connection established[39m
+Error: listen EADDRINUSE: address already in use :::3000
+    at Server.setupListenHandle [as _listen2] (node:net:1904:16)
+    at listenInCluster (node:net:1961:12)
+    at Server.listen (node:net:2063:7)
+    at Function.listen (c:\Users\hansk\OneDrive\Documentos\ERP\backend\node_modules\express\lib\application.js:635:24)
+    at start (c:\Users\hansk\OneDrive\Documentos\ERP\backend\src\server.ts:12:9)
+[ERROR] 13:11:46 Error: listen EADDRINUSE: address already in use :::3000
+[INFO] 13:13:52 Restarting: c:\Users\hansk\OneDrive\Documentos\ERP\backend\src\modules\pos\pos.service.ts has been modified
+[2025-10-21 13:13:54.078 -0500] [32mINFO[39m (56444): [36mDatabase connection established[39m
+[2025-10-21 13:13:54.128 -0500] [32mINFO[39m (56444): [36mERP backend running on port 3000[39m
+[INFO] 13:14:01 Restarting: c:\Users\hansk\OneDrive\Documentos\ERP\backend\src\modules\pos\pos.service.ts has been modified
+Error: listen EADDRINUSE: address already in use :::3000
+    at Server.setupListenHandle [as _listen2] (node:net:1904:16)
+    at listenInCluster (node:net:1961:12)
+    at Server.listen (node:net:2063:7)
+    at Function.listen (c:\Users\hansk\OneDrive\Documentos\ERP\backend\node_modules\express\lib\application.js:635:24)
+    at start (c:\Users\hansk\OneDrive\Documentos\ERP\backend\src\server.ts:12:9)
+[ERROR] 13:14:03 Error: listen EADDRINUSE: address already in use :::3000
+[INFO] 13:14:13 Restarting: c:\Users\hansk\OneDrive\Documentos\ERP\backend\src\modules\pos\pos.service.ts has been modified
+Error: listen EADDRINUSE: address already in use :::3000
+    at Server.setupListenHandle [as _listen2] (node:net:1904:16)
+    at listenInCluster (node:net:1961:12)
+    at Server.listen (node:net:2063:7)
+    at Function.listen (c:\Users\hansk\OneDrive\Documentos\ERP\backend\node_modules\express\lib\application.js:635:24)
+    at start (c:\Users\hansk\OneDrive\Documentos\ERP\backend\src\server.ts:12:9)
+[ERROR] 13:14:15 Error: listen EADDRINUSE: address already in use :::3000
+[INFO] 13:17:10 Restarting: c:\Users\hansk\OneDrive\Documentos\ERP\backend\src\modules\pos\pos.service.ts has been modified
+Error: listen EADDRINUSE: address already in use :::3000
+    at Server.setupListenHandle [as _listen2] (node:net:1904:16)
+    at listenInCluster (node:net:1961:12)
+    at Server.listen (node:net:2063:7)
+    at Function.listen (c:\Users\hansk\OneDrive\Documentos\ERP\backend\node_modules\express\lib\application.js:635:24)
+    at start (c:\Users\hansk\OneDrive\Documentos\ERP\backend\src\server.ts:12:9)
+[ERROR] 13:17:11 Error: listen EADDRINUSE: address already in use :::3000
+[INFO] 13:18:37 Restarting: c:\Users\hansk\OneDrive\Documentos\ERP\backend\src\modules\pos\pos.service.ts has been modified
+Error: listen EADDRINUSE: address already in use :::3000
+    at Server.setupListenHandle [as _listen2] (node:net:1904:16)
+    at listenInCluster (node:net:1961:12)
+    at Server.listen (node:net:2063:7)
+    at Function.listen (c:\Users\hansk\OneDrive\Documentos\ERP\backend\node_modules\express\lib\application.js:635:24)
+    at start (c:\Users\hansk\OneDrive\Documentos\ERP\backend\src\server.ts:12:9)
+[ERROR] 13:18:39 Error: listen EADDRINUSE: address already in use :::3000
+[INFO] 13:18:51 Restarting: c:\Users\hansk\OneDrive\Documentos\ERP\backend\src\modules\pos\pos.service.ts has been modified
+[2025-10-21 13:18:52.365 -0500] [32mINFO[39m (24220): [36mDatabase connection established[39m
+[2025-10-21 13:18:52.441 -0500] [32mINFO[39m (24220): [36mERP backend running on port 3000[39m
+[INFO] 13:19:26 Restarting: c:\Users\hansk\OneDrive\Documentos\ERP\backend\src\modules\pos\pos.service.ts has been modified
+Error: listen EADDRINUSE: address already in use :::3000
+    at Server.setupListenHandle [as _listen2] (node:net:1904:16)
+    at listenInCluster (node:net:1961:12)
+    at Server.listen (node:net:2063:7)
+    at Function.listen (c:\Users\hansk\OneDrive\Documentos\ERP\backend\node_modules\express\lib\application.js:635:24)
+    at start (c:\Users\hansk\OneDrive\Documentos\ERP\backend\src\server.ts:12:9)
+[ERROR] 13:19:28 Error: listen EADDRINUSE: address already in use :::3000
+[INFO] 13:19:36 Restarting: c:\Users\hansk\OneDrive\Documentos\ERP\backend\src\modules\pos\pos.service.ts has been modified
+[2025-10-21 13:19:38.016 -0500] [32mINFO[39m (56892): [36mDatabase connection established[39m
+Error: listen EADDRINUSE: address already in use :::3000
+    at Server.setupListenHandle [as _listen2] (node:net:1904:16)
+    at listenInCluster (node:net:1961:12)
+    at Server.listen (node:net:2063:7)
+    at Function.listen (c:\Users\hansk\OneDrive\Documentos\ERP\backend\node_modules\express\lib\application.js:635:24)
+    at start (c:\Users\hansk\OneDrive\Documentos\ERP\backend\src\server.ts:12:9)
+[ERROR] 13:19:38 Error: listen EADDRINUSE: address already in use :::3000
+[INFO] 13:19:50 Restarting: c:\Users\hansk\OneDrive\Documentos\ERP\backend\src\modules\pos\pos.service.ts has been modified
+Error: listen EADDRINUSE: address already in use :::3000
+    at Server.setupListenHandle [as _listen2] (node:net:1904:16)
+    at listenInCluster (node:net:1961:12)
+    at Server.listen (node:net:2063:7)
+    at Function.listen (c:\Users\hansk\OneDrive\Documentos\ERP\backend\node_modules\express\lib\application.js:635:24)
+    at start (c:\Users\hansk\OneDrive\Documentos\ERP\backend\src\server.ts:12:9)
+[ERROR] 13:19:52 Error: listen EADDRINUSE: address already in use :::3000
+[INFO] 13:20:18 Restarting: c:\Users\hansk\OneDrive\Documentos\ERP\backend\src\modules\pos\pos.service.ts has been modified
+Error: listen EADDRINUSE: address already in use :::3000
+    at Server.setupListenHandle [as _listen2] (node:net:1904:16)
+    at listenInCluster (node:net:1961:12)
+    at Server.listen (node:net:2063:7)
+    at Function.listen (c:\Users\hansk\OneDrive\Documentos\ERP\backend\node_modules\express\lib\application.js:635:24)
+    at start (c:\Users\hansk\OneDrive\Documentos\ERP\backend\src\server.ts:12:9)
+[ERROR] 13:20:19 Error: listen EADDRINUSE: address already in use :::3000
+[INFO] 13:21:20 Restarting: c:\Users\hansk\OneDrive\Documentos\ERP\backend\src\modules\pos\pos.service.ts has been modified
+Error: listen EADDRINUSE: address already in use :::3000
+    at Server.setupListenHandle [as _listen2] (node:net:1904:16)
+    at listenInCluster (node:net:1961:12)
+    at Server.listen (node:net:2063:7)
+    at Function.listen (c:\Users\hansk\OneDrive\Documentos\ERP\backend\node_modules\express\lib\application.js:635:24)
+    at start (c:\Users\hansk\OneDrive\Documentos\ERP\backend\src\server.ts:12:9)
+[ERROR] 13:21:21 Error: listen EADDRINUSE: address already in use :::3000
+[INFO] 13:39:44 Restarting: c:\Users\hansk\OneDrive\Documentos\ERP\backend\src\modules\auth\auth.service.ts has been modified
+Compilation error in c:\Users\hansk\OneDrive\Documentos\ERP\backend\src\modules\auth\auth.service.ts
+[ERROR] 13:39:45 ⨯ Unable to compile TypeScript:
+src/modules/auth/auth.service.ts(11,31): error TS1127: Invalid character.
+src/modules/auth/auth.service.ts(11,35): error TS1005: ',' expected.
+src/modules/auth/auth.service.ts(11,54): error TS1127: Invalid character.
+
+[INFO] 13:39:57 Restarting: c:\Users\hansk\OneDrive\Documentos\ERP\backend\src\modules\auth\auth.service.ts has been modified
+Compilation error in c:\Users\hansk\OneDrive\Documentos\ERP\backend\src\modules\auth\auth.service.ts
+[ERROR] 13:39:58 ⨯ Unable to compile TypeScript:
+src/modules/auth/auth.service.ts(11,31): error TS1127: Invalid character.
+src/modules/auth/auth.service.ts(11,35): error TS1005: ',' expected.
+src/modules/auth/auth.service.ts(11,54): error TS1127: Invalid character.
+src/modules/auth/auth.service.ts(63,15): error TS1127: Invalid character.
+src/modules/auth/auth.service.ts(63,17): error TS1127: Invalid character.
+src/modules/auth/auth.service.ts(63,18): error TS1434: Unexpected keyword or identifier.
+src/modules/auth/auth.service.ts(63,50): error TS1127: Invalid character.
+src/modules/auth/auth.service.ts(63,52): error TS1127: Invalid character.
+src/modules/auth/auth.service.ts(63,60): error TS1005: ',' expected.
+src/modules/auth/auth.service.ts(63,79): error TS1127: Invalid character.
+src/modules/auth/auth.service.ts(63,81): error TS1127: Invalid character.
+src/modules/auth/auth.service.ts(63,89): error TS1005: ',' expected.
+src/modules/auth/auth.service.ts(63,110): error TS1127: Invalid character.
+src/modules/auth/auth.service.ts(63,112): error TS1127: Invalid character.
+src/modules/auth/auth.service.ts(63,120): error TS1005: ',' expected.
+src/modules/auth/auth.service.ts(63,138): error TS1127: Invalid character.
+src/modules/auth/auth.service.ts(63,140): error TS1127: Invalid character.
+src/modules/auth/auth.service.ts(63,148): error TS1005: ',' expected.
+src/modules/auth/auth.service.ts(63,209): error TS1127: Invalid character.
+src/modules/auth/auth.service.ts(63,211): error TS1127: Invalid character.
+src/modules/auth/auth.service.ts(63,220): error TS1127: Invalid character.
+src/modules/auth/auth.service.ts(63,222): error TS1127: Invalid character.
+src/modules/auth/auth.service.ts(63,224): error TS1127: Invalid character.
+src/modules/auth/auth.service.ts(63,226): error TS1127: Invalid character.
+src/modules/auth/auth.service.ts(63,227): error TS1434: Unexpected keyword or identifier.
+
+[INFO] 13:40:09 Restarting: c:\Users\hansk\OneDrive\Documentos\ERP\backend\src\modules\auth\auth.service.ts has been modified
+Compilation error in c:\Users\hansk\OneDrive\Documentos\ERP\backend\src\modules\auth\auth.service.ts
+[ERROR] 13:40:10 ⨯ Unable to compile TypeScript:
+src/modules/auth/auth.service.ts(11,31): error TS1127: Invalid character.
+src/modules/auth/auth.service.ts(11,35): error TS1005: ',' expected.
+src/modules/auth/auth.service.ts(11,54): error TS1127: Invalid character.
+src/modules/auth/auth.service.ts(63,15): error TS1127: Invalid character.
+src/modules/auth/auth.service.ts(63,17): error TS1127: Invalid character.
+src/modules/auth/auth.service.ts(63,18): error TS1434: Unexpected keyword or identifier.
+src/modules/auth/auth.service.ts(63,50): error TS1127: Invalid character.
+src/modules/auth/auth.service.ts(63,52): error TS1127: Invalid character.
+src/modules/auth/auth.service.ts(63,60): error TS1005: ',' expected.
+src/modules/auth/auth.service.ts(63,79): error TS1127: Invalid character.
+src/modules/auth/auth.service.ts(63,81): error TS1127: Invalid character.
+src/modules/auth/auth.service.ts(63,89): error TS1005: ',' expected.
+src/modules/auth/auth.service.ts(63,110): error TS1127: Invalid character.
+src/modules/auth/auth.service.ts(63,112): error TS1127: Invalid character.
+src/modules/auth/auth.service.ts(63,120): error TS1005: ',' expected.
+src/modules/auth/auth.service.ts(63,138): error TS1127: Invalid character.
+src/modules/auth/auth.service.ts(63,140): error TS1127: Invalid character.
+src/modules/auth/auth.service.ts(63,148): error TS1005: ',' expected.
+src/modules/auth/auth.service.ts(63,209): error TS1127: Invalid character.
+src/modules/auth/auth.service.ts(63,211): error TS1127: Invalid character.
+src/modules/auth/auth.service.ts(63,220): error TS1127: Invalid character.
+src/modules/auth/auth.service.ts(63,222): error TS1127: Invalid character.
+src/modules/auth/auth.service.ts(63,224): error TS1127: Invalid character.
+src/modules/auth/auth.service.ts(63,226): error TS1127: Invalid character.
+src/modules/auth/auth.service.ts(63,227): error TS1434: Unexpected keyword or identifier.
+src/modules/auth/auth.service.ts(70,16): error TS1127: Invalid character.
+src/modules/auth/auth.service.ts(70,18): error TS1127: Invalid character.
+src/modules/auth/auth.service.ts(70,19): error TS1434: Unexpected keyword or identifier.
+src/modules/auth/auth.service.ts(70,51): error TS1127: Invalid character.
+src/modules/auth/auth.service.ts(70,53): error TS1127: Invalid character.
+src/modules/auth/auth.service.ts(70,61): error TS1005: ',' expected.
+src/modules/auth/auth.service.ts(70,77): error TS1127: Invalid character.
+src/modules/auth/auth.service.ts(70,79): error TS1127: Invalid character.
+src/modules/auth/auth.service.ts(70,87): error TS1005: ',' expected.
+src/modules/auth/auth.service.ts(70,105): error TS1127: Invalid character.
+src/modules/auth/auth.service.ts(70,107): error TS1127: Invalid character.
+src/modules/auth/auth.service.ts(70,115): error TS1005: ',' expected.
+src/modules/auth/auth.service.ts(70,136): error TS1127: Invalid character.
+src/modules/auth/auth.service.ts(70,138): error TS1127: Invalid character.
+src/modules/auth/auth.service.ts(70,146): error TS1005: ',' expected.
+src/modules/auth/auth.service.ts(70,164): error TS1127: Invalid character.
+src/modules/auth/auth.service.ts(70,166): error TS1127: Invalid character.
+src/modules/auth/auth.service.ts(70,174): error TS1005: ',' expected.
+src/modules/auth/auth.service.ts(70,238): error TS1127: Invalid character.
+src/modules/auth/auth.service.ts(70,240): error TS1127: Invalid character.
+src/modules/auth/auth.service.ts(70,249): error TS1127: Invalid character.
+src/modules/auth/auth.service.ts(70,251): error TS1127: Invalid character.
+src/modules/auth/auth.service.ts(70,253): error TS1127: Invalid character.
+src/modules/auth/auth.service.ts(70,255): error TS1127: Invalid character.
+src/modules/auth/auth.service.ts(70,256): error TS1434: Unexpected keyword or identifier.
+
+[INFO] 13:41:01 Restarting: c:\Users\hansk\OneDrive\Documentos\ERP\backend\src\modules\auth\auth.service.ts has been modified
+[ERROR] 13:41:02 ⨯ Unable to compile TypeScript:
+src/modules/auth/auth.service.ts(11,31): error TS1127: Invalid character.
+src/modules/auth/auth.service.ts(11,35): error TS1005: ',' expected.
+src/modules/auth/auth.service.ts(11,54): error TS1127: Invalid character.
+src/modules/auth/auth.service.ts(63,15): error TS1127: Invalid character.
+src/modules/auth/auth.service.ts(63,17): error TS1127: Invalid character.
+src/modules/auth/auth.service.ts(63,18): error TS1434: Unexpected keyword or identifier.
+src/modules/auth/auth.service.ts(63,50): error TS1127: Invalid character.
+src/modules/auth/auth.service.ts(63,52): error TS1127: Invalid character.
+src/modules/auth/auth.service.ts(63,60): error TS1005: ',' expected.
+src/modules/auth/auth.service.ts(63,79): error TS1127: Invalid character.
+src/modules/auth/auth.service.ts(63,81): error TS1127: Invalid character.
+src/modules/auth/auth.service.ts(63,89): error TS1005: ',' expected.
+src/modules/auth/auth.service.ts(63,110): error TS1127: Invalid character.
+src/modules/auth/auth.service.ts(63,112): error TS1127: Invalid character.
+src/modules/auth/auth.service.ts(63,120): error TS1005: ',' expected.
+src/modules/auth/auth.service.ts(63,138): error TS1127: Invalid character.
+src/modules/auth/auth.service.ts(63,140): error TS1127: Invalid character.
+src/modules/auth/auth.service.ts(63,148): error TS1005: ',' expected.
+src/modules/auth/auth.service.ts(63,209): error TS1127: Invalid character.
+src/modules/auth/auth.service.ts(63,211): error TS1127: Invalid character.
+src/modules/auth/auth.service.ts(63,220): error TS1127: Invalid character.
+src/modules/auth/auth.service.ts(63,222): error TS1127: Invalid character.
+src/modules/auth/auth.service.ts(63,224): error TS1127: Invalid character.
+src/modules/auth/auth.service.ts(63,226): error TS1127: Invalid character.
+src/modules/auth/auth.service.ts(63,227): error TS1434: Unexpected keyword or identifier.
+src/modules/auth/auth.service.ts(70,16): error TS1127: Invalid character.
+src/modules/auth/auth.service.ts(70,18): error TS1127: Invalid character.
+src/modules/auth/auth.service.ts(70,19): error TS1434: Unexpected keyword or identifier.
+src/modules/auth/auth.service.ts(70,51): error TS1127: Invalid character.
+src/modules/auth/auth.service.ts(70,53): error TS1127: Invalid character.
+src/modules/auth/auth.service.ts(70,61): error TS1005: ',' expected.
+src/modules/auth/auth.service.ts(70,77): error TS1127: Invalid character.
+src/modules/auth/auth.service.ts(70,79): error TS1127: Invalid character.
+src/modules/auth/auth.service.ts(70,87): error TS1005: ',' expected.
+src/modules/auth/auth.service.ts(70,105): error TS1127: Invalid character.
+src/modules/auth/auth.service.ts(70,107): error TS1127: Invalid character.
+src/modules/auth/auth.service.ts(70,115): error TS1005: ',' expected.
+src/modules/auth/auth.service.ts(70,136): error TS1127: Invalid character.
+src/modules/auth/auth.service.ts(70,138): error TS1127: Invalid character.
+src/modules/auth/auth.service.ts(70,146): error TS1005: ',' expected.
+src/modules/auth/auth.service.ts(70,164): error TS1127: Invalid character.
+src/modules/auth/auth.service.ts(70,166): error TS1127: Invalid character.
+src/modules/auth/auth.service.ts(70,174): error TS1005: ',' expected.
+src/modules/auth/auth.service.ts(70,238): error TS1127: Invalid character.
+src/modules/auth/auth.service.ts(70,240): error TS1127: Invalid character.
+src/modules/auth/auth.service.ts(70,249): error TS1127: Invalid character.
+src/modules/auth/auth.service.ts(70,251): error TS1127: Invalid character.
+src/modules/auth/auth.service.ts(70,253): error TS1127: Invalid character.
+src/modules/auth/auth.service.ts(70,255): error TS1127: Invalid character.
+src/modules/auth/auth.service.ts(70,256): error TS1434: Unexpected keyword or identifier.
+
+[INFO] 13:41:26 Restarting: c:\Users\hansk\OneDrive\Documentos\ERP\backend\src\modules\auth\auth.service.ts has been modified
+Compilation error in c:\Users\hansk\OneDrive\Documentos\ERP\backend\src\modules\auth\auth.service.ts
+[ERROR] 13:41:27 ⨯ Unable to compile TypeScript:
+src/modules/auth/auth.service.ts(11,31): error TS1127: Invalid character.
+src/modules/auth/auth.service.ts(11,33): error TS1127: Invalid character.
+src/modules/auth/auth.service.ts(11,37): error TS1005: ',' expected.
+src/modules/auth/auth.service.ts(11,56): error TS1127: Invalid character.
+src/modules/auth/auth.service.ts(11,58): error TS1127: Invalid character.
+src/modules/auth/auth.service.ts(63,15): error TS1127: Invalid character.
+src/modules/auth/auth.service.ts(63,17): error TS1127: Invalid character.
+src/modules/auth/auth.service.ts(63,18): error TS1434: Unexpected keyword or identifier.
+src/modules/auth/auth.service.ts(63,50): error TS1127: Invalid character.
+src/modules/auth/auth.service.ts(63,52): error TS1127: Invalid character.
+src/modules/auth/auth.service.ts(63,60): error TS1005: ',' expected.
+src/modules/auth/auth.service.ts(63,79): error TS1127: Invalid character.
+src/modules/auth/auth.service.ts(63,81): error TS1127: Invalid character.
+src/modules/auth/auth.service.ts(63,89): error TS1005: ',' expected.
+src/modules/auth/auth.service.ts(63,110): error TS1127: Invalid character.
+src/modules/auth/auth.service.ts(63,112): error TS1127: Invalid character.
+src/modules/auth/auth.service.ts(63,120): error TS1005: ',' expected.
+src/modules/auth/auth.service.ts(63,138): error TS1127: Invalid character.
+src/modules/auth/auth.service.ts(63,140): error TS1127: Invalid character.
+src/modules/auth/auth.service.ts(63,148): error TS1005: ',' expected.
+src/modules/auth/auth.service.ts(63,209): error TS1127: Invalid character.
+src/modules/auth/auth.service.ts(63,211): error TS1127: Invalid character.
+src/modules/auth/auth.service.ts(63,220): error TS1127: Invalid character.
+src/modules/auth/auth.service.ts(63,222): error TS1127: Invalid character.
+src/modules/auth/auth.service.ts(63,224): error TS1127: Invalid character.
+src/modules/auth/auth.service.ts(63,226): error TS1127: Invalid character.
+src/modules/auth/auth.service.ts(63,227): error TS1434: Unexpected keyword or identifier.
+src/modules/auth/auth.service.ts(70,16): error TS1127: Invalid character.
+src/modules/auth/auth.service.ts(70,18): error TS1127: Invalid character.
+src/modules/auth/auth.service.ts(70,19): error TS1434: Unexpected keyword or identifier.
+src/modules/auth/auth.service.ts(70,51): error TS1127: Invalid character.
+src/modules/auth/auth.service.ts(70,53): error TS1127: Invalid character.
+src/modules/auth/auth.service.ts(70,61): error TS1005: ',' expected.
+src/modules/auth/auth.service.ts(70,77): error TS1127: Invalid character.
+src/modules/auth/auth.service.ts(70,79): error TS1127: Invalid character.
+src/modules/auth/auth.service.ts(70,87): error TS1005: ',' expected.
+src/modules/auth/auth.service.ts(70,105): error TS1127: Invalid character.
+src/modules/auth/auth.service.ts(70,107): error TS1127: Invalid character.
+src/modules/auth/auth.service.ts(70,115): error TS1005: ',' expected.
+src/modules/auth/auth.service.ts(70,136): error TS1127: Invalid character.
+src/modules/auth/auth.service.ts(70,138): error TS1127: Invalid character.
+src/modules/auth/auth.service.ts(70,146): error TS1005: ',' expected.
+src/modules/auth/auth.service.ts(70,164): error TS1127: Invalid character.
+src/modules/auth/auth.service.ts(70,166): error TS1127: Invalid character.
+src/modules/auth/auth.service.ts(70,174): error TS1005: ',' expected.
+src/modules/auth/auth.service.ts(70,238): error TS1127: Invalid character.
+src/modules/auth/auth.service.ts(70,240): error TS1127: Invalid character.
+src/modules/auth/auth.service.ts(70,249): error TS1127: Invalid character.
+src/modules/auth/auth.service.ts(70,251): error TS1127: Invalid character.
+src/modules/auth/auth.service.ts(70,253): error TS1127: Invalid character.
+src/modules/auth/auth.service.ts(70,255): error TS1127: Invalid character.
+src/modules/auth/auth.service.ts(70,256): error TS1434: Unexpected keyword or identifier.
+
+[INFO] 13:42:13 Restarting: c:\Users\hansk\OneDrive\Documentos\ERP\backend\src\modules\auth\auth.service.ts has been modified
+Compilation error in c:\Users\hansk\OneDrive\Documentos\ERP\backend\src\modules\auth\auth.service.ts
+[ERROR] 13:42:14 ⨯ Unable to compile TypeScript:
+src/modules/auth/auth.service.ts(7,9): error TS1127: Invalid character.
+src/modules/auth/auth.service.ts(7,11): error TS1127: Invalid character.
+src/modules/auth/auth.service.ts(7,15): error TS1005: ',' expected.
+src/modules/auth/auth.service.ts(7,33): error TS1127: Invalid character.
+src/modules/auth/auth.service.ts(7,35): error TS1127: Invalid character.
+src/modules/auth/auth.service.ts(7,39): error TS1005: ',' expected.
+src/modules/auth/auth.service.ts(7,68): error TS1127: Invalid character.
+src/modules/auth/auth.service.ts(7,70): error TS1127: Invalid character.
+src/modules/auth/auth.service.ts(7,74): error TS1005: ',' expected.
+src/modules/auth/auth.service.ts(7,102): error TS1127: Invalid character.
+src/modules/auth/auth.service.ts(7,104): error TS1127: Invalid character.
+src/modules/auth/auth.service.ts(7,108): error TS1005: ',' expected.
+src/modules/auth/auth.service.ts(7,127): error TS1127: Invalid character.
+src/modules/auth/auth.service.ts(7,129): error TS1127: Invalid character.
+src/modules/auth/auth.service.ts(59,15): error TS1127: Invalid character.
+src/modules/auth/auth.service.ts(59,17): error TS1127: Invalid character.
+src/modules/auth/auth.service.ts(59,18): error TS1434: Unexpected keyword or identifier.
+src/modules/auth/auth.service.ts(59,50): error TS1127: Invalid character.
+src/modules/auth/auth.service.ts(59,52): error TS1127: Invalid character.
+src/modules/auth/auth.service.ts(59,60): error TS1005: ',' expected.
+src/modules/auth/auth.service.ts(59,79): error TS1127: Invalid character.
+src/modules/auth/auth.service.ts(59,81): error TS1127: Invalid character.
+src/modules/auth/auth.service.ts(59,89): error TS1005: ',' expected.
+src/modules/auth/auth.service.ts(59,110): error TS1127: Invalid character.
+src/modules/auth/auth.service.ts(59,112): error TS1127: Invalid character.
+src/modules/auth/auth.service.ts(59,120): error TS1005: ',' expected.
+src/modules/auth/auth.service.ts(59,138): error TS1127: Invalid character.
+src/modules/auth/auth.service.ts(59,140): error TS1127: Invalid character.
+src/modules/auth/auth.service.ts(59,148): error TS1005: ',' expected.
+src/modules/auth/auth.service.ts(59,209): error TS1127: Invalid character.
+src/modules/auth/auth.service.ts(59,211): error TS1127: Invalid character.
+src/modules/auth/auth.service.ts(59,220): error TS1127: Invalid character.
+src/modules/auth/auth.service.ts(59,222): error TS1127: Invalid character.
+src/modules/auth/auth.service.ts(59,224): error TS1127: Invalid character.
+src/modules/auth/auth.service.ts(59,226): error TS1127: Invalid character.
+src/modules/auth/auth.service.ts(59,227): error TS1434: Unexpected keyword or identifier.
+src/modules/auth/auth.service.ts(66,16): error TS1127: Invalid character.
+src/modules/auth/auth.service.ts(66,18): error TS1127: Invalid character.
+src/modules/auth/auth.service.ts(66,19): error TS1434: Unexpected keyword or identifier.
+src/modules/auth/auth.service.ts(66,51): error TS1127: Invalid character.
+src/modules/auth/auth.service.ts(66,53): error TS1127: Invalid character.
+src/modules/auth/auth.service.ts(66,61): error TS1005: ',' expected.
+src/modules/auth/auth.service.ts(66,77): error TS1127: Invalid character.
+src/modules/auth/auth.service.ts(66,79): error TS1127: Invalid character.
+src/modules/auth/auth.service.ts(66,87): error TS1005: ',' expected.
+src/modules/auth/auth.service.ts(66,105): error TS1127: Invalid character.
+src/modules/auth/auth.service.ts(66,107): error TS1127: Invalid character.
+src/modules/auth/auth.service.ts(66,115): error TS1005: ',' expected.
+src/modules/auth/auth.service.ts(66,136): error TS1127: Invalid character.
+src/modules/auth/auth.service.ts(66,138): error TS1127: Invalid character.
+src/modules/auth/auth.service.ts(66,146): error TS1005: ',' expected.
+src/modules/auth/auth.service.ts(66,164): error TS1127: Invalid character.
+src/modules/auth/auth.service.ts(66,166): error TS1127: Invalid character.
+src/modules/auth/auth.service.ts(66,174): error TS1005: ',' expected.
+src/modules/auth/auth.service.ts(66,238): error TS1127: Invalid character.
+src/modules/auth/auth.service.ts(66,240): error TS1127: Invalid character.
+src/modules/auth/auth.service.ts(66,249): error TS1127: Invalid character.
+src/modules/auth/auth.service.ts(66,251): error TS1127: Invalid character.
+src/modules/auth/auth.service.ts(66,253): error TS1127: Invalid character.
+src/modules/auth/auth.service.ts(66,255): error TS1127: Invalid character.
+src/modules/auth/auth.service.ts(66,256): error TS1434: Unexpected keyword or identifier.
+
+[INFO] 13:42:56 Restarting: c:\Users\hansk\OneDrive\Documentos\ERP\backend\src\modules\auth\auth.service.ts has been modified
+Compilation error in c:\Users\hansk\OneDrive\Documentos\ERP\backend\src\modules\auth\auth.service.ts
+[ERROR] 13:42:57 ⨯ Unable to compile TypeScript:
+src/modules/auth/auth.service.ts(64,15): error TS1127: Invalid character.
+src/modules/auth/auth.service.ts(64,17): error TS1127: Invalid character.
+src/modules/auth/auth.service.ts(64,18): error TS1434: Unexpected keyword or identifier.
+src/modules/auth/auth.service.ts(64,50): error TS1127: Invalid character.
+src/modules/auth/auth.service.ts(64,52): error TS1127: Invalid character.
+src/modules/auth/auth.service.ts(64,60): error TS1005: ',' expected.
+src/modules/auth/auth.service.ts(64,79): error TS1127: Invalid character.
+src/modules/auth/auth.service.ts(64,81): error TS1127: Invalid character.
+src/modules/auth/auth.service.ts(64,89): error TS1005: ',' expected.
+src/modules/auth/auth.service.ts(64,110): error TS1127: Invalid character.
+src/modules/auth/auth.service.ts(64,112): error TS1127: Invalid character.
+src/modules/auth/auth.service.ts(64,120): error TS1005: ',' expected.
+src/modules/auth/auth.service.ts(64,138): error TS1127: Invalid character.
+src/modules/auth/auth.service.ts(64,140): error TS1127: Invalid character.
+src/modules/auth/auth.service.ts(64,148): error TS1005: ',' expected.
+src/modules/auth/auth.service.ts(64,209): error TS1127: Invalid character.
+src/modules/auth/auth.service.ts(64,211): error TS1127: Invalid character.
+src/modules/auth/auth.service.ts(64,220): error TS1127: Invalid character.
+src/modules/auth/auth.service.ts(64,222): error TS1127: Invalid character.
+src/modules/auth/auth.service.ts(64,224): error TS1127: Invalid character.
+src/modules/auth/auth.service.ts(64,226): error TS1127: Invalid character.
+src/modules/auth/auth.service.ts(64,227): error TS1434: Unexpected keyword or identifier.
+src/modules/auth/auth.service.ts(71,16): error TS1127: Invalid character.
+src/modules/auth/auth.service.ts(71,18): error TS1127: Invalid character.
+src/modules/auth/auth.service.ts(71,19): error TS1434: Unexpected keyword or identifier.
+src/modules/auth/auth.service.ts(71,51): error TS1127: Invalid character.
+src/modules/auth/auth.service.ts(71,53): error TS1127: Invalid character.
+src/modules/auth/auth.service.ts(71,61): error TS1005: ',' expected.
+src/modules/auth/auth.service.ts(71,77): error TS1127: Invalid character.
+src/modules/auth/auth.service.ts(71,79): error TS1127: Invalid character.
+src/modules/auth/auth.service.ts(71,87): error TS1005: ',' expected.
+src/modules/auth/auth.service.ts(71,105): error TS1127: Invalid character.
+src/modules/auth/auth.service.ts(71,107): error TS1127: Invalid character.
+src/modules/auth/auth.service.ts(71,115): error TS1005: ',' expected.
+src/modules/auth/auth.service.ts(71,136): error TS1127: Invalid character.
+src/modules/auth/auth.service.ts(71,138): error TS1127: Invalid character.
+src/modules/auth/auth.service.ts(71,146): error TS1005: ',' expected.
+src/modules/auth/auth.service.ts(71,164): error TS1127: Invalid character.
+src/modules/auth/auth.service.ts(71,166): error TS1127: Invalid character.
+src/modules/auth/auth.service.ts(71,174): error TS1005: ',' expected.
+src/modules/auth/auth.service.ts(71,238): error TS1127: Invalid character.
+src/modules/auth/auth.service.ts(71,240): error TS1127: Invalid character.
+src/modules/auth/auth.service.ts(71,249): error TS1127: Invalid character.
+src/modules/auth/auth.service.ts(71,251): error TS1127: Invalid character.
+src/modules/auth/auth.service.ts(71,253): error TS1127: Invalid character.
+src/modules/auth/auth.service.ts(71,255): error TS1127: Invalid character.
+src/modules/auth/auth.service.ts(71,256): error TS1434: Unexpected keyword or identifier.
+
+[INFO] 13:43:21 Restarting: c:\Users\hansk\OneDrive\Documentos\ERP\backend\src\modules\auth\auth.service.ts has been modified
+Compilation error in c:\Users\hansk\OneDrive\Documentos\ERP\backend\src\modules\auth\auth.service.ts
+[ERROR] 13:43:22 ⨯ Unable to compile TypeScript:
+src/modules/auth/auth.service.ts(65,15): error TS1127: Invalid character.
+src/modules/auth/auth.service.ts(65,17): error TS1127: Invalid character.
+src/modules/auth/auth.service.ts(65,18): error TS1434: Unexpected keyword or identifier.
+src/modules/auth/auth.service.ts(65,50): error TS1127: Invalid character.
+src/modules/auth/auth.service.ts(65,52): error TS1127: Invalid character.
+src/modules/auth/auth.service.ts(65,60): error TS1005: ',' expected.
+src/modules/auth/auth.service.ts(65,79): error TS1127: Invalid character.
+src/modules/auth/auth.service.ts(65,81): error TS1127: Invalid character.
+src/modules/auth/auth.service.ts(65,89): error TS1005: ',' expected.
+src/modules/auth/auth.service.ts(65,110): error TS1127: Invalid character.
+src/modules/auth/auth.service.ts(65,112): error TS1127: Invalid character.
+src/modules/auth/auth.service.ts(65,120): error TS1005: ',' expected.
+src/modules/auth/auth.service.ts(65,138): error TS1127: Invalid character.
+src/modules/auth/auth.service.ts(65,140): error TS1127: Invalid character.
+src/modules/auth/auth.service.ts(65,148): error TS1005: ',' expected.
+src/modules/auth/auth.service.ts(65,209): error TS1127: Invalid character.
+src/modules/auth/auth.service.ts(65,211): error TS1127: Invalid character.
+src/modules/auth/auth.service.ts(65,220): error TS1127: Invalid character.
+src/modules/auth/auth.service.ts(65,222): error TS1127: Invalid character.
+src/modules/auth/auth.service.ts(65,224): error TS1127: Invalid character.
+src/modules/auth/auth.service.ts(65,226): error TS1127: Invalid character.
+src/modules/auth/auth.service.ts(65,227): error TS1434: Unexpected keyword or identifier.
+src/modules/auth/auth.service.ts(72,16): error TS1127: Invalid character.
+src/modules/auth/auth.service.ts(72,18): error TS1127: Invalid character.
+src/modules/auth/auth.service.ts(72,19): error TS1434: Unexpected keyword or identifier.
+src/modules/auth/auth.service.ts(72,51): error TS1127: Invalid character.
+src/modules/auth/auth.service.ts(72,53): error TS1127: Invalid character.
+src/modules/auth/auth.service.ts(72,61): error TS1005: ',' expected.
+src/modules/auth/auth.service.ts(72,77): error TS1127: Invalid character.
+src/modules/auth/auth.service.ts(72,79): error TS1127: Invalid character.
+src/modules/auth/auth.service.ts(72,87): error TS1005: ',' expected.
+src/modules/auth/auth.service.ts(72,105): error TS1127: Invalid character.
+src/modules/auth/auth.service.ts(72,107): error TS1127: Invalid character.
+src/modules/auth/auth.service.ts(72,115): error TS1005: ',' expected.
+src/modules/auth/auth.service.ts(72,136): error TS1127: Invalid character.
+src/modules/auth/auth.service.ts(72,138): error TS1127: Invalid character.
+src/modules/auth/auth.service.ts(72,146): error TS1005: ',' expected.
+src/modules/auth/auth.service.ts(72,164): error TS1127: Invalid character.
+src/modules/auth/auth.service.ts(72,166): error TS1127: Invalid character.
+src/modules/auth/auth.service.ts(72,174): error TS1005: ',' expected.
+src/modules/auth/auth.service.ts(72,238): error TS1127: Invalid character.
+src/modules/auth/auth.service.ts(72,240): error TS1127: Invalid character.
+src/modules/auth/auth.service.ts(72,249): error TS1127: Invalid character.
+src/modules/auth/auth.service.ts(72,251): error TS1127: Invalid character.
+src/modules/auth/auth.service.ts(72,253): error TS1127: Invalid character.
+src/modules/auth/auth.service.ts(72,255): error TS1127: Invalid character.
+src/modules/auth/auth.service.ts(72,256): error TS1434: Unexpected keyword or identifier.
+
+[INFO] 13:44:42 Restarting: c:\Users\hansk\OneDrive\Documentos\ERP\backend\src\modules\auth\auth.service.ts has been modified
+Error: listen EADDRINUSE: address already in use :::3000
+    at Server.setupListenHandle [as _listen2] (node:net:1904:16)
+    at listenInCluster (node:net:1961:12)
+    at Server.listen (node:net:2063:7)
+    at Function.listen (c:\Users\hansk\OneDrive\Documentos\ERP\backend\node_modules\express\lib\application.js:635:24)
+    at start (c:\Users\hansk\OneDrive\Documentos\ERP\backend\src\server.ts:12:9)
+[ERROR] 13:44:43 Error: listen EADDRINUSE: address already in use :::3000

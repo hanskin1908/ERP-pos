@@ -1,0 +1,2 @@
+2025-10-18 01:46:19.004 -05 [21628] FATAL:  el archivo de bloqueo «postmaster.pid» ya existe
+2025-10-18 01:46:19.004 -05 [21628] HINT:  ¿Hay otro postmaster (PID 6440) en ejecución en el directorio de datos «C:/Users/hansk/OneDrive/Documentos/ERP/pgsql-data»?

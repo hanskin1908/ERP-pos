@@ -1,0 +1,16 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="km_brand_green">#4AAF7C</color>
+    <color name="km_text_dark">#ECEFF4</color>
+    <color name="kmcore_primary">#2B7CE0</color>
+    <color name="kmpoint_primary">#FF9254</color>
+    <color name="km_white">#FF111418</color>
+    <color name="km_surface_light">#1C2127</color>
+    <color name="km_surface_muted">#242B32</color>
+    <color name="km_outline_light">#3A424B</color>
+    <color name="km_button_text_light">#FFFFFFFF</color>
+    <color name="km_toolbar_title">#FFFFFFFF</color>
+    <color name="km_status_bar_tint">#408C66</color>
+    <color name="km_nav_bar">#1A1F24</color>
+    <color name="launcher_background">#4AAF7C</color>
+</resources>
